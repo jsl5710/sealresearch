@@ -418,7 +418,7 @@
   {
     "id": "dialect-evasion-preprint",
     "type": "preprint",
-    "title": "Lost in Dialect: Dialectal Evasion Attacks and Defenses Against Safety-Aligned AI Models",
+    "title": "DIA-Guard: Dialectal Evasion Attacks and Defenses Against Safety-Aligned AI Models",
     "authors": [
       "Jason Lucas",
       "Ali Al-Lawati",
@@ -463,7 +463,7 @@
   {
     "id": "moltbook-moderation-preprint",
     "type": "preprint",
-    "title": "Moltbook Moderation: Uncovering Hidden Intent Through Multi-Turn Dialogue",
+    "title": "Ask Before You Block: Intent-Aware Moderation in MoltBook",
     "authors": [
       "Ali Al-Lawati",
       "Nafis Tripto",
@@ -566,6 +566,135 @@
       "human"
     ],
     "featured": true,
+    "url": ""
+  },
+  {
+    "id": "truth-in-contrast-preprint",
+    "type": "preprint",
+    "title": "Truth in Contrast: Calibrated Factual Evidence from Language Model Likelihoods",
+    "authors": [
+      "Ponhvoan Srey",
+      "Jason S. Lucas",
+      "Pittawat Taveekitworachai",
+      "Junyoung Lee",
+      "Anh Tuan Luu"
+    ],
+    "venue": "arXiv 2026",
+    "venueLong": "arXiv preprint arXiv:2610.23527 (under review, ACL Rolling Review)",
+    "year": 2026,
+    "themes": [
+      "integrity",
+      "multilingual"
+    ],
+    "featured": false,
+    "url": "https://arxiv.org/abs/2610.23527"
+  },
+  {
+    "id": "dialect-routing-arr26",
+    "type": "preprint",
+    "title": "Does Dialect Change the Model? Auditing Multi-LLM Routing Across English Varieties",
+    "authors": [
+      "Tejaswini Sanjay Katale",
+      "Jason S. Lucas"
+    ],
+    "venue": "Under Review 2026",
+    "venueLong": "Manuscript under review (ACL Rolling Review, October 2026)",
+    "year": 2026,
+    "themes": [
+      "multilingual",
+      "equity"
+    ],
+    "featured": false,
+    "url": ""
+  },
+  {
+    "id": "voice-mgt-detector-arr26",
+    "type": "preprint",
+    "title": "VOICE: Rule-Transformed Dialect Can Reverse Machine-Generated Text Detector Audit Conclusions",
+    "authors": [
+      "Rajveer Dharkar",
+      "Jason S. Lucas"
+    ],
+    "venue": "Under Review 2026",
+    "venueLong": "Manuscript under review (ACL Rolling Review, October 2026)",
+    "year": 2026,
+    "themes": [
+      "multilingual",
+      "integrity"
+    ],
+    "featured": false,
+    "url": ""
+  },
+  {
+    "id": "bangla-hate-surface-shift-arr26",
+    "type": "preprint",
+    "title": "Hate Speech Detection in Bangladesh Under Surface Shift: Label-Preserving Evidence Across Model Families",
+    "authors": [
+      "Md Minhazul Islam",
+      "Jason S. Lucas"
+    ],
+    "venue": "Under Review 2026",
+    "venueLong": "Manuscript under review (ACL Rolling Review, October 2026)",
+    "year": 2026,
+    "themes": [
+      "multilingual",
+      "integrity"
+    ],
+    "featured": false,
+    "url": ""
+  },
+  {
+    "id": "bangla-dialect-test-set-arr26",
+    "type": "preprint",
+    "title": "How the Dialect Test Set Is Made Changes What Hate Speech Detectors Reveal: Human, Rule, and Reviewer-Gated LLM Surfaces in Bangla and English",
+    "authors": [
+      "Md Minhazul Islam",
+      "Jason S. Lucas"
+    ],
+    "venue": "Under Review 2026",
+    "venueLong": "Manuscript under review (ACL Rolling Review, October 2026)",
+    "year": 2026,
+    "themes": [
+      "multilingual",
+      "integrity"
+    ],
+    "featured": false,
+    "url": ""
+  },
+  {
+    "id": "nordichi26-three-blind-spots",
+    "type": "workshop",
+    "title": "Three Blind Spots: Resource Scarcity, Adult Misconceptions, and Language Bias in Dyslexia-Support Technology",
+    "authors": [
+      "Patrice Sterling",
+      "Jason Lucas",
+      "Curtis Cain"
+    ],
+    "venue": "NordiCHI 2026 Workshop",
+    "venueLong": "Workshop on Designing for Children's Participation in Everyday Life: Bridging Human-Computer Interaction and Occupational Therapy through Roles, Activities, and Contexts, NordiCHI 2026, Vaasa, Finland (non-archival)",
+    "year": 2026,
+    "themes": [
+      "human",
+      "equity"
+    ],
+    "featured": false,
+    "url": ""
+  },
+  {
+    "id": "nordichi26-left-out-twice",
+    "type": "workshop",
+    "title": "Left Out Twice: The Digital Language Divide as a Barrier to Children's Participation",
+    "authors": [
+      "Jason Lucas"
+    ],
+    "venue": "NordiCHI 2026 Workshop",
+    "venueLong": "Workshop on Designing for Children's Participation in Everyday Life: Bridging Human-Computer Interaction and Occupational Therapy through Roles, Activities, and Contexts, NordiCHI 2026, Vaasa, Finland (non-archival)",
+    "year": 2026,
+    "themes": [
+      "equity",
+      "human"
+    ],
+    "featured": false,
     "url": ""
   }
 ]

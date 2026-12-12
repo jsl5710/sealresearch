@@ -12,11 +12,53 @@
       {
         "role": "Assistant Professor",
         "program": "Department of Information Science",
-        "organization": "College of Media, Communication and Information, University of Colorado Boulder",
+        "organization": "College of Communication, Media, Design, and Information, University of Colorado Boulder",
+        "location": "Boulder, CO",
+        "start": "2026-08",
+        "end": null,
+        "links": [
+          {
+            "label": "Faculty page",
+            "url": "https://www.colorado.edu/cmdi/jason-lucas"
+          }
+        ]
+      },
+      {
+        "role": "Director",
+        "program": "Secure and Ethical AI Lab (SEAL)",
+        "organization": "University of Colorado Boulder",
         "location": "Boulder, CO",
         "start": "2026-08",
         "end": null,
         "links": []
+      },
+      {
+        "role": "Faculty Affiliate",
+        "program": "Center for African & African American Studies (The CAAAS)",
+        "organization": "University of Colorado Boulder",
+        "location": "Boulder, CO",
+        "start": "2026-08",
+        "end": null,
+        "links": [
+          {
+            "label": "The CAAAS",
+            "url": "https://www.colorado.edu/center/caaas/"
+          }
+        ]
+      },
+      {
+        "role": "Faculty Fellow",
+        "program": "Institute of Cognitive Science (ICS)",
+        "organization": "University of Colorado Boulder",
+        "location": "Boulder, CO",
+        "start": "2027-01",
+        "end": null,
+        "links": [
+          {
+            "label": "ICS",
+            "url": "https://www.colorado.edu/ics/home"
+          }
+        ]
       },
       {
         "role": "Senior Researcher",

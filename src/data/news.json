@@ -1,5 +1,61 @@
 [
   {
+    "id": "alphaxiv-profile",
+    "date": "2026-12-12",
+    "title": "Jason's papers are now on alphaXiv",
+    "summary": "Read the papers and join the discussion at alphaxiv.org/@jason-lucas.",
+    "tag": "Announcement"
+  },
+  {
+    "id": "ics-faculty-fellow",
+    "date": "2026-12-12",
+    "title": "Jason joins the Institute of Cognitive Science as a Faculty Fellow",
+    "summary": "From Spring 2027 Jason is a Faculty Fellow of CU Boulder's Institute of Cognitive Science, and gives an ICS colloquium talk in February 2027 on attacks and defenses in multilingual NLP.",
+    "tag": "Announcement"
+  },
+  {
+    "id": "caaas-kwanzaa-2026",
+    "date": "2026-12-08",
+    "title": "Invited performance at the CAAAS Kwanzaa Celebration",
+    "summary": "Jason performed Kuumba (Creativity), a solo dance, at the Center for African & African American Studies Annual Kwanzaa Celebration, Canyon Theater, Boulder Public Library.",
+    "tag": "Announcement"
+  },
+  {
+    "id": "indabax-drc-2026",
+    "date": "2026-11-27",
+    "title": "Workshop at IndabaX DRC 2026",
+    "summary": "Jason co-presented Medical Images to Clinical Reports: Advancing Vision-Language AI for Healthcare at IndabaX DRC 2026, Université Nouveaux Horizons, Lubumbashi.",
+    "tag": "Talk"
+  },
+  {
+    "id": "trai-workshop-2026",
+    "date": "2026-11-05",
+    "title": "Talk and panel at CU Boulder's Trustworthy and Responsible AI Workshop",
+    "summary": "An invited talk on multilingual and dialectal safety failures in LLMs for trustworthy agents, and a panel on agentic AI in low-resource environments.",
+    "tag": "Talk"
+  },
+  {
+    "id": "arr-oct-2026",
+    "date": "2026-10-20",
+    "title": "Five papers submitted to ACL Rolling Review",
+    "summary": "October 2026 submissions on dialect-aware LLM routing, machine-generated text detection, Bangla hate speech detection, and calibrated factual evidence (Truth in Contrast, now on arXiv).",
+    "tag": "Paper"
+  },
+  {
+    "id": "befm-radio-2026",
+    "date": "2026-10-15",
+    "title": "Live radio interview on BeFM, Busan",
+    "summary": "Jason joined Morning Wave in Busan to discuss why AI companies are buying old books and what growing demand means for underrepresented languages and cultures.",
+    "tag": "Press"
+  },
+  {
+    "id": "nordichi26-workshops",
+    "date": "2026-10-01",
+    "title": "Two workshop papers at NordiCHI 2026",
+    "summary": "Three Blind Spots (dyslexia-support technology) and Left Out Twice (the digital language divide and children's participation), at the NordiCHI 2026 workshop on children's participation in everyday life.",
+    "tag": "Paper"
+  },
+  {
     "id": "emnlp26-lost-in-speech",
     "date": "2026-09-20",
     "title": "Lost in Speech accepted at SALMA 2026",
@@ -14,11 +70,25 @@
     "tag": "Paper"
   },
   {
+    "id": "emnlp26-area-chair",
+    "date": "2026-09-20",
+    "title": "Jason serves as Area Chair for EMNLP 2026",
+    "summary": "Area Chair for ACL Rolling Review, EMNLP 2026 cycle.",
+    "tag": "Announcement"
+  },
+  {
     "id": "joitmc26-sdg-ai-readiness",
     "date": "2026-09-01",
     "title": "SDG prediction paper published in Journal of Open Innovation",
     "summary": "A hybrid Bayesian Belief Network and Artificial Neural Network approach for predicting Sustainable Development Goal outcomes from country-level AI readiness indicators.",
     "tag": "Paper"
+  },
+  {
+    "id": "cmdi-now-2026",
+    "date": "2026-08-18",
+    "tag": "Press",
+    "title": "Featured in CMDI Now: “Heads of the Class”",
+    "summary": "CU Boulder's College of Communication, Media, Design, and Information profiles its incoming faculty."
   },
   {
     "id": "seal-launch",
@@ -33,13 +103,6 @@
     "title": "BLUFF presented at KDD 2026",
     "summary": "Benchmarking falsehoods in long-tail multilingual low-resource languages, in the Datasets and Benchmarks Track at KDD 2026 in Jeju, South Korea.",
     "tag": "Paper"
-  },
-  {
-    "id": "cmdi-now-2026",
-    "date": "2026-08-01",
-    "tag": "Press",
-    "title": "Featured in CMDI Now: “Heads of the Class”",
-    "summary": "CU Boulder's College of Communication, Media, Design, and Information profiles its incoming faculty."
   },
   {
     "id": "icml26-position",
