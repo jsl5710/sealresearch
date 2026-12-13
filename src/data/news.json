@@ -101,7 +101,7 @@
     "id": "kdd26-bluff",
     "date": "2026-08-09",
     "title": "BLUFF presented at KDD 2026",
-    "summary": "Benchmarking falsehoods in long-tail multilingual low-resource languages, in the Datasets and Benchmarks Track at KDD 2026 in Jeju, South Korea.",
+    "summary": "Benchmarking the detection of false and synthetic content across 58 low-resource languages, in the Datasets and Benchmarks Track at KDD 2026 in Jeju, South Korea.",
     "tag": "Paper"
   },
   {

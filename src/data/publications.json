@@ -129,7 +129,7 @@
   {
     "id": "bluff-kdd26",
     "type": "conference",
-    "title": "BLUFF: Benchmarking Falsehoods in Long-Tail Multilingual Low-Resource Languages",
+    "title": "BLUFF: Benchmarking the Detection of False and Synthetic Content across 58 Low-Resource Languages",
     "authors": [
       "Jason Lucas",
       "Matt Murtagh-White",
