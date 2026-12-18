@@ -8,6 +8,17 @@
   ],
   "grants": [
     {
+      "id": "cu-system-ai-sprint-2026",
+      "source": "internal",
+      "program": "CU System AI Sprint Grant: AI for Teaching & Learning",
+      "title": "Restrict, Require, Coach: A Socratic AI Critique Coach for Fair Machine Learning",
+      "role": "PI",
+      "status": "awarded",
+      "date": "2026-12-18",
+      "url": "https://www.cu.edu/oaa/cu-system-sprint-grant-ai-teaching-learning",
+      "notes": "University of Colorado System award supporting AI for teaching and learning in Fair Machine Learning (INFO 4615/5615)."
+    },
+    {
       "id": "cub-startup-2026",
       "source": "internal",
       "program": "CU Boulder — Faculty Start-Up Package",
