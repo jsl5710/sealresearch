@@ -144,6 +144,13 @@ const PersonCard = ({ person, isPI }) => (
                 <WebsiteIcon />website
               </a>
             )}
+            {person.links.cv && (
+              <a href={`${import.meta.env.BASE_URL}${person.links.cv}`} target="_blank" rel="noopener noreferrer"
+                 title="Curriculum vitae (PDF)"
+                 className="inline-flex items-center gap-1.5 text-signal hover:text-signal-soft transition-colors">
+                <CvIcon />cv
+              </a>
+            )}
             {person.links.scholar && (
               <a href={person.links.scholar} target="_blank" rel="noopener noreferrer"
                  className="inline-flex items-center gap-1.5 text-signal hover:text-signal-soft transition-colors">
@@ -215,6 +222,14 @@ const ScholarIcon = () => (
   <svg viewBox="0 0 24 24" aria-hidden="true" className={iconClass} fill="currentColor">
     <path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3z" />
     <path d="M6 13.2V17c0 1.66 2.69 3 6 3s6-1.34 6-3v-3.8l-6 3.27-6-3.27z" />
+  </svg>
+);
+
+const CvIcon = () => (
+  <svg viewBox="0 0 24 24" aria-hidden="true" className={iconClass}
+       fill="none" stroke="currentColor" strokeWidth="1.8">
+    <path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8l-5-5z" />
+    <path d="M14 3v5h5M12 11v6M9.5 14.5 12 17l2.5-2.5" />
   </svg>
 );
 
