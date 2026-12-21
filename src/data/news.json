@@ -1,5 +1,12 @@
 [
   {
+    "id": "ie-seed-grant",
+    "date": "2026-12-21",
+    "title": "Jason receives an Innovation & Entrepreneurship Seed Grant for an ethical hacking AI course",
+    "summary": "Jason's project with Aaron Neyer of the ATLAS Institute, Ethical Hacking AI Innovation Course Development, received a seed grant from CU Boulder's Innovation & Entrepreneurship Initiative.",
+    "tag": "Award"
+  },
+  {
     "id": "cu-system-ai-sprint-grant",
     "date": "2026-12-18",
     "title": "Jason receives a CU System AI Sprint Grant for teaching Fair Machine Learning",

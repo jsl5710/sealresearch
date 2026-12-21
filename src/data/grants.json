@@ -8,6 +8,17 @@
   ],
   "grants": [
     {
+      "id": "cub-ie-seed-2026",
+      "source": "internal",
+      "program": "CU Boulder Innovation & Entrepreneurship Seed Grant",
+      "title": "Ethical Hacking AI Innovation Course Development",
+      "role": "Recipient",
+      "status": "awarded",
+      "date": "2026-12-21",
+      "url": "https://www.colorado.edu/innovate/home",
+      "notes": "CU Boulder Innovation & Entrepreneurship Initiative award to develop an undergraduate course on the security of AI systems, with Aaron Neyer (ATLAS Institute). Runs through June 2027."
+    },
+    {
       "id": "cu-system-ai-sprint-2026",
       "source": "internal",
       "program": "CU System AI Sprint Grant: AI for Teaching & Learning",
