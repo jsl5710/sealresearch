@@ -4,9 +4,26 @@
       "id": "internal",
       "label": "CU Boulder (Internal)",
       "kind": "internal"
+    },
+    {
+      "id": "nsf",
+      "label": "National Science Foundation",
+      "kind": "federal"
     }
   ],
   "grants": [
+    {
+      "id": "nsf-access-2026",
+      "source": "nsf",
+      "program": "NSF ACCESS Allocations Service",
+      "title": "Computational Infrastructure for Dialect-Aware AI Safety Evaluation and Defense",
+      "role": "Co-PI",
+      "status": "awarded",
+      "date": "2026",
+      "amount": "In-kind",
+      "url": "https://access-ci.org/",
+      "notes": "National Science Foundation computing allocation for 2026–2027. PI: Dongwon Lee, Penn State."
+    },
     {
       "id": "cub-ie-seed-2026",
       "source": "internal",
