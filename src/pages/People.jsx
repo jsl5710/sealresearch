@@ -59,7 +59,7 @@ const People = () => {
                 <h3>{s.name}</h3>
                 <p className="dim">{s.role}</p>
                 <p>{s.bio}</p>
-                {/^Open/.test(s.name) ? <a className="pill" href="#join">See Join Us</a> : <Links links={s.links} />}
+                {/^(Open|Future)/.test(s.name) ? <a className="pill" href="#join">See Join Us</a> : <Links links={s.links} />}
               </article>
             ))}
           </div>

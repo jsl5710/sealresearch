@@ -2,7 +2,7 @@
 
 *Secure and Ethical AI Lab · University of Colorado Boulder · Department of Information Science, CMDI*
 
-*Last updated: October 2026 · Written by Jason Lucas*
+*Last updated: December 2026 · Written by Jason Lucas*
 
 ---
 
@@ -92,7 +92,9 @@ I will push you, and I will also step back when that helps you grow. Getting tha
 
 ### PhD students
 
-Apply to the PhD in Information Science at CU Boulder. Admission is made by the department, and I cannot admit you outside that process.
+Applications for Fall 2027 are closed. They open again in the 2027 application cycle.
+
+When they open, apply to the PhD in Information Science at CU Boulder. Admission is made by the department, and I cannot admit you outside that process.
 
 1. Submit your application to the Information Science PhD program.
 2. **Name me** as a prospective advisor in your statement of purpose, and say specifically why SEAL.

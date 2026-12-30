@@ -106,10 +106,10 @@
   },
   "students": [
     {
-      "name": "Open PhD position",
+      "name": "Future PhD positions",
       "role": "PhD Student",
       "photo": "people/placeholder.svg",
-      "bio": "We are recruiting PhD students interested in multilingual NLP, AI safety, or algorithmic fairness.",
+      "bio": "PhD applications for Fall 2027 are closed. They open again in the 2027 application cycle. We are interested in applicants working on multilingual NLP, AI safety, or algorithmic fairness.",
       "links": {}
     }
   ],

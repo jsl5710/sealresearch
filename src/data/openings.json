@@ -2,11 +2,11 @@
   {
     "id": "phd-fall27",
     "role": "PhD students",
-    "term": "Fall 2027",
-    "status": "open",
+    "term": "2027 application cycle",
+    "status": "future",
     "audience": "Prospective PhD applicants",
-    "description": "Seeking 2–3 PhD students to join SEAL starting Fall 2027. Areas: multilingual NLP, AI safety, information integrity, algorithmic fairness. Strong preference for candidates with backgrounds in NLP, ML, HCI, computational linguistics, or related fields. International applicants encouraged.",
-    "howToApply": "Apply to the CU Boulder PhD in Information Science (CMDI) and name SEAL / Jason Lucas in your statement of purpose. Email a CV to jason.lucas@colorado.edu before you submit so we can flag your application."
+    "description": "PhD applications for Fall 2027 are closed. They open again in the 2027 application cycle. Areas: multilingual NLP, AI safety, information integrity, algorithmic fairness. Strong preference for candidates with backgrounds in NLP, ML, HCI, computational linguistics, or related fields. International applicants encouraged.",
+    "howToApply": "When applications open, apply to the CU Boulder PhD in Information Science (CMDI) and name SEAL / Jason Lucas in your statement of purpose. Email a CV to jason.lucas@colorado.edu before you submit so we can flag your application."
   },
   {
     "id": "masters-undergrad",
