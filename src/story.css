@@ -5,6 +5,7 @@
 .story { --p: 1; padding: 0 var(--gut) clamp(40px, 6vw, 90px); }
 .story svg { display: block; max-width: none; overflow: visible; }
 .story svg path, .story svg ellipse { fill: none; stroke: #000; stroke-width: 1; }
+.story .lander ellipse { fill: #000; stroke: none; }
 .story svg text { font: 400 15px var(--sans); fill: #55555a; }
 .story svg .strong { fill: #000; font-weight: 600; }
 .story svg .soft { fill: #55555a; font-weight: 400; }
