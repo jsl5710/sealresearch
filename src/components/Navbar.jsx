@@ -8,7 +8,7 @@ const PRIMARY = [
 ];
 const MORE = [
   ['Mission', 'mission'], ['Projects', 'projects'], ['Courses', 'courses'], ['Grants', 'grants'],
-  ['Conferences', 'conferences'], ['Handbook', 'handbook'],
+  ['Conferences', 'conferences'], ['Handbook', 'handbook'], ['Research Story', 'story'],
 ];
 
 const Navbar = ({ page, plain }) => {

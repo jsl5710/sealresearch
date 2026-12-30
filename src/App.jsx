@@ -17,6 +17,7 @@ import Courses from './pages/Courses';
 import Grants from './pages/Grants';
 import Conferences from './pages/Conferences';
 import Handbook from './pages/Handbook';
+import Story from './pages/Story';
 
 /*
  * Two looks, one site.
@@ -34,6 +35,7 @@ const PAGES = {
   grants: [Grants, 'plain', 'Grants'],
   conferences: [Conferences, 'plain', 'Conferences'],
   handbook: [Handbook, 'plain', 'Handbook'],
+  story: [Story, 'plain', 'Research Story'],
   budget: [BudgetSection, 'plain', 'Budget'],
 };
 const SITE = 'SEAL — Secure and Ethical AI Lab';

@@ -6,7 +6,7 @@ import { useEffect, useState } from 'react';
  * #join, #hb-3-authorship) still lands on the right content, and nothing
  * needs server-side routing on either host.
  */
-const PAGES = ['people', 'join', 'news', 'publications', 'courses', 'grants', 'conferences', 'handbook', 'budget'];
+const PAGES = ['people', 'join', 'news', 'publications', 'courses', 'grants', 'conferences', 'handbook', 'story', 'budget'];
 const HOME_ANCHORS = ['mission', 'research', 'projects', 'contact'];
 
 export const parse = (hash) => {

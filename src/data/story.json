@@ -1,0 +1,228 @@
+{
+  "_sources": {
+    "languages": "BLUFF, Tables 52 and 53. Region and west-to-east order are ours, for the drawing. The paper lists one entry as undetermined.",
+    "dialects": "DIA-HARM, Table 31, Mistral-7B, zero-shot F1.",
+    "claims": "Detecting False Claims in Low-Resource Regions, Table 2.",
+    "disguises": "Authorship Obfuscation, Table 3, average column."
+  },
+  "regions": [
+    {
+      "region": "Americas",
+      "languages": [
+        { "name": "Guarani" },
+        { "name": "Jamaican Patois" },
+        { "name": "Haitian Creole" },
+        { "name": "Papiamento" }
+      ]
+    },
+    {
+      "region": "Africa",
+      "languages": [
+        { "name": "Fula" },
+        { "name": "Hausa" },
+        { "name": "Igbo" },
+        { "name": "Swahili" },
+        { "name": "Somali" },
+        { "name": "Oromo" },
+        { "name": "Amharic" },
+        { "name": "Zulu" },
+        { "name": "Afrikaans" }
+      ]
+    },
+    {
+      "region": "Europe",
+      "languages": [
+        { "name": "Portuguese", "high": true },
+        { "name": "Spanish", "high": true },
+        { "name": "Galician" },
+        { "name": "Catalan" },
+        { "name": "French", "high": true },
+        { "name": "English", "high": true },
+        { "name": "Dutch", "high": true },
+        { "name": "German", "high": true },
+        { "name": "Danish" },
+        { "name": "Norwegian" },
+        { "name": "Swedish" },
+        { "name": "Italian", "high": true },
+        { "name": "Czech", "high": true },
+        { "name": "Slovenian" },
+        { "name": "Croatian" },
+        { "name": "Polish", "high": true },
+        { "name": "Hungarian" },
+        { "name": "Bosnian" },
+        { "name": "Serbian" },
+        { "name": "Slovak" },
+        { "name": "Macedonian" },
+        { "name": "Albanian" },
+        { "name": "Greek", "high": true },
+        { "name": "Romanian" },
+        { "name": "Bulgarian" },
+        { "name": "Lithuanian" },
+        { "name": "Latvian" },
+        { "name": "Estonian" },
+        { "name": "Finnish" },
+        { "name": "Ukrainian", "high": true },
+        { "name": "Russian", "high": true }
+      ]
+    },
+    {
+      "region": "Middle East",
+      "languages": [
+        { "name": "Arabic", "high": true },
+        { "name": "Hebrew" },
+        { "name": "Turkish", "high": true },
+        { "name": "Kurdish" },
+        { "name": "Georgian" },
+        { "name": "Persian", "high": true },
+        { "name": "Azerbaijani" },
+        { "name": "Kazakh" }
+      ]
+    },
+    {
+      "region": "South Asia",
+      "languages": [
+        { "name": "Urdu" },
+        { "name": "Punjabi" },
+        { "name": "Gujarati" },
+        { "name": "Hindi" },
+        { "name": "Marathi" },
+        { "name": "Malayalam" },
+        { "name": "Tamil" },
+        { "name": "Sinhala" },
+        { "name": "Telugu" },
+        { "name": "Nepali" },
+        { "name": "Odia" },
+        { "name": "Bengali" },
+        { "name": "Assamese" }
+      ]
+    },
+    {
+      "region": "Southeast Asia",
+      "languages": [
+        { "name": "Burmese" },
+        { "name": "Thai" },
+        { "name": "Malay" },
+        { "name": "Vietnamese", "high": true },
+        { "name": "Indonesian", "high": true },
+        { "name": "Balinese" },
+        { "name": "Tagalog" }
+      ]
+    },
+    {
+      "region": "East Asia",
+      "languages": [
+        { "name": "Chinese", "high": true },
+        { "name": "Korean", "high": true },
+        { "name": "Japanese", "high": true }
+      ]
+    },
+    {
+      "region": "Other",
+      "languages": [
+        { "name": "Angaatiha" },
+        { "name": "Esperanto" },
+        { "name": "Language not identified" }
+      ]
+    }
+  ],
+  "claims": [
+    { "language": "English", "count": 171 },
+    { "language": "Spanish", "count": 66 },
+    { "language": "French", "count": 36 }
+  ],
+  "standard": 89.3,
+  "dialects": [
+    {
+      "region": "United States",
+      "list": [
+        { "name": "Earlier African American Vernacular English", "f1": 90.1 },
+        { "name": "Rural African American Vernacular English", "f1": 86.7 },
+        { "name": "Urban African American Vernacular English", "f1": 85.8 },
+        { "name": "Appalachian English", "f1": 93.6 },
+        { "name": "Chicano English", "f1": 95.9 },
+        { "name": "Colloquial American English", "f1": 52.5 },
+        { "name": "Ozark English", "f1": 90.8 },
+        { "name": "Southeast American enclave dialects", "f1": 85.0 },
+        { "name": "Newfoundland English", "f1": 85.5 }
+      ]
+    },
+    {
+      "region": "Britain",
+      "list": [
+        { "name": "North of England English", "f1": 88.1 },
+        { "name": "Southeast England English", "f1": 91.8 },
+        { "name": "Southwest England English", "f1": 87.9 },
+        { "name": "East Anglian English", "f1": 53.3 },
+        { "name": "Scottish English", "f1": 63.6 },
+        { "name": "Irish English", "f1": 90.7 },
+        { "name": "Welsh English", "f1": 93.2 },
+        { "name": "Channel Islands English", "f1": 96.4 },
+        { "name": "Manx English", "f1": 49.1 },
+        { "name": "Orkney and Shetland English", "f1": 92.7 }
+      ]
+    },
+    {
+      "region": "Africa",
+      "list": [
+        { "name": "Nigerian English", "f1": 86.8 },
+        { "name": "Ghanaian English", "f1": 86.2 },
+        { "name": "Cameroon English", "f1": 55.5 },
+        { "name": "Kenyan English", "f1": 87.9 },
+        { "name": "Ugandan English", "f1": 91.0 },
+        { "name": "Tanzanian English", "f1": 88.5 },
+        { "name": "Black South African English", "f1": 92.3 },
+        { "name": "Indian South African English", "f1": 30.8 },
+        { "name": "White South African English", "f1": 71.1 },
+        { "name": "Cape Flats English", "f1": 96.6 },
+        { "name": "Liberian Settler English", "f1": 54.5 }
+      ]
+    },
+    {
+      "region": "Asia-Pacific",
+      "list": [
+        { "name": "Indian English", "f1": 88.4 },
+        { "name": "Pakistani English", "f1": 92.8 },
+        { "name": "Sri Lankan English", "f1": 92.0 },
+        { "name": "Colloquial Singapore English", "f1": 89.3 },
+        { "name": "Malaysian English", "f1": 95.8 },
+        { "name": "Philippine English", "f1": 90.5 },
+        { "name": "Hong Kong English", "f1": 90.6 },
+        { "name": "Australian English", "f1": 92.3 },
+        { "name": "Australian Vernacular English", "f1": 87.8 },
+        { "name": "New Zealand English", "f1": 85.8 },
+        { "name": "Acrolectal Fiji English", "f1": 92.6 },
+        { "name": "Pure Fiji English", "f1": 39.2 }
+      ]
+    },
+    {
+      "region": "Caribbean/Atlantic",
+      "list": [
+        { "name": "Bahamian English", "f1": 84.7 },
+        { "name": "Jamaican English", "f1": 37.0 },
+        { "name": "Tristan da Cunha English", "f1": 46.5 },
+        { "name": "Falkland Islands English", "f1": 90.0 },
+        { "name": "St. Helena English", "f1": 34.0 }
+      ]
+    },
+    {
+      "region": "Other",
+      "list": [
+        { "name": "Aboriginal English", "f1": 43.3 },
+        { "name": "Maltese English", "f1": 32.9 },
+        { "name": "White Zimbabwean English", "f1": 96.8 }
+      ]
+    }
+  ],
+  "disguises": [
+    { "name": "Look-alike letters", "rate": 0.566 },
+    { "name": "Nine swapped letters", "rate": 0.4379 },
+    { "name": "Sentence paraphrase", "rate": 0.343 },
+    { "name": "Translate and back (m2m100)", "rate": 0.2136 },
+    { "name": "Translate and back (NLLB)", "rate": 0.2057 },
+    { "name": "Paragraph paraphrase", "rate": 0.2018 },
+    { "name": "Word swaps", "rate": 0.171 },
+    { "name": "ChatGPT paraphrase", "rate": 0.0962 },
+    { "name": "Synonyms", "rate": 0.0739 },
+    { "name": "Style edits", "rate": 0.034 }
+  ]
+}

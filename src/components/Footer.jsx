@@ -7,7 +7,7 @@ import { Out } from './Bits';
 const LINKS = [
   ['Mission', 'mission'], ['Research', 'research'], ['Projects', 'projects'], ['People', 'people'],
   ['Publications', 'publications'], ['News', 'news'], ['Courses', 'courses'], ['Grants', 'grants'],
-  ['Conferences', 'conferences'], ['Join Us', 'join'], ['Handbook', 'handbook'], ['Contact', 'contact'],
+  ['Conferences', 'conferences'], ['Join Us', 'join'], ['Handbook', 'handbook'], ['Research Story', 'story'], ['Contact', 'contact'],
 ];
 
 const Footer = ({ plain }) => (
