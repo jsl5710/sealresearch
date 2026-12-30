@@ -17,11 +17,39 @@ Everything routine lives in JSON. No component edits needed to add a paper, stud
 src/data/
   lab.json           # lab name, mission, contact, socials
   themes.json        # 4 research themes
-  people.json        # PI, students, collaborators
+  people.json        # PI, open positions, collaborators
+  students.json      # students and their research stories (see below)
   publications.json  # papers (filterable by theme)
   news.json          # news timeline
   openings.json      # Join Us positions
 ```
+
+## Adding a student
+
+Add one entry to `src/data/students.json`. The student gets a card on the People page and, as soon as there is one step, a page of their own at `#story/first-last`. Steps are sorted by date and numbered for you. Anything you leave out does not show.
+
+```json
+{
+  "name": "First Last",
+  "role": "PhD student, Information Science",
+  "photo": "people/first-last.jpg",
+  "country": { "name": "Country", "lat": 0, "lon": 0 },
+  "quote": "One sentence in the student's own words.",
+  "links": { "website": "https://..." },
+  "steps": [
+    { "kind": "offer", "date": "2027-04", "title": "PhD in Information Science, CU Boulder" },
+    { "kind": "scholarship", "date": "2027-08", "title": "Name of the scholarship", "where": "Who gives it", "url": "https://..." },
+    { "kind": "paper", "paper": "id-from-publications.json", "date": "2028-05" },
+    { "kind": "internship", "date": "2028-06", "title": "What the work was", "where": "Company" }
+  ]
+}
+```
+
+- **kind:** `offer`, `start`, `scholarship`, `fellowship`, `grant`, `award`, `paper`, `preprint`, `conference`, `workshop`, `talk`, `internship`, `degree` or `other`. Each has its own drawing. `label` replaces the word shown.
+- **date:** `2027`, `2027-04` or `2027-04-15`. It also sets the order. `when` replaces the date shown, such as `"2025 to 2026"`.
+- **items:** a list of `{ "title", "where", "url" }` or `{ "paper": "id" }` puts several papers in one step.
+- **country:** `lat` and `lon` place it on the globe. Add a country only if the student asked for it.
+- This repository is public, and so is everything in the file, shown or not. Add a student only after they have agreed to every line, and take an entry out if they ask. Leave out immigration, health and money.
 
 ## Local dev
 

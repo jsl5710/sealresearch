@@ -11,22 +11,22 @@ import Seal from './Seal';
  * (0 to 1) on the drawing, and the styles hold back whatever lies past it.
  * With reduced motion --p is never set, so everything shows at once.
  */
-const n1 = (v) => Math.round(v * 10) / 10;
+export const n1 = (v) => Math.round(v * 10) / 10;
 const n3 = (v) => Math.round(v * 1000) / 1000;
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const ease = (t) => (t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2);
 export const calm = () => typeof window === 'undefined' || !window.matchMedia || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* A line that draws itself, starting when the page's line is at `at` (0 to 1). */
-const Line = ({ d, at = 0, over = 0.14, c = '' }) => (
+export const Line = ({ d, at = 0, over = 0.14, c = '' }) => (
   <path className={`draw ${c}`} pathLength="1" style={{ '--a': n3(at), '--b': n3(over) }} d={d} />
 );
 /* Anything that fades in at that point instead. */
-const Show = ({ at = 0, over = 0.08, children }) => <g className="show" style={{ '--a': n3(at), '--b': n3(over) }}>{children}</g>;
-const Dot = ({ x, y, r = 3.5, c = '' }) => <circle className={`dot ${c}`} cx={n1(x)} cy={n1(y)} r={r} />;
+export const Show = ({ at = 0, over = 0.08, children }) => <g className="show" style={{ '--a': n3(at), '--b': n3(over) }}>{children}</g>;
+export const Dot = ({ x, y, r = 3.5, c = '' }) => <circle className={`dot ${c}`} cx={n1(x)} cy={n1(y)} r={r} />;
 
 /* A bell of lines from one point down to a row of dots. */
-const bell = (ax, ay, x, y) => `M${n1(ax)} ${n1(ay)}C${n1(ax)} ${n1(ay + (y - ay) * 0.62)} ${n1(x)} ${n1(ay + (y - ay) * 0.3)} ${n1(x)} ${n1(y)}`;
+export const bell = (ax, ay, x, y) => `M${n1(ax)} ${n1(ay)}C${n1(ax)} ${n1(ay + (y - ay) * 0.62)} ${n1(x)} ${n1(ay + (y - ay) * 0.3)} ${n1(x)} ${n1(y)}`;
 /* Leave one vertical line, move across and settle on another. */
 const shift = (x, y, h) => `C${n1(x[0])} ${n1(y + h * 0.55)} ${n1(x[1])} ${n1(y + h * 0.45)} ${n1(x[1])} ${n1(y + h)}`;
 
@@ -47,9 +47,19 @@ const placeLanguages = (w, pad) => {
   });
   return { lines, regions };
 };
+const regionNames = (regions, w, small) => regions.map((r, k) => {
+  if (small && !['Americas', 'Europe', 'South Asia', 'Other'].includes(r.name)) return null;
+  if (w < 1150 && r.name === 'East Asia') return null;
+  const end = k === regions.length - 1;
+  return <text key={r.name} x={n1(end ? w : k ? (r.x + r.end) / 2 : 0)} y="14" textAnchor={end ? 'end' : k ? 'middle' : 'start'}>{r.name}</text>;
+});
 const RINGS = 9;
 
-export const Opening = ({ pin, onOver, over }) => {
+/*
+ * The opening drawing. `place` sets where the lines stand and `names` writes the
+ * labels above them. Student pages pass their own; lines that share a `group` are one step.
+ */
+export const Opening = ({ pin, onOver, over, place = placeLanguages, names: label = regionNames }) => {
   const [ref, w] = useWidth();
   const [h, setH] = useState(560);
   const [tail, setTail] = useState(80);
@@ -60,7 +70,7 @@ export const Opening = ({ pin, onOver, over }) => {
   const top = 30;
   const cx = w / 2;
   const cy = Math.round(top + (h - top) * 0.6);
-  const { lines, regions } = useMemo(() => placeLanguages(w, small ? 4 : 6), [w, small]);
+  const { lines, regions } = useMemo(() => place(w, small ? 4 : 6), [w, small, place]);
 
   useEffect(() => {
     const el = ref.current;
@@ -142,7 +152,7 @@ export const Opening = ({ pin, onOver, over }) => {
     if (e.clientY - box.top > cy || fold.current > 0.1) { onOver(null); return; }
     let best = 0;
     lines.forEach((l, i) => { if (Math.abs(l.x - x) < Math.abs(lines[best].x - x)) best = i; });
-    onOver(best, lines[best]);
+    onOver(lines[best].group ?? best, lines[best]);
   };
 
   return (
@@ -157,18 +167,13 @@ export const Opening = ({ pin, onOver, over }) => {
         </g>
         <path className="first" pathLength="1" d={`M${n1(cx)} ${top}V${h + tail}`} />
         <g className="regions">
-          {regions.map((r, k) => {
-            if (small && !['Americas', 'Europe', 'South Asia', 'Other'].includes(r.name)) return null;
-            if (w < 1150 && r.name === 'East Asia') return null;
-            const end = k === regions.length - 1;
-            return <text key={r.name} x={n1(end ? w : k ? (r.x + r.end) / 2 : 0)} y="14" textAnchor={end ? 'end' : k ? 'middle' : 'start'}>{r.name}</text>;
-          })}
+          {label(regions, w, small)}
         </g>
         {lines.map((l, i) => {
           const [d, x, y] = curve(l.x, 1);
-          const c = `${l.high ? ' high' : ''}${over === i ? ' on' : over != null ? ' off' : ''}`;
+          const c = `${l.high ? ' high' : ''}${over === (l.group ?? i) ? ' on' : over != null ? ' off' : ''}`;
           return (
-            <g key={l.name}>
+            <g key={l.id || l.name}>
               <path className={`voice${c}`} d={d} />
               <circle className={`voice-dot${c}`} cx={n1(x)} cy={n1(y)} r={small ? 1.7 : 3} />
             </g>
@@ -450,9 +455,8 @@ const people = {
 const ALL = { claims, growth, fifty, wall, rails, people, join, line: Straight(420), short: Straight(130) };
 
 /** One stretch of the page: the drawing, with the line running through it. */
-export const Stretch = ({ kind, side = 'right', ...rest }) => {
+export const Stretch = ({ kind, fig = ALL[kind], side = 'right', ...rest }) => {
   const [ref, w] = useWidth();
-  const fig = ALL[kind];
   const small = w < 860;
   const h = (small && fig.hSmall) || fig.h;
   const T = small ? 4 : w / 2;

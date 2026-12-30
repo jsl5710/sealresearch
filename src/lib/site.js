@@ -1,6 +1,7 @@
 import publications from '../data/publications.json';
 import themes from '../data/themes.json';
 import people from '../data/people.json';
+import students from '../data/students.json';
 
 export const asset = (path) => `${import.meta.env.BASE_URL}${path}`;
 /* Documents (PDF, Markdown). Separate so a preview copy can point at the live files. */
@@ -32,7 +33,7 @@ export const themeShort = (t) => t.short || t.title;
 
 /* Names set in bold in author lists: the PI and any student with a real entry. */
 const strip = (n) => n.replace(/^Dr\.\s+/, '').replace(/\s+[A-Z]\.\s+/, ' ');
-const MEMBERS = new Set([people.pi, ...people.students].map((p) => strip(p.name)));
+const MEMBERS = new Set([people.pi, ...people.students, ...students].map((p) => strip(p.name)));
 export const isMember = (name) => MEMBERS.has(strip(name));
 
 /*

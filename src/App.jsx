@@ -18,6 +18,8 @@ import Grants from './pages/Grants';
 import Conferences from './pages/Conferences';
 import Handbook from './pages/Handbook';
 import Story from './pages/Story';
+import StudentStory from './pages/StudentStory';
+import { studentAt } from './lib/students';
 
 /*
  * Two looks, one site.
@@ -36,13 +38,15 @@ const PAGES = {
   conferences: [Conferences, 'plain', 'Conferences'],
   handbook: [Handbook, 'plain', 'Handbook'],
   story: [Story, 'plain', 'Research Story'],
+  path: [StudentStory, 'plain', 'Research Story'],
   budget: [BudgetSection, 'plain', 'Budget'],
 };
 const SITE = 'SEAL: Secure and Ethical AI Lab';
 
 function Site() {
-  const { page, anchor } = useRoute();
-  const [Page, look, name] = PAGES[page];
+  const { page, anchor, who } = useRoute();
+  const [Page, look, title] = PAGES[page];
+  const name = (who && studentAt(who)?.name) || title;
   const main = useRef(null);
   const first = useRef(true);
 
@@ -55,13 +59,13 @@ function Site() {
     // Tell screen readers the page changed, but leave the first load alone.
     if (!first.current && !target) main.current?.focus({ preventScroll: true });
     first.current = false;
-  }, [page, anchor]);
+  }, [page, anchor, who]);
 
   return (
     <div className={`site ${look}`}>
       <a className="skip" href="#content" onClick={(e) => { e.preventDefault(); main.current?.focus(); }}>Skip to content</a>
-      <Navbar page={page} plain={look === 'plain'} />
-      <main id="content" ref={main} tabIndex={-1} key={page}><Page /></main>
+      <Navbar page={page === 'path' ? 'people' : page} plain={look === 'plain'} />
+      <main id="content" ref={main} tabIndex={-1} key={who ? `${page}/${who}` : page}><Page who={who} /></main>
       <Footer plain={look === 'plain'} />
       <AdminKeystrokeListener />
       <AdminLoginModal />

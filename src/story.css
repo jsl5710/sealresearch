@@ -98,3 +98,28 @@
   .story .opening-view { position: relative; top: 0; }
   .story svg .first { stroke-dashoffset: 0; }
 }
+
+/* ------------------------------------------- student pages (#story/name) */
+.path .who { display: flex; align-items: flex-start; gap: 0 22px; padding: 14px 0 22px; }
+.path .who img { flex: none; width: 88px; height: 88px; border-radius: 14px; object-fit: cover; }
+.path .who h1 { padding: 0; }
+.path .who p { margin-top: 6px; color: #55555a; font-size: 16px; }
+.path .words > .what { font: 600 clamp(24px, 2.1vw, 31px)/1.16 var(--sans); letter-spacing: -.026em; overflow-wrap: break-word; }
+.path .items { margin-top: 14px; font: 400 clamp(18px, 1.4vw, 20px)/1.4 var(--serif); color: #000; }
+.path .items li { padding: 10px 0; border-top: 1px solid #d9d9de; }
+.path .items span { color: #55555a; }
+.path .opening-foot b { font-weight: 600; }
+.path svg .halo { paint-order: stroke; stroke: #fff; stroke-width: 6px; stroke-linejoin: round; }
+.path svg text.blue.halo { stroke: #fff; }
+.path svg .sheet { fill: #fff; stroke: #000; }
+.path svg .sheet.clear { stroke: none; }
+.path svg .title { stroke-width: 5; }
+/* When the words are taller than the drawing, the line carries on beside them. */
+.path .step > .stretch { display: flex; flex-direction: column; }
+.path .step > .stretch > svg { flex: none; }
+.path .step > .stretch::after { content: ""; flex: 1; width: 1px; margin-left: calc(50% - .5px); background: #000; }
+.missing { padding-block: clamp(60px, 12vw, 160px); }
+.missing p { margin-top: 16px; }
+@container (max-width: 859.98px) {
+  .path .step > .stretch::after { margin-left: 3.5px; }
+}

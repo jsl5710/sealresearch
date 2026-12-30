@@ -204,6 +204,7 @@
 .soft, .opening { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: clamp(20px, 2.6vw, 34px); border-radius: 18px; background: var(--ice); }
 .soft h3, .opening h3 { font: 400 clamp(25px, 2.3vw, 32px)/1.12 var(--serif); letter-spacing: -.018em; }
 .soft > .pill { margin-top: auto; }
+.student img { width: 100%; max-width: 220px; aspect-ratio: 1; object-fit: cover; border-radius: 14px; }
 .opening { background: linear-gradient(170deg, #fbe7d2, #f6d3bb); }
 .opening.later { background: none; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 22%, transparent); }
 .opening h4 { margin-top: 8px; font: 600 17px/1.4 var(--sans); }

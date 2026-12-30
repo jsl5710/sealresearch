@@ -3,6 +3,7 @@ import people from '../data/people.json';
 import courses from '../data/courses.json';
 import { Dawn, Out } from '../components/Bits';
 import { asset, file, fmtPeriod } from '../lib/site';
+import { ALL_STUDENTS } from '../lib/students';
 
 const LINK_NAMES = { website: 'Website', cv: 'CV (PDF)', scholar: 'Google Scholar', orcid: 'ORCID', alphaxiv: 'alphaXiv', github: 'GitHub', twitter: 'Twitter/X' };
 
@@ -14,6 +15,22 @@ const Links = ({ links = {} }) => (
     {links.email && <a href={`mailto:${links.email}`}>{links.email}</a>}
   </p>
 );
+
+/* A student's card. The name and the button both open their research story. */
+const Student = ({ s }) => {
+  const story = s.steps.length > 0 && `#story/${s.id}`;
+  return (
+    <article className="soft student">
+      {s.photo && <img src={asset(s.photo)} alt="" width="320" height="320" loading="lazy" />}
+      <h3>{story ? <a href={story}>{s.name}</a> : s.name}</h3>
+      {s.role && <p className="dim">{s.role}</p>}
+      {s.country?.name && <p>From {s.country.name}</p>}
+      {s.bio && <p>{s.bio}</p>}
+      <Links links={s.links} />
+      {story && <a className="pill" href={story}>Research story<span className="sr-only"> of {s.name}</span></a>}
+    </article>
+  );
+};
 
 const People = () => {
   const { pi, students, alumni, collaborators } = people;
@@ -50,10 +67,11 @@ const People = () => {
         </ol>
       </section>
 
-      {students.length > 0 && (
+      {students.length + ALL_STUDENTS.length > 0 && (
         <section className="wrap">
           <h2 className="display small">Students and researchers</h2>
-          <div className="cards">
+          <div className={ALL_STUDENTS.length > 1 ? 'cards three' : ALL_STUDENTS.length ? 'cards two' : 'cards'}>
+            {ALL_STUDENTS.map((s) => <Student key={s.id} s={s} />)}
             {students.map((s) => (
               <article key={s.name} className="soft">
                 <h3>{s.name}</h3>
