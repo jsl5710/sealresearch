@@ -6,6 +6,7 @@
     "photo": "people/jason.jpg",
     "bio": "Dr. Jason Lucas leads the Secure and Ethical AI Lab. His research spans multilingual NLP across 79 languages, information integrity, and socio-technical AI safety, with work published at ACL, EMNLP, NAACL, KDD, and ICML.",
     "teachesCourseIds": [
+      "hacking-llms-spring27",
       "fair-ml-fall26"
     ],
     "appointments": [

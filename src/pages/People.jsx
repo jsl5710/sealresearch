@@ -28,7 +28,7 @@ const People = () => {
           <h2 className="display">{pi.name}</h2>
           <p className="role">{pi.role}<br />{pi.title}</p>
           <p className="big">{pi.bio}</p>
-          {teaches.length > 0 && <p>Teaches {teaches.map((c) => <a key={c.id} href="#courses">{c.title}, {c.term}</a>)}</p>}
+          {teaches.length > 0 && <p>Teaches {teaches.map((c, i) => <React.Fragment key={c.id}>{i > 0 && ' and '}<a href="#courses">{c.title}, {c.term}</a></React.Fragment>)}</p>}
           <Links links={pi.links} />
         </div>
       </section>

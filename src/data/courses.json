@@ -1,5 +1,31 @@
 [
   {
+    "id": "hacking-llms-spring27",
+    "title": "Hacking LLMs: Attack and Defense of AI-Driven Systems",
+    "code": "INFO 4871 / 5871",
+    "term": "Spring 2027",
+    "level": "Undergraduate + Graduate",
+    "institution": "CU Boulder",
+    "status": "upcoming",
+    "instructor": "Jason Lucas",
+    "meetingDays": "Thursday",
+    "meetingTime": "3:30 pm – 6:00 pm",
+    "location": "CASE E224",
+    "summary": "A hands-on, low-code course on the security of AI-driven systems, with large language models as the central case. Students learn to think like an attacker and build like a defender: they carry out prompt injection, jailbreak, poisoning, privacy, and agent attacks in controlled sandboxes, then set up and evaluate the defenses that answer them.",
+    "topics": [
+      "Threat modeling, scope, consent, and disclosure",
+      "Prompt injection, direct and indirect",
+      "Jailbreaks and multimodal attacks",
+      "Dialects and low-resource languages as an attack surface",
+      "Guardrails and honest evaluation",
+      "Agents and tools",
+      "Data poisoning and privacy attacks",
+      "Alignment and governance"
+    ],
+    "syllabusUrl": "",
+    "canvasUrl": "https://canvas.colorado.edu/"
+  },
+  {
     "id": "fair-ml-fall26",
     "title": "Fair Machine Learning",
     "code": "INFO 4615 / 5615",
