@@ -66,7 +66,7 @@ const AdminLoginModal = () => {
         </div>
       </form>
       <p className="mono text-xs text-mist/70 mt-6 leading-relaxed">
-        Client-side gate for admin-only UI (theme switcher).
+        Client-side gate for admin-only UI (budget).
         Sign-in persists per browser.
       </p>
     </Modal>
@@ -91,6 +91,37 @@ export const AdminLoginLink = ({ className = '' }) => {
       Admin sign in
     </button>
   );
+};
+
+// Keystroke shortcut: Shift+A pressed 5x within 2s opens the admin login modal.
+// The modal itself lives in AdminLogin.jsx; this component only fires openLogin().
+export const AdminKeystrokeListener = () => {
+  const { isAdmin, openLogin } = useTheme();
+  const [count, setCount] = useState(0);
+
+  React.useEffect(() => {
+    let last = 0;
+    const onKey = (e) => {
+      if (isAdmin) return;
+      if (e.shiftKey && e.key.toUpperCase() === 'A') {
+        const now = Date.now();
+        if (now - last > 2000) setCount(1);
+        else setCount(c => c + 1);
+        last = now;
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [isAdmin]);
+
+  React.useEffect(() => {
+    if (count >= 5) {
+      openLogin();
+      setCount(0);
+    }
+  }, [count, openLogin]);
+
+  return null;
 };
 
 export default AdminLoginModal;

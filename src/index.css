@@ -1,173 +1,29 @@
 @import "tailwindcss";
+@import "./site.css";
 
 /*
- * Three-theme system.
- * Semantic token names stay the same (ink, slate, paper, signal, ember, mist)
- * so no component needs to change; the values flip per data-theme attribute.
- *
- * ink    = base background surface
- * slate  = elevated card / glass surface
- * paper  = primary readable text on ink
- * mist   = secondary / muted text
- * signal = primary accent (links, chips, focus)
- * signal-soft = lighter accent (hover, secondary)
- * ember  = warm secondary accent (used for equity/humanity moments)
+ * The public pages are styled in site.css. What is left here serves the admin
+ * screens (budget, grants pipeline, sign-in), which use Tailwind utilities.
+ * Token names are unchanged from the earlier design; values follow the new one.
  */
-
 @theme {
-  /* Default = Dark Cinematic (original SEAL) */
-  --color-ink: #0B1929;
-  --color-slate: #1F2937;
-  --color-paper: #F8F5F0;
-  --color-mist: #94A3B8;
-  --color-signal: #22D3EE;
-  --color-signal-soft: #67E8F9;
-  --color-ember: #F5C147;
-
-  --font-serif: "Fraunces", "Iowan Old Style", Georgia, serif;
-  --font-sans: "Inter", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", "Fira Code", monospace;
-  --font-heading: var(--font-serif);
-}
-
-/*
- * Theme overrides. The default (:root / no data-theme) is dark-cinematic
- * because that's what the site's shipped as. When JS sets data-theme, the
- * cascade below takes over.
- */
-
-[data-theme="dark"] {
-  --color-ink: #0B1929;
-  --color-slate: #1F2937;
-  --color-paper: #F8F5F0;
-  --color-mist: #94A3B8;
-  --color-signal: #22D3EE;
-  --color-signal-soft: #67E8F9;
-  --color-ember: #F5C147;
-  --font-heading: var(--font-serif);
-}
-
-[data-theme="light"] {
-  /* Light Editorial (PAIR-inspired) */
-  --color-ink: #FBFAF7;
-  --color-slate: #FFFFFF;
-  --color-paper: #1A1A1A;
-  --color-mist: #5F6368;
-  --color-signal: #0F62FE;
-  --color-signal-soft: #4C8BFE;
-  --color-ember: #F5A623;
-  --font-heading: var(--font-serif);
-}
-
-[data-theme="pro"] {
-  /* Professional & Simple — institutional academic feel */
   --color-ink: #FFFFFF;
-  --color-slate: #F7F7F8;
-  --color-paper: #202124;
-  --color-mist: #6B7280;
-  --color-signal: #1F5AA1;
-  --color-signal-soft: #2D6DBD;
-  --color-ember: #1F5AA1;
-  --font-heading: var(--font-sans);
+  --color-slate: #EEF3F8;
+  --color-paper: #121A3A;
+  --color-mist: #5C6275;
+  --color-signal: #1F3FA8;
+  --color-signal-soft: #1F3FA8;
+  --color-ember: #A2501A;
+
+  --font-serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Hanken Grotesk", system-ui, sans-serif;
+  --font-mono: "Hanken Grotesk", system-ui, sans-serif;
 }
 
-/*
- * Typeface presets — independent of theme, so any font pairing can be
- * combined with any color theme. These MUST come after the [data-theme]
- * blocks above: both are single-attribute selectors (equal specificity),
- * so source order decides, and an explicit font choice should win over
- * the theme's default heading face.
- *
- * "editorial" is the shipped default and deliberately sets nothing — it
- * inherits whatever the active theme chose.
- *
- * Only Fraunces, Inter and JetBrains Mono are fetched from Google (see
- * index.html). The serif and system stacks below resolve to faces already
- * on the device, so switching preset costs no extra network request.
- */
-[data-font="modern"] {
-  --font-heading: var(--font-sans);
-}
-
-[data-font="classic"] {
-  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  --font-sans: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-  --font-heading: var(--font-serif);
-}
-
-[data-font="system"] {
-  --font-serif: ui-serif, Georgia, serif;
-  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --font-heading: var(--font-sans);
-}
-
-/*
- * Type scale. Everything in the app is sized in rem via Tailwind, so
- * moving the root font-size rescales the whole page proportionally —
- * spacing included — rather than only the text.
- *
- * Set on :root (not body) because rem resolves against the root element.
- * "normal" is the browser default of 16px and is left undeclared.
- */
-:root[data-fontsize="compact"] { font-size: 15px; }
-:root[data-fontsize="large"]   { font-size: 17.5px; }
-:root[data-fontsize="xlarge"]  { font-size: 19px; }
-
-/* Motion tokens (dark only — hidden in other themes by React conditional) */
-@theme {
-  --animate-drift: drift 12s ease-in-out infinite;
-  --animate-pulse-signal: pulse-signal 2.5s ease-in-out infinite;
-
-  @keyframes drift {
-    0%, 100% { transform: translate(0, 0); }
-    50% { transform: translate(20px, -30px); }
-  }
-  @keyframes pulse-signal {
-    0%, 100% { filter: drop-shadow(0 0 6px rgba(34, 211, 238, 0.4)); }
-    50% { filter: drop-shadow(0 0 20px rgba(34, 211, 238, 0.9)); }
-  }
-}
-
-@layer base {
-  html { scroll-behavior: smooth; }
-  html { transition: background-color 0.5s ease, color 0.5s ease; }
-
-  body {
-    @apply font-sans bg-ink text-paper transition-colors duration-500 selection:bg-signal/30;
-    overflow-x: hidden;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-heading);
-  }
-
-  .mono {
-    font-family: var(--font-mono);
-    color: var(--color-signal-soft);
-    letter-spacing: -0.01em;
-  }
-}
-
-/*
- * .glass — semantic surface that adapts per theme:
- *   Dark: blurred slate with cyan hairline
- *   Light: white card with hairline border, no blur
- *   Pro: pale grey surface, minimal border, no blur
- */
 @layer components {
-  .glass {
-    background: var(--glass-bg);
-    border: 1px solid var(--glass-border);
-    backdrop-filter: var(--glass-blur, none);
-    -webkit-backdrop-filter: var(--glass-blur, none);
-  }
-  .glass-strong {
-    background: var(--glass-strong-bg);
-    border: 1px solid var(--glass-strong-border);
-    backdrop-filter: var(--glass-strong-blur, none);
-    -webkit-backdrop-filter: var(--glass-strong-blur, none);
-  }
+  .glass { background: #fff; border: 1px solid #dfe3ec; }
+  .glass-strong { background: #f5f8fb; border: 1px solid #dfe3ec; }
+  .mono { color: inherit; }
 
   .btn-primary {
     @apply relative overflow-hidden px-8 py-3 bg-signal text-ink font-medium rounded-full
@@ -190,130 +46,4 @@
     @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono
            bg-ember/10 border border-ember/30 text-ember;
   }
-
-  .section-eyebrow {
-    @apply text-signal font-mono text-xs uppercase tracking-[0.3em] mb-4;
-  }
-}
-
-/* Per-theme glass values */
-:root, [data-theme="dark"] {
-  --glass-bg: rgba(31, 41, 55, 0.4);
-  --glass-border: rgba(34, 211, 238, 0.15);
-  --glass-blur: blur(12px);
-  --glass-strong-bg: rgba(31, 41, 55, 0.6);
-  --glass-strong-border: rgba(34, 211, 238, 0.25);
-  --glass-strong-blur: blur(16px);
-}
-[data-theme="light"] {
-  --glass-bg: #FFFFFF;
-  --glass-border: #EFEDE8;
-  --glass-blur: none;
-  --glass-strong-bg: #FFFFFF;
-  --glass-strong-border: #E5E4DF;
-  --glass-strong-blur: none;
-}
-[data-theme="pro"] {
-  --glass-bg: #FFFFFF;
-  --glass-border: #E5E7EB;
-  --glass-blur: none;
-  --glass-strong-bg: #F7F7F8;
-  --glass-strong-border: #E5E7EB;
-  --glass-strong-blur: none;
-}
-
-/* Handbook typography — inherits from theme tokens */
-.hb-content { color: var(--color-paper); opacity: 0.9; }
-.hb-content .hb-h2 { font-family: var(--font-heading); font-size: 2rem; margin: 3rem 0 1rem; font-weight: 600; color: var(--color-paper); }
-.hb-content .hb-h3 { font-family: var(--font-heading); font-size: 1.5rem; margin: 2.5rem 0 0.75rem; font-weight: 500; padding-bottom: 0.5rem; border-bottom: 1px solid var(--glass-border); color: var(--color-paper); }
-.hb-content .hb-h4 { font-family: var(--font-heading); font-size: 1.15rem; margin: 1.5rem 0 0.5rem; font-weight: 500; color: var(--color-paper); }
-.hb-content .hb-p  { color: var(--color-mist); line-height: 1.75; margin: 1rem 0; }
-.hb-content .hb-ul { list-style: disc; padding-left: 1.5rem; margin: 1rem 0; }
-.hb-content .hb-li { color: var(--color-mist); line-height: 1.75; margin: 0.5rem 0; }
-.hb-content .hb-hr { border: 0; border-top: 1px solid var(--glass-border); margin: 2.5rem 0; }
-.hb-content .hb-strong { color: var(--color-paper); font-weight: 600; }
-.hb-content .hb-em { font-style: italic; }
-.hb-content .hb-link { color: var(--color-signal); text-decoration: underline; text-decoration-color: color-mix(in oklab, var(--color-signal) 40%, transparent); text-underline-offset: 3px; transition: color 0.2s; }
-.hb-content .hb-link:hover { color: var(--color-signal-soft); }
-.hb-content .hb-code {
-  font-family: var(--font-mono);
-  font-size: 0.85em;
-  background: color-mix(in oklab, var(--color-signal) 8%, transparent);
-  border: 1px solid color-mix(in oklab, var(--color-signal) 15%, transparent);
-  padding: 0.1em 0.4em;
-  border-radius: 0.25rem;
-  color: var(--color-signal-soft);
-}
-
-.hb-tag {
-  display: inline-flex; align-items: center;
-  font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 0.05em;
-  padding: 0.1rem 0.5rem; border-radius: 9999px;
-  background: color-mix(in oklab, var(--color-signal) 10%, transparent);
-  border: 1px solid color-mix(in oklab, var(--color-signal) 20%, transparent);
-  color: var(--color-signal-soft);
-  vertical-align: baseline; line-height: 1.4;
-}
-.hb-tag-decide {
-  background: color-mix(in oklab, var(--color-ember) 12%, transparent);
-  border-color: color-mix(in oklab, var(--color-ember) 35%, transparent);
-  color: var(--color-ember);
-}
-.hb-tag-seal {
-  background: color-mix(in oklab, var(--color-signal) 12%, transparent);
-  border-color: color-mix(in oklab, var(--color-signal) 35%, transparent);
-  color: var(--color-signal);
-}
-
-/* Scrollbar — subtle in all themes */
-::-webkit-scrollbar { width: 8px; }
-::-webkit-scrollbar-track { background: var(--color-ink); }
-::-webkit-scrollbar-thumb {
-  background: color-mix(in oklab, var(--color-signal) 40%, transparent);
-  border-radius: 9999px;
-}
-::-webkit-scrollbar-thumb:hover { background: var(--color-signal); }
-
-/*
- * Hero backdrop tuning, per theme.
- *
- * The hero scrim is built from --color-ink, which is near-white on the two
- * light themes -- so the Earth photo underneath was being painted out
- * entirely on Professional & Simple, and washed to nothing on Light
- * Editorial. It only ever read correctly against the dark navy.
- *
- * Light themes therefore get a much weaker scrim, and the image leans on
- * contrast/brightness rather than opacity so a mostly-black photo does not
- * turn into a grey smudge on white.
- */
-:root,
-[data-theme="dark"] {
-  --hero-img-opacity: 0.30;
-  --hero-img-filter: none;
-  --hero-scrim-top: 70%;
-  --hero-scrim-mid: 60%;
-  --hero-scrim-bottom: 100%;
-}
-
-[data-theme="light"],
-[data-theme="pro"] {
-  --hero-img-opacity: 0.16;
-  --hero-img-filter: invert(1) hue-rotate(180deg) contrast(0.85);
-  --hero-scrim-top: 25%;
-  --hero-scrim-mid: 45%;
-  --hero-scrim-bottom: 92%;
-}
-
-.hero-media {
-  opacity: var(--hero-img-opacity);
-  filter: var(--hero-img-filter);
-}
-
-.hero-scrim {
-  background-image: linear-gradient(
-    to bottom,
-    color-mix(in srgb, var(--color-ink) var(--hero-scrim-top), transparent),
-    color-mix(in srgb, var(--color-ink) var(--hero-scrim-mid), transparent),
-    color-mix(in srgb, var(--color-ink) var(--hero-scrim-bottom), transparent)
-  );
 }

@@ -456,7 +456,7 @@ const BudgetSection = () => {
   const [editingExpense, setEditingExpense] = useState(null);
   const [tokenModalOpen, setTokenModalOpen] = useState(false);
 
-  if (!isAdmin) return null;
+  if (!isAdmin) return <div className="page"><p className="count">This page is for lab admins. Sign in from the footer.</p></div>;
 
   const { funds, expenses } = budget;
 
@@ -465,7 +465,7 @@ const BudgetSection = () => {
   const closeEditor = () => { setEditorOpen(false); setEditingExpense(null); };
 
   return (
-    <section id="budget" className="relative py-32 px-6 md:px-12 bg-slate/20">
+    <section id="budget" className="admin relative py-12 px-6 md:px-12">
       <div className="max-w-6xl mx-auto">
         <div className="flex items-center justify-center gap-3 mb-4">
           <span className="chip-ember">🔒 Admin only</span>

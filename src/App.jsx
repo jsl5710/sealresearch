@@ -1,102 +1,78 @@
-import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import React, { useEffect, useRef } from 'react';
 
-import { ThemeProvider, useTheme } from './theme/ThemeContext';
+import { ThemeProvider } from './theme/ThemeContext';
 import { BudgetProvider } from './theme/BudgetContext';
-import ThemeSwitcher, { AdminKeystrokeListener } from './components/ThemeSwitcher';
-import AdminLoginModal from './components/AdminLogin';
-
-import LoadingScreen from './components/LoadingScreen';
+import AdminLoginModal, { AdminKeystrokeListener } from './components/AdminLogin';
 import Navbar from './components/Navbar';
-import ScrollProgress from './components/ScrollProgress';
-import CursorEffect from './components/CursorEffect';
-import ParticleBackground from './components/ParticleBackground';
 import Footer from './components/Footer';
-
-import HeroSection from './sections/HeroSection';
-import MissionSection from './sections/MissionSection';
-import ResearchThemes from './sections/ResearchThemes';
-import ProjectsSection from './sections/ProjectsSection';
-import PeopleSection from './sections/PeopleSection';
-import PublicationsSection from './sections/PublicationsSection';
-import CoursesSection from './sections/CoursesSection';
-import NewsSection from './sections/NewsSection';
-import GrantsSection from './sections/GrantsSection';
-import ConferencesSection from './sections/ConferencesSection';
 import BudgetSection from './sections/BudgetSection';
-import JoinUsSection from './sections/JoinUsSection';
-import HandbookSection from './sections/HandbookSection';
-import ContactSection from './sections/ContactSection';
+import { useRoute } from './lib/route';
 
-/**
- * Particles run in every theme — colors, density, and opacity adapt in
- * ParticleBackground. Custom cursor stays dark-only (mix-blend-difference
- * behaves weirdly against light backgrounds).
+import Home from './pages/Home';
+import People from './pages/People';
+import Join from './pages/Join';
+import News from './pages/News';
+import Publications from './pages/Publications';
+import Courses from './pages/Courses';
+import Grants from './pages/Grants';
+import Conferences from './pages/Conferences';
+import Handbook from './pages/Handbook';
+
+/*
+ * Two looks, one site.
+ *   color: gradient opening and large serif titles (home, people, join)
+ *   plain: white page, thin line drawings, one large opening statement
+ *          (everything you read or look things up in)
  */
-const ThemeConditional = () => {
-  const { theme } = useTheme();
-  return (
-    <>
-      <ParticleBackground />
-      {theme === 'dark' && <CursorEffect />}
-    </>
-  );
+const PAGES = {
+  home: [Home, 'color'],
+  people: [People, 'color', 'People'],
+  join: [Join, 'color', 'Join Us'],
+  news: [News, 'plain', 'News'],
+  publications: [Publications, 'plain', 'Publications'],
+  courses: [Courses, 'plain', 'Courses'],
+  grants: [Grants, 'plain', 'Grants'],
+  conferences: [Conferences, 'plain', 'Conferences'],
+  handbook: [Handbook, 'plain', 'Handbook'],
+  budget: [BudgetSection, 'plain', 'Budget'],
 };
+const SITE = 'SEAL — Secure and Ethical AI Lab';
 
-function AppInner() {
-  const [loading, setLoading] = useState(true);
+function Site() {
+  const { page, anchor } = useRoute();
+  const [Page, look, name] = PAGES[page];
+  const main = useRef(null);
+  const first = useRef(true);
+
+  useEffect(() => { document.title = name ? `${name} · SEAL` : SITE; }, [name]);
+
+  useEffect(() => {
+    const target = anchor && document.getElementById(anchor);
+    if (target) target.scrollIntoView();
+    else window.scrollTo(0, 0);
+    // Tell screen readers the page changed, but leave the first load alone.
+    if (!first.current && !target) main.current?.focus({ preventScroll: true });
+    first.current = false;
+  }, [page, anchor]);
 
   return (
-    <div className="min-h-screen bg-ink">
-      <AnimatePresence>
-        {loading && <LoadingScreen onComplete={() => setLoading(false)} />}
-      </AnimatePresence>
-
-      {!loading && (
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 1 }}
-        >
-          <ThemeConditional />
-          <ScrollProgress />
-          <Navbar />
-
-          <main className="relative z-10">
-            <HeroSection />
-            <MissionSection />
-            <ResearchThemes />
-            <ProjectsSection />
-            <PeopleSection />
-            <PublicationsSection />
-            <CoursesSection />
-            <NewsSection />
-            <GrantsSection />
-            <ConferencesSection />
-            <BudgetSection />
-            <JoinUsSection />
-            <HandbookSection />
-            <ContactSection />
-          </main>
-
-          <Footer />
-          <ThemeSwitcher />
-          <AdminKeystrokeListener />
-          <AdminLoginModal />
-        </motion.div>
-      )}
+    <div className={`site ${look}`}>
+      <a className="skip" href="#content" onClick={(e) => { e.preventDefault(); main.current?.focus(); }}>Skip to content</a>
+      <Navbar page={page} plain={look === 'plain'} />
+      <main id="content" ref={main} tabIndex={-1} key={page}><Page /></main>
+      <Footer plain={look === 'plain'} />
+      <AdminKeystrokeListener />
+      <AdminLoginModal />
     </div>
   );
 }
 
-function App() {
-  return (
-    <ThemeProvider>
-      <BudgetProvider>
-        <AppInner />
-      </BudgetProvider>
-    </ThemeProvider>
-  );
-}
+const App = () => (
+  <ThemeProvider>
+    <BudgetProvider>
+      <Site />
+    </BudgetProvider>
+  </ThemeProvider>
+);
 
 export default App;

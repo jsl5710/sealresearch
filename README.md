@@ -6,8 +6,8 @@ Website for the Secure and Ethical AI Lab at the University of Colorado Boulder.
 
 - **React 19** + **Vite 7** — modern SPA
 - **Tailwind CSS v4** — design tokens in `src/index.css`
-- **Framer Motion** — scroll and micro-animations
-- Custom cursor + drifting data-node canvas background
+- **Framer Motion**: admin screens only
+- Pages are addressed by hash (`#news`, `#publications`); see `src/lib/route.js`
 
 ## Content model
 
@@ -36,18 +36,11 @@ Push to `main`. GitHub Actions builds and publishes to Pages.
 
 To deploy at a project-page URL (e.g. `https://jsl5710.github.io/sealresearch/`), the workflow sets `VITE_BASE=/sealresearch/`. For a custom domain or root user-page deployment, remove that env var from `.github/workflows/deploy.yml`.
 
-## Design tokens
+## Design
 
-Palette (in `src/index.css`):
+Public pages are styled in `src/site.css`; the admin screens use Tailwind utilities with tokens in `src/index.css`.
 
-| Token | Value | Use |
-|---|---|---|
-| `ink` | `#0B1929` | deep base |
-| `slate` | `#1F2937` | elevated surfaces / glass tint |
-| `signal` | `#22D3EE` | electric cyan — clarity, safety |
-| `signal-soft` | `#67E8F9` | lighter accent |
-| `ember` | `#F5C147` | warm gold — humanity, equity |
-| `paper` | `#F8F5F0` | warm off-white for text on dark |
-| `mist` | `#94A3B8` | muted body text |
+- **Color look** (home, people, join): gradient opening, large Newsreader titles.
+- **Plain look** (news, publications, courses, grants, conferences, handbook): white page, thin line drawings, one large opening statement in Hanken Grotesk. The drawings are in `src/components/Drawings.jsx`; News, Publications and Conferences are drawn from the JSON.
 
-Typography: **Fraunces** (display serif), **Inter** (body), **JetBrains Mono** (mono accents).
+The seal line art in `src/data/sealLines.js` is traced from `public/seal-logo.png`.
