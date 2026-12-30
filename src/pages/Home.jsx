@@ -58,7 +58,7 @@ const Home = () => {
       <Hero />
 
       <section className="mission wrap" id="mission">
-        <h2 className="display">Safety is a design constraint, not a downstream patch.</h2>
+        <h2 className="display">Safety is a design constraint from the start.</h2>
         <p className="big">{lab.mission}</p>
         <dl className="stats">
           {STATS.map(([k, v]) => <div key={v}><dd>{k}</dd><dt>{v}</dt></div>)}
@@ -67,8 +67,8 @@ const Home = () => {
 
       <section className="wrap" id="research">
         <div className="intro">
-          <h2 className="display">Four questions we're working on.</h2>
-          <p>Every project in the lab lives inside one — often more than one — of these four areas.</p>
+          <h2 className="display">Four areas we work in.</h2>
+          <p>Every project in the lab belongs to at least one of these four areas, and often to more than one.</p>
         </div>
         <div className="themes">
           {themes.map((t, i) => (
@@ -87,8 +87,8 @@ const Home = () => {
 
       <section className="wrap" id="projects">
         <div className="intro">
-          <h2 className="display">Themes, funding, outputs — in one place.</h2>
-          <p>Each project ties one or more research themes to the grants funding it and the papers, datasets, and tools it produces.</p>
+          <h2 className="display">Projects, funding, and outputs.</h2>
+          <p>Each project is listed with its research themes, the grants that fund it, and the papers, datasets, and tools it produces.</p>
         </div>
         {projectsData.projects.map((p) => <Project key={p.id} p={p} />)}
       </section>

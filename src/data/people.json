@@ -4,7 +4,7 @@
     "role": "Principal Investigator",
     "title": "Assistant Professor, CU Boulder",
     "photo": "people/jason.jpg",
-    "bio": "Dr. Jason Lucas leads the Secure and Ethical AI Lab. His research spans multilingual NLP across 79 languages, information integrity, and socio-technical AI safety — with published work in ACL, EMNLP, NAACL, KDD, and ICML.",
+    "bio": "Dr. Jason Lucas leads the Secure and Ethical AI Lab. His research spans multilingual NLP across 79 languages, information integrity, and socio-technical AI safety, with work published at ACL, EMNLP, NAACL, KDD, and ICML.",
     "teachesCourseIds": [
       "fair-ml-fall26"
     ],
@@ -77,7 +77,7 @@
       {
         "role": "Senior Researcher",
         "program": "JSALT 2026 Workshop on Uncertainty-Aware Health Coaching",
-        "organization": "Johns Hopkins University — Center for Language and Speech Processing",
+        "organization": "Johns Hopkins University, Center for Language and Speech Processing",
         "location": "Baltimore, MD",
         "start": "2026-06",
         "end": "2026-08",
@@ -106,10 +106,10 @@
   },
   "students": [
     {
-      "name": "Open — PhD Position",
+      "name": "Open PhD position",
       "role": "PhD Student",
       "photo": "people/placeholder.svg",
-      "bio": "We are actively recruiting PhD students interested in multilingual NLP, AI safety, or algorithmic fairness. See Join Us.",
+      "bio": "We are recruiting PhD students interested in multilingual NLP, AI safety, or algorithmic fairness.",
       "links": {}
     }
   ],
@@ -118,7 +118,7 @@
     {
       "name": "Dr. Dongwon Lee",
       "role": "Advisor & Collaborator",
-      "affiliation": "Penn State — PIKE Lab",
+      "affiliation": "Penn State, PIKE Lab",
       "links": {
         "website": "https://pike.psu.edu/dongwon/"
       }

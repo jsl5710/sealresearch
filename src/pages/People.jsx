@@ -20,7 +20,7 @@ const People = () => {
   const teaches = (pi.teachesCourseIds || []).map((id) => courses.find((c) => c.id === id)).filter(Boolean);
   return (
     <>
-      <Dawn title="The humans behind the work." tone="left" />
+      <Dawn title="The people behind the work." tone="left" />
 
       <section className="wrap pi">
         <img src={asset(pi.photo)} alt={pi.name} width="1254" height="1254" />
@@ -34,7 +34,7 @@ const People = () => {
       </section>
 
       <section className="wrap">
-        <h2 className="display small">Appointments and trajectory</h2>
+        <h2 className="display small">Appointments</h2>
         <ol className="posts">
           {pi.appointments.map((a) => (
             <li key={a.role + a.program}>

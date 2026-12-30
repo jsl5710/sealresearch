@@ -12,9 +12,9 @@ const Grants = () => {
   const awarded = data.grants.filter((g) => AWARDED.has(g.status)).sort((a, b) => (b.date || '').localeCompare(a.date || ''));
   return (
     <div className="page">
-      <Statement lead="Funding & opportunities.">Funding supporting SEAL's research across internal CU Boulder programs, federal agencies, and industry sponsors.</Statement>
+      <Statement lead="Funding and opportunities.">Funding for SEAL's research from internal CU Boulder programs, federal agencies, and industry sponsors.</Statement>
       <WaterDrawing />
-      <Block title="Awarded & Active" note={`${awarded.length} grants`}>
+      <Block title="Awarded and active" note={`${awarded.length} grants`}>
         <ol className="entries">
           {awarded.map((g) => (
             <li key={g.id}>

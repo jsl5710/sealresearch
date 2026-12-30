@@ -3,11 +3,11 @@ import courses from '../data/courses.json';
 import { Block, Out, Statement } from '../components/Bits';
 import { ThresholdDrawing } from '../components/Drawings';
 
-const STATUS = { upcoming: 'Upcoming', active: 'In Session', past: 'Past' };
+const STATUS = { upcoming: 'Upcoming', active: 'In session', past: 'Past' };
 
 const Courses = () => (
   <div className="page">
-    <Statement lead="Teaching at CU Boulder.">Coursework taught by SEAL faculty. Syllabi and materials are shared here when available.</Statement>
+    <Statement lead="Teaching at CU Boulder.">Courses taught by SEAL faculty. Syllabi and materials are shared here when available.</Statement>
     <ThresholdDrawing />
     {courses.map((c) => (
       <Block key={c.id} title={c.title} note={<>{c.code}<br />{c.term}, {STATUS[c.status] || STATUS.past}</>}>

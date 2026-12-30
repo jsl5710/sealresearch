@@ -11,8 +11,8 @@ const Handbook = () => {
   return (
     <div className="page">
       <Statement lead="How the lab works.">
-        SEAL's operating norms — culture, authorship, communication, project lifecycle, wellbeing, and data ethics.
-        Written down so that how the lab works is visible before you join it.
+        SEAL's operating norms for culture, authorship, communication, project lifecycle, wellbeing, and data ethics,
+        written down so that you can read them before you join.
       </Statement>
       <RosetteDrawing />
       <div className="book">

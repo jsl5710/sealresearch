@@ -3,7 +3,7 @@
     {
       "name": "AI Deadlines (mlciv.com)",
       "url": "https://mlciv.com/ai-deadlines/?sub=ML,CV,CG,NLP,RO,SP,DM,AP,KR,HCI,EDU",
-      "note": "Deadlines are cross-checked against mlciv.com/ai-deadlines. Unconfirmed deadlines are marked TBA rather than guessed."
+      "note": "Used to cross-check the deadlines on this page."
     },
     {
       "name": "ConferenceDeadlines.com (CS)",
@@ -43,7 +43,7 @@
       "start": "2026-07-02",
       "end": "2026-07-07",
       "status": "presented",
-      "note": "Presented DIA-HARM — Social Impact Paper Award. Jason served as Area Chair.",
+      "note": "Presented DIA-HARM, which won the Social Impact Paper Award. Jason served as Area Chair.",
       "site": "https://2026.aclweb.org/",
       "cfp": "",
       "deadlines": [],
@@ -103,7 +103,7 @@
       "start": null,
       "end": null,
       "status": "targeting",
-      "note": "Watching Datasets & Benchmarks track for a BLUFF-style extension. Dates and deadlines TBA.",
+      "note": "Watching the Datasets & Benchmarks track for a BLUFF-style extension. Dates and deadlines TBA.",
       "site": "https://neurips.cc/",
       "cfp": "",
       "deadlines": [],
@@ -188,7 +188,7 @@
       "start": null,
       "end": null,
       "status": "targeting",
-      "note": "Natural home for the dialect-fairness and community-led harm-spec work. Dates and deadlines TBA.",
+      "note": "A good fit for the dialect-fairness and community-led harm-specification work. Dates and deadlines TBA.",
       "site": "https://facctconference.org/",
       "cfp": "",
       "deadlines": [],
@@ -252,7 +252,7 @@
       "start": "",
       "end": "",
       "status": "targeting",
-      "note": "Jason serves on the programme committee.",
+      "note": "Jason serves on the program committee.",
       "site": "",
       "cfp": "",
       "deadlines": [],
@@ -270,7 +270,7 @@
       "start": "2022-05-26",
       "end": "2022-05-26",
       "status": "presented",
-      "note": "Detecting False Claims in Low-Resource Regions — the lab's Caribbean case study.",
+      "note": "Detecting False Claims in Low-Resource Regions, the lab's Caribbean case study.",
       "site": "",
       "cfp": "",
       "deadlines": [],

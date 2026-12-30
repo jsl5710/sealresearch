@@ -6,19 +6,19 @@ import { PapersDrawing } from '../components/Drawings';
 import { themeOf, themeShort } from '../lib/site';
 
 const TYPES = [
-  ['journal', 'Journal Articles'], ['chapter', 'Book Chapters'], ['conference', 'Conference Papers'],
-  ['workshop', 'Workshop Papers'], ['preprint', 'Under Review / In Preparation'], ['thesis', 'Dissertation & Theses'],
+  ['journal', 'Journal articles'], ['chapter', 'Book chapters'], ['conference', 'Conference papers'],
+  ['workshop', 'Workshop papers'], ['preprint', 'Under review or in preparation'], ['thesis', 'Dissertation and theses'],
 ];
 
 const Publications = () => {
   const [theme, setTheme] = useState('all');
   const shown = publications.filter((p) => theme === 'all' || p.themes.includes(theme));
-  const options = [{ id: 'all', label: 'All Themes', count: publications.length },
+  const options = [{ id: 'all', label: 'All themes', count: publications.length },
     ...themes.map((t) => ({ id: t.id, label: themeShort(t), count: publications.filter((p) => p.themes.includes(t.id)).length }))];
 
   return (
     <div className="page">
-      <Statement lead="Peer-reviewed research.">Filter by theme; papers group by type below. Author names in bold denote lab members.</Statement>
+      <Statement lead="Peer-reviewed research.">Papers are grouped by type, and you can filter them by theme. Lab members' names are in bold.</Statement>
       <PapersDrawing papers={publications} theme={theme} />
       <Choices label="Theme" options={options} value={theme} onChange={setTheme} />
       {TYPES.map(([id, label]) => {

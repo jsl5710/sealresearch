@@ -38,7 +38,7 @@ const PAGES = {
   story: [Story, 'plain', 'Research Story'],
   budget: [BudgetSection, 'plain', 'Budget'],
 };
-const SITE = 'SEAL — Secure and Ethical AI Lab';
+const SITE = 'SEAL: Secure and Ethical AI Lab';
 
 function Site() {
   const { page, anchor } = useRoute();

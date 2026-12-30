@@ -30,7 +30,7 @@ const Footer = ({ plain }) => (
         {lab.location}
       </address>
     </div>
-    <p className="legal">&copy; {new Date().getFullYear()} {lab.name}. Built with care in Boulder, CO. <AdminLoginLink /></p>
+    <p className="legal">&copy; {new Date().getFullYear()} {lab.name}. Built in Boulder, CO. <AdminLoginLink /></p>
   </footer>
 );
 

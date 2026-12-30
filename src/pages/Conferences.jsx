@@ -43,11 +43,11 @@ const Conferences = () => {
 
   return (
     <div className="page">
-      <Statement lead="Where we show up.">Venues we've presented at, are attending, or are targeting for submission — with paper deadlines counted down to the day.</Statement>
+      <Statement lead="Where we publish and present.">Venues we've presented at, are attending, or are targeting for submission, with paper deadlines counted down to the day.</Statement>
       <VenuesDrawing venues={meetings} />
       <div className="filters">
         <Choices label="Time" value={when} onChange={setWhen} options={[{ id: 'upcoming', label: 'Upcoming' }, { id: 'past', label: 'Past' }, { id: 'all', label: 'All' }]} />
-        <Choices label="Field" value={field} onChange={setField} options={[{ id: 'all', label: 'All Fields' }, ...data.fields]} />
+        <Choices label="Field" value={field} onChange={setField} options={[{ id: 'all', label: 'All fields' }, ...data.fields]} />
       </div>
       <Block title="Conferences" note={`${shown.length} shown`}>
         {shown.length > 0
@@ -55,19 +55,19 @@ const Conferences = () => {
           : <p>No conferences match this filter.</p>}
       </Block>
       {journals.length > 0 && (
-        <Block title="Journals" note="Rolling submissions rather than a deadline, so these sit outside the countdown above.">
+        <Block title="Journals" note="Submissions are rolling, so these have no countdown.">
           <ol className="entries wide">{journals.map((c) => <Entry key={c.id} c={c} now={now} />)}</ol>
         </Block>
       )}
-      <Block title="Canonical sources">
-        <p>Deadlines are cross-checked against the trackers below. Where a CFP isn't posted yet, we mark deadlines TBA rather than guess.</p>
+      <Block title="Deadline sources">
+        <p>We cross-check deadlines against the trackers below and mark a deadline TBA until the call for papers is posted.</p>
         <ul className="plainlist">
           {data.sources.map((s) => <li key={s.url}><Out href={s.url}>{s.name}</Out><p>{s.note}</p></li>)}
         </ul>
         <h3>Coming soon: automated tracker</h3>
         <p>
-          Same Phase-3 backbone as Grants: a scheduled agent will poll the mlciv.com feed and conference sites, surface
-          deadline changes, and auto-PR updates to conferences.json — so the countdowns never go stale.
+          A scheduled agent will check the mlciv.com feed and conference sites, flag deadline changes, and propose updates to
+          this page.
         </p>
       </Block>
     </div>
