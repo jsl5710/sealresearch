@@ -1,244 +1,487 @@
-# SEAL Lab Handbook (Skeleton v1)
+# SEAL Lab Handbook
 
-*Secure and Ethical AI Research Lab · University of Colorado Boulder · Department of Information Science*
+*Secure and Ethical AI Lab (SEAL) · University of Colorado Boulder · Department of Information Science*
 
-*Version 1.0 · Last updated: [DATE] · Maintained by: Jason Lucas*
+*Version 1.1 · Last updated: December 2026 · Maintained by: Jason Lucas*
 
 ---
 
 ## How to read this document
 
-This handbook exists so that the norms that make SEAL work well are visible, explicit, and revisable — rather than tacit knowledge that new members have to guess at. Every section here is a norm the PI is currently committing to. If something in this document doesn't match how the lab actually operates, that's a bug: either the norm needs to change or the practice does, and either way it should be flagged.
+This handbook states how SEAL works, so that new members do not have to guess. Each section describes a norm the PI is committing to. If something here does not match how the lab operates, say so: either the norm or the practice needs to change.
 
-Markers you'll see in this skeleton:
-
-- **[DECIDE]** — the PI needs to choose between real options here; the current text is a placeholder.
-- **[SEAL-SPECIFIC]** — this is a norm tied to something distinctive about SEAL's work (multilingual data, community collaborations, dialect-sensitive research), and shouldn't be generic-labbed.
-- **[OPTIONAL]** — worth having eventually, not strictly needed on day one.
-
-The handbook is a living document. Members can propose changes at any time; changes affecting the whole lab are discussed in group meeting.
+The handbook is a living document. Members can propose changes at any time, and changes that affect the whole lab are discussed in group meeting. Where the handbook and university policy differ, university policy applies.
 
 ---
 
-## 1. Welcome and Mission
+## 1. Welcome and mission
 
-Welcome to SEAL. The Secure and Ethical AI Research Lab studies how language variation shapes both the harms and the defenses of modern AI systems. Our research is organized around four pillars — Multilingual NLP and Low-Resource AI; Trustworthy AI, Safety, and Information Integrity; Ethical and Equitable AI; and Human-Centered AI — with a signature focus on dialect-conditioned adversarial vulnerabilities in LLM safety guardrails and on evaluation infrastructure for underrepresented languages.
+Welcome to SEAL. The Secure and Ethical AI Lab studies how language variation shapes both the harms and the defenses of modern AI systems. Our research has four pillars: Multilingual NLP and Low-Resource AI; Trustworthy AI, Safety, and Information Integrity; Ethical and Equitable AI; and Human-Centered AI. Our signature focus is on dialect-conditioned adversarial vulnerabilities in LLM safety guardrails and on evaluation infrastructure for underrepresented languages.
 
-The lab exists to do research that would not be done, at the depth we think it deserves, if we did not do it. That framing should shape what problems we pick up and what problems we decline.
-
----
-
-## 2. Lab Values and Culture
-
-We commit to a small number of values that we think are load-bearing for the kind of work SEAL does. They are stated as norms, not aspirations.
-
-**Research is a public good.** We publish, open-source, and share what we can. When we can't share something (community-owned data, in-review manuscripts, work under NDA), we say so and explain why. Secrecy is not the default; it's an exception that has to be justified.
-
-**Rigor before novelty.** A boring result done carefully is more valuable than a novel result done sloppily. We test our own claims harder than any reviewer will, and we expect the same of each other. Failure to replicate our own numbers is a serious matter, not a routine one.
-
-**Communities are collaborators, not data sources.** Much of our work touches communities whose languages and dialects have historically been extracted from without consent or benefit. Our default is engagement, not extraction. [SEAL-SPECIFIC] Section 12 makes this concrete.
-
-**Care about each other.** We're a small lab; the wellbeing of every member is legible to the rest. Nobody is expected to work while sick, grieving, in crisis, or observing religious or cultural obligations. The lab is stronger when members are supported, and the PI would rather lose a paper deadline than lose a person.
-
-**Failure is public.** Failed experiments, rejected papers, and abandoned projects are presented in group meeting alongside successes. This is not optional lab performance art; it's the mechanism by which the lab learns and by which new members learn that failure is normal.
-
-**Disagreement is expected.** Disagreeing with the PI or with senior members is not just permitted — it's part of the job. Silence in the face of what you think is a bad idea is a failure of your responsibility to the lab.
+The lab exists to do research that would not otherwise be done at the depth we think it deserves. That should shape which problems we take up and which we decline.
 
 ---
 
-## 3. Authorship and Credit
+## 2. Lab values and culture
 
-Authorship disputes are the single most common source of lasting damage in academic labs, and they almost always come from norms that were left implicit. This section is deliberately explicit.
+### Research is a public good
 
-**Default framework.** We use the [CRediT taxonomy](https://credit.niso.org/) for contribution documentation on every paper. Every author writes their own CRediT contributions before submission; the first author aggregates them into the paper.
+We publish, open-source, and share what we can. When we cannot share something, such as community-owned data, manuscripts in review, or work under NDA, we say so and explain why. Secrecy is an exception that has to be justified.
 
-**Order.** Our default is: first author is the person who did the most research work (typically a student or postdoc); the PI is last author; middle authors are ordered by contribution, with ties broken alphabetically. Equal-first-authorship is available and is used, not avoided.
+### Rigor before novelty
 
-**Adding and removing authors.** Authors are added to a project's Overleaf/GitHub *when they are first invited to contribute*, not the week before submission. If someone stops contributing partway, the authorship conversation happens explicitly — it is not left for the first author to worry about alone.
+A careful, unexciting result is worth more than a novel result done carelessly. We test our own claims harder than any reviewer will, and we expect the same of each other. Failure to replicate our own numbers is a serious matter.
 
-**Advisor role.** The PI's contribution is typically supervision, conceptualization, funding, and writing. This does not entitle the PI to first-author position on student work. If the PI ever becomes first author on a paper primarily driven by a student, that is an exceptional situation that has been explicitly discussed and agreed with the student.
+### Communities are collaborators
 
-**Disputes.** Authorship disagreements are raised with the PI as early as possible. If the PI is party to the dispute, disputes are raised with [DECIDE: Dept Chair / an agreed-on external mentor / an ombudsperson]. No paper is submitted with unresolved authorship questions.
+Much of our work touches communities whose languages and dialects have been used by researchers without consent or benefit. We engage with those communities as collaborators and do not treat them only as sources of data. Section 12 sets out what this requires.
 
-**Acknowledgments.** We acknowledge contributions that don't rise to authorship — annotators, data providers, informal reviewers, community consultants. [SEAL-SPECIFIC] For community-sourced data, we discuss with community collaborators whether they want to be acknowledged, co-authored, or neither, and we honor that.
+### Care about each other
 
----
+We are a small lab, and we notice how each other is doing. Nobody is expected to work while sick, grieving, in crisis, or observing religious or cultural obligations. The PI would rather miss a paper deadline than lose a person.
 
-## 4. Communication Norms
+### Failure is shared
 
-**Primary channels.** Slack for lab-internal, day-to-day communication; email for external communication and anything that needs a formal record; GitHub/Overleaf for code and paper collaboration; [DECIDE: Notion / Coda / shared Google Drive] for lab-wide documents. Text messages are for logistics and emergencies only.
+Failed experiments, rejected papers, and abandoned projects are presented in group meeting alongside successes. This is how the lab learns, and how new members see that failure is normal.
 
-**Response expectations.** During normal working hours (roughly 9am–5pm Mountain, Mon–Fri), Slack replies within one working day are expected. Email replies within two working days. Outside those hours: no response expected, ever. If something is truly urgent, say so explicitly.
+### Disagreement is expected
 
-**Not online ≠ not working.** Nobody's productivity is measured by Slack presence, response speed, or hours visible on calendar. Deep work often looks like being offline. The PI's own working hours are irregular by necessity; do not treat late-night or weekend messages from the PI as an expectation to respond in kind. When in doubt, wait until Monday.
-
-**Meetings vs. async.** Default is async. A meeting is called when: (a) a decision needs to be made and back-and-forth would be faster live, (b) a research idea needs collaborative thinking that doesn't work in writing, or (c) something is emotionally difficult and shouldn't be handled in text. Everything else — updates, questions, feedback on drafts — goes async first.
-
-**PI availability.** The PI holds [DECIDE: N] office hours per week open to lab members without appointment, plus [DECIDE: weekly / biweekly] scheduled 1:1s with each direct advisee. For anything urgent outside those, Slack DM.
+Disagreeing with the PI or with senior members is part of the job. If you think an idea is a bad one, you have a responsibility to the lab to say so.
 
 ---
 
-## 5. Meeting Structure
+## 3. Authorship and credit
 
-**Weekly group meeting.** [DECIDE: day and time] · 90 minutes · all lab members. Format alternates: one week is research updates (each member: 3 min on what they did, what's blocking them, what they want feedback on), the other is a reading or topic (one member presents a paper, dataset, or emerging topic). Once a month, one slot is a *failure post-mortem*: a failed experiment, a rejection, an abandoned line of work, presented by a volunteer.
+Authorship disputes cause lasting damage in academic labs, often because the norms were never stated. This section states ours.
 
-**1:1s.** The PI meets weekly with every direct advisee, 30 minutes. The agenda is co-owned: the advisee brings the running list. Discussions cover current project state, blockers, career development, and anything else. Weekly frequency is the default for first-year PhD students; senior students can move to biweekly if it works better for them.
+### Who is an author
 
-**Project meetings.** For any paper with more than two lab authors, a standing project meeting is set up: [DECIDE: weekly / biweekly], with clear ownership of agenda, notes, and action items. When the paper submits, the meeting either dissolves or converts explicitly into a new project.
+An author has contributed to the design of the work or to its data and analysis, has helped draft or revise the paper, has approved the final version, and is accountable for it. These follow the criteria that CU Boulder describes in its [authorship guidance](https://www.colorado.edu/facultyaffairs/2026/10/07/authorship-disputes). Funding alone does not make someone an author. The same criteria apply to volunteers and external collaborators.
 
-**Admin check.** Once a month, the PI does a 30-minute admin sync with each advisee: paperwork, funding, deadlines, upcoming applications, milestones. Kept separate from research 1:1s so admin doesn't crowd out research thinking.
+### Contribution records
 
-**Semester planning.** Every semester, each lab member writes a one-page plan: research goals, coursework, milestones, career development, personal constraints. Discussed with the PI in the first two weeks of the semester and revisited at the halfway point.
+We use the [CRediT taxonomy](https://credit.niso.org/) to document contributions on every paper. Every author writes their own CRediT contributions before submission, and the first author compiles them.
 
-**Retreat.** [OPTIONAL] Once per semester, half-day off-campus lab retreat — research vision, big-picture direction, culture check-in. Rotating host.
+### Order
 
----
+By default, the first author is the person who did the most research work, typically a student or postdoc. The PI is last author. Middle authors are ordered by contribution, with ties broken alphabetically. Equal first authorship is available, and we use it when it is accurate.
 
-## 6. Project Lifecycle
+### Adding and removing authors
 
-**Proposal.** Every project starts with a short (1–2 page) proposal doc: motivation, research question, why now, related work, proposed method, expected artifacts, risk of failure, kill criteria. Discussed with the PI before work begins. Nobody starts a serious project on speculation.
+Authorship is discussed when a project starts and written into the project proposal. Authors are added to a project's Overleaf and GitHub when they are first invited to contribute, well before submission. If someone stops contributing partway, the team discusses authorship openly, and the first author is not left to handle it alone.
 
-**Milestones.** Each project defines its own milestones at proposal time. At each milestone, the project team meets with the PI to review: are we on track? Have we learned something that changes the plan? Are the kill criteria met?
+### The PI's role
 
-**Kill criteria.** Every project defines, at proposal time, the conditions under which we would abandon it. This is the single most important discipline in the project lifecycle. The default norm is: if kill criteria are met, the project is paused or ended, and the team writes a short internal retrospective. This is not a failure of the researcher; it is what the lab is supposed to do. **A member who kills a project when they should has done their job well.**
+The PI's contribution is typically supervision, conceptualization, funding, and writing. This does not entitle the PI to the first-author position on student work. If the PI is ever first author on a paper driven primarily by a student, that is an exception discussed and agreed with the student.
 
-**Writing.** Papers are drafted in Overleaf. The first author owns the draft. The PI's default is: heavy feedback on structure and framing at the outline stage, moderate feedback on the full draft, lighter feedback on the final polish. Aim for the PI to see a full draft at least three weeks before the submission deadline. Later drafts get proportionally less feedback.
+### Disputes
 
-**Submission.** No paper is submitted without: PI signoff, complete author list with resolved order, all authors having read the final version, code and data plan agreed, artifacts prepared for release if applicable.
+Raise authorship disagreements with the PI as early as possible. If the PI is a party to the dispute, or you would rather not start with the PI, go to the [Ombuds Office](https://www.colorado.edu/ombuds/), which is confidential, impartial, and informal. If that does not resolve it, go to the department chair. CU Boulder's [guidance on authorship disputes](https://www.colorado.edu/facultyaffairs/2026/10/07/authorship-disputes) describes these steps and says where to report possible research misconduct. No paper is submitted with unresolved authorship questions.
 
-**Post-submission.** Every submitted paper gets a one-page internal writeup: what we did, what worked, what didn't, what we'd do differently. Filed in the lab knowledge base for future members.
+### Acknowledgments
 
----
-
-## 7. Onboarding (First 90 Days)
-
-Every new lab member — PhD, postdoc, MS, undergraduate — walks through a structured onboarding. The full checklist lives in the lab knowledge base; the outline is here.
-
-**Week 1.** Handbook read and signed off; accounts set up (Slack, GitHub, Overleaf, cluster access, [DECIDE: Notion / Coda]); IT and building access; introductory 1:1 with the PI; introductory 1:1s scheduled with every current lab member.
-
-**Weeks 2–4.** Reading list: 5–10 papers spanning SEAL's four pillars, plus 2–3 papers from the member's immediate project area. Weekly 1:1 with the PI on what they read, what they'd want to work on, and what's unclear. Pair up with a peer mentor (see below).
-
-**Weeks 5–8.** Initial project scoped and proposed. First presentation to group meeting (a paper reading or the member's own past work). Baseline lab tooling comfort: cluster jobs run, one small code contribution merged, one paper feedback round given.
-
-**Weeks 9–12.** First real deliverable committed and progressing. Semester plan written. First failure or blocker experienced and discussed openly.
-
-**Peer mentor.** Every new member is paired with a peer mentor from the existing lab. The peer mentor's job is not to advise research; it's to be the person the new member can ask "is this normal?" without feeling like they should already know. Peer mentorship is a career-development skill and is treated as such.
-
-**PI's first-90-days commitment.** Weekly 1:1s, not biweekly. Slower feedback on drafts is fine; faster feedback on onboarding questions is essential. The PI reads the semester plan carefully and pushes back where it seems off.
+We acknowledge contributions that do not amount to authorship, including those of annotators, data providers, informal reviewers, and community consultants. An annotator who also meets the authorship criteria above is offered authorship, and this is agreed before annotation begins. For community-sourced data, we ask community collaborators whether they want to be acknowledged, to be co-authors, or neither, and we honor the answer.
 
 ---
 
-## 8. Wellbeing and Inclusion
+## 4. Communication norms
 
-**Workload.** Paid appointments in the lab follow CU Boulder norms: PhD students on assistantship are typically appointed at 20 hours per week (0.5 FTE GRA/GTA), sometimes 10 hours per week (0.25 FTE); undergraduate and MS RAs are usually appointed for 5–10 hours per week during term. International students on F-1 visas are legally capped at 20 hours per week of on-campus employment during the academic year (up to 40 during official university breaks). These are the paid appointment hours, and the lab does not ask members to exceed them.
+### Channels
 
-PhD study itself — coursework, qualifying exam preparation, and self-directed dissertation research — is your degree, not employment, and is not tracked in hours or policed by the PI. What we do track is sustainability. Sustained overwork is not a signal of dedication; it is a signal that something is wrong. If work is regularly consuming evenings and weekends outside of a short pre-deadline push, that is a conversation with the PI, not a private problem.
+- Slack for day-to-day communication within the lab.
+- Email for external communication and anything that needs a formal record.
+- GitHub and Overleaf for code and papers.
+- The lab workspace, a shared Google Drive folder, for lab-wide documents.
+- Text messages for logistics and emergencies only.
 
-[SEAL-SPECIFIC] International students on F-1 or J-1 status: raise any visa- or funding-timeline concerns with the PI early. The lab plans milestones and funding around your status, not the other way around.
+### Response expectations
 
-**Vacation and rest.** PhD students and postdocs are expected to take real vacation — at least [DECIDE: 3–4] weeks per year of full disconnection from work, in addition to university holidays. The PI takes vacation and expects the lab to see this as normal.
+Working hours are roughly 9 a.m. to 5 p.m. Mountain Time, Monday to Friday. During those hours, reply on Slack within one working day and to email within two. Outside those hours, no response is expected. If something is urgent, say so explicitly. Members in other time zones follow the same response times within their own working day.
 
-**Illness and personal circumstances.** Nobody works while sick. Nobody is asked to justify a personal or family emergency. If a deadline needs to slip, it slips.
+### Being offline
 
-**Mental health.** Graduate school is unusually hard on mental health. [CU-SPECIFIC: link to CU Boulder counseling services, ombuds, disability services] Talking to the PI about mental health is fine and does not affect professional standing. The PI is not a therapist and will not try to be one.
+Nobody's productivity is measured by Slack presence, response speed, or hours visible on a calendar. Focused work often means being offline. The PI's own hours are irregular, so a late-night or weekend message from the PI does not call for a reply until the next working day.
 
-**Accessibility.** The lab commits to accessibility in meetings, publications, and materials: captions when possible, screen-reader-compatible documents, physical space arranged for accessibility, flexible attendance for meetings. Members with accessibility needs are invited to raise them at any time.
+### Meetings and asynchronous work
 
-**Discrimination and harassment.** SEAL does not tolerate discrimination, harassment, or bullying of any kind — including from the PI. Reports can be raised with the PI, the department chair, or CU Boulder's Office of Institutional Equity and Compliance, depending on the situation. Retaliation against anyone who raises a concern in good faith is itself a serious violation.
+Our default is asynchronous. We call a meeting when a decision would be faster to reach live, when a research idea needs to be worked out together, or when something is emotionally difficult and should not be handled in text. Updates, questions, and feedback on drafts are written first.
 
-**Time zones and family.** Meetings are scheduled to accommodate lab members with caregiving responsibilities and, where possible, international collaborators' time zones. Standing meetings are avoided during predictable school pickup hours where they conflict for members.
+### PI availability
 
----
-
-## 9. Compute, Data, and Tools
-
-**Compute.** The lab uses [DECIDE: CU Research Computing (Alpine/Blanca) / dedicated SEAL cluster resources / cloud (AWS/Azure/GCP credits)]. Allocation is: [DECIDE — default policy]. Job scheduling etiquette: don't hog interactive nodes; long jobs go to batch queues; if you kill a node, tell the group.
-
-**Data.** All lab data lives in [DECIDE: named location]. Personal copies on laptops are permitted for active work but are not the source of truth. Data with any sensitivity (community-sourced, human-subjects, licensed) has additional handling rules — see Section 12.
-
-**Code.** All lab code lives in the [DECIDE: SEAL GitHub organization]. Every project has a repo from day one; even exploratory work goes in a repo. README, environment file, and a `reproduce.md` are the minimum for any repo that supports a paper. Code is released publicly at paper acceptance unless there is a specific reason not to (discussed with the PI).
-
-**Tools we standardize on.** [DECIDE: Overleaf for papers; GitHub for code; Slack for chat; Notion or Coda for knowledge base; Zotero group library for references; W&B or similar for experiment tracking.] Members can use whatever additional tools they like personally; deliverables that other lab members interact with use the shared stack.
-
-**Backups.** Everything important is in a system that backs itself up (GitHub, Overleaf, cluster storage). Laptop-only artifacts are not backed up and will eventually be lost; plan accordingly.
+From Spring 2027, the PI holds one open office hour a week for lab members, on Wednesdays from 11 a.m. to noon Mountain Time, in person or on Zoom. No appointment is needed. Each direct advisee also has a scheduled one-to-one meeting (Section 5). For anything urgent, send a Slack direct message.
 
 ---
 
-## 10. External Engagement
+## 5. Meeting structure
 
-**Conferences.** Lab members are expected to attend at least one major conference per year once they have relevant work; the lab covers travel where funding permits. Presenting others' work (posters, demos) counts. Junior members are matched with senior members for their first conference.
+### Weekly group meeting
 
-**Talks.** Members give internal practice talks before any external invited talk or conference presentation. The PI reviews slides at least 48 hours in advance for high-stakes talks.
+From Spring 2027, the lab meets on Wednesdays from 9 to 10:30 a.m. Mountain Time, in person and on Zoom. The time is reviewed at the start of each semester against teaching schedules and members' time zones. All lab members attend, and external collaborators are welcome.
 
-**Social media.** [DECIDE the lab stance.] Default draft: lab members represent themselves, not the lab, when posting on personal accounts. The lab's own accounts are managed by [DECIDE]. Members are welcome to share lab work, but avoid claiming results before publication and be cautious about representing collaborators' views.
+The format alternates weekly. One week is research updates, in which each member takes three minutes to say what they did, what is blocking them, and what they want feedback on. The next is a reading or topic, in which one member presents a paper, dataset, or emerging topic. Once a month, a volunteer presents a failed experiment, a rejection, or an abandoned line of work, and what was learned from it.
 
-**Media requests.** Media requests about SEAL work go to the PI first, who will coordinate with CU communications. Members are free to talk to journalists about their own work but should loop the PI in for anything involving policy claims or attribution to the lab.
+### One-to-one meetings
 
-**Outside collaborations.** Lab members are welcome to collaborate outside SEAL; the PI is told, not asked. Internships and consulting: allowed with PI notification; not allowed to conflict with core research responsibilities. NDAs signed for outside work do not extend to SEAL work.
+The PI meets every direct advisee for 30 minutes each week. The advisee brings a running agenda, and either person can add to it. Topics include the current project, blockers, and career development. PhD students past their first year can move to every two weeks if that works better for them.
 
----
+### Project meetings
 
-## 11. Career Development and Mentorship
+Any paper with more than two lab authors has a standing project meeting every two weeks, and every week in the month before a submission deadline. The first author owns the agenda, notes, and action items unless the team agrees otherwise. When the paper is submitted, the meeting ends or becomes the meeting for a new project.
 
-**Individual development plan.** Each PhD student and postdoc maintains an IDP, updated every semester: research goals, skill goals, career goals, timeline, milestones. Discussed with the PI in a dedicated meeting each semester (separate from research 1:1s).
+### Administrative check
 
-**Career paths.** SEAL supports academic, industry research, industry engineering, policy, and non-traditional career paths equally. The PI's advising does not privilege one path over another. Members interested in a particular path are connected to alumni, external mentors, and internship opportunities appropriate to it.
+Once a month, the PI and each advisee spend 30 minutes on paperwork, funding, deadlines, upcoming applications, and milestones. This is separate from research one-to-ones so that administration does not displace research.
 
-**Internships.** PhD students are encouraged (not required) to do at least one industry or lab internship during their PhD. Timing is discussed with the PI at least six months in advance.
+### Semester planning
 
-**Letters of recommendation.** The PI will write strong letters for any lab member who has worked with them for at least a semester. Members give the PI at least three weeks of notice for any letter, ideally more.
+Every semester, each lab member writes a one-page plan covering research goals, coursework, milestones, career development, and personal constraints. The PI discusses it with them in the first two weeks of the semester, and they revisit it together at the halfway point.
 
-**External mentorship.** Every PhD student is encouraged to build a relationship with at least one mentor outside SEAL (in the department, at another institution, in industry). The PI actively supports this and treats it as insurance, not competition.
+### Retreat
 
----
-
-## 12. Data Ethics and Community Engagement [SEAL-SPECIFIC]
-
-Much of SEAL's work touches languages, dialects, and communities that have been historically underrepresented, extracted from, or misrepresented in NLP research. The following norms are not optional.
-
-**Community-sourced data.** Data collected from or about a specific linguistic community is treated as community-owned unless a clear licensing agreement says otherwise. Before a project involving such data begins, we identify: who the community is, who speaks for the community in this context, what benefit (if any) accrues to the community, and what representation of the community appears in our authorship and acknowledgments.
-
-**Consent.** Where our data collection involves human subjects — including community-sourced text, speech, or dialect data — we go through CU Boulder IRB, and we design consent processes with the assumption that participants may not have prior familiarity with AI research norms. Consent is explained in plain language; withdrawal is possible at any time.
-
-**Data release.** Data that could identify individuals or expose community-internal linguistic practices to inappropriate use (e.g., surveillance, mockery) is not released without explicit community input into the release plan. When in doubt, the default is: don't release, or release with meaningful access controls.
-
-**Language and dialect representation.** We do not describe dialects or low-resource languages using deficit framings (e.g., "broken," "non-standard," "informal"). We use the community's preferred terminology where possible and cite linguistic literature accurately.
-
-**Adversarial work.** Our safety and red-teaming work involves generating or eliciting harmful content in dialects and languages. We take specific precautions: harmful outputs are not stored beyond what is needed for analysis; datasets released for the community's benefit are separated from datasets used only for evaluation of harm; publications describing attacks include discussion of mitigations and responsible disclosure timelines.
-
-**Speech Accessibility Project and similar collaborations.** Data received under DUA is used strictly within the terms of the agreement; questions about scope go to the PI before anyone downloads or processes data.
+Once a semester, the lab holds a half-day retreat off campus to discuss research vision, direction, and culture. Members take turns hosting.
 
 ---
 
-## 13. Appendices and Templates
+## 6. Project lifecycle
 
-The following are maintained in the lab knowledge base and updated regularly. They are not reproduced here in full because they change often.
+### Proposal
 
-- Project proposal template
-- Weekly 1:1 agenda template
-- Semester plan template
-- Onboarding checklist (first 90 days)
-- IDP (individual development plan) template
-- Paper submission checklist
-- Data handling protocol template
-- Conference travel and reimbursement checklist
-- Media / talk request template
-- Peer mentorship guide
+Every project starts with a one-to-two-page proposal covering motivation, research question, why now, related work, method, expected artifacts, compute and data needs, authorship, risks, and stopping criteria. The proposal is discussed with the PI before serious work begins.
+
+### Milestones
+
+Each project sets its own milestones in the proposal. At each one, the team meets with the PI to review whether the project is on track, whether anything learned changes the plan, and whether the stopping criteria are met.
+
+### Stopping criteria
+
+Every proposal states the conditions under which we would abandon the project. If they are met, the project is paused or ended, and the team writes a short internal retrospective. Ending a project when its criteria are met is good research practice and is never counted against the researcher.
+
+### Writing
+
+Papers are drafted in Overleaf, and the first author owns the draft. The PI gives heavy feedback on structure and framing at the outline stage, moderate feedback on the full draft, and lighter feedback on the final version. Aim for the PI to see a full draft at least three weeks before the submission deadline. Drafts that arrive later get proportionally less feedback.
+
+### Submission
+
+A paper is submitted only when the PI has signed off, the author list and order are settled, every author has read the final version, the code and data plan is agreed, and any artifacts for release are ready.
+
+### After submission
+
+Every submitted paper gets a one-page internal note on what we did, what worked, what did not, and what we would do differently. It is filed in the lab workspace for future members.
+
+---
+
+## 7. Onboarding (first 90 days)
+
+Every new PhD student, postdoc, MS student, and undergraduate researcher follows the plan below. Section 16 has a checklist.
+
+### Week 1
+
+Read this handbook and confirm in the lab workspace that you have read it. Set up accounts for Slack, GitHub, Overleaf, the computing cluster, and the lab workspace, and arrange IT and building access. Meet the PI for an introductory one-to-one, and schedule one with every current lab member.
+
+### Weeks 2 to 4
+
+Read five to ten papers across SEAL's four pillars, plus two or three from your immediate project area. Meet the PI weekly to discuss what you read, what you want to work on, and what is unclear. Pair up with a peer mentor.
+
+### Weeks 5 to 8
+
+Scope and propose an initial project. Give a first presentation in group meeting, either a paper or your own past work. Become comfortable with the lab's tools: run jobs on the cluster, merge one small code contribution, and give one round of feedback on a paper.
+
+### Weeks 9 to 12
+
+Commit to a first deliverable and make progress on it. Write your semester plan. Talk openly about your first failure or blocker.
+
+### Peer mentors
+
+Every new member is paired with a current member. The peer mentor does not advise research. They are the person you can ask "is this normal?" without feeling that you should already know. Peer mentoring develops skills that matter for a career, and we treat it that way.
+
+### The PI's commitment in the first 90 days
+
+The PI meets every new lab member weekly. During this period, onboarding questions get a faster answer than drafts do. The PI reads the semester plan carefully and pushes back where something seems off.
+
+### Volunteers and external collaborators
+
+Many people work with SEAL remotely, from other institutions and countries, without a paid appointment. They read this handbook, get access only to the projects they work on, and are covered by the same norms on authorship, data, and conduct. Volunteers set their own hours and can stop at any time without penalty. Before anyone under 18 joins a project, the PI confirms with the university which [youth protection requirements](https://www.colorado.edu/compliance/policies/youth-protection-policy) apply.
+
+---
+
+## 8. Wellbeing and inclusion
+
+### Workload
+
+Paid appointments follow CU Boulder norms. PhD students on assistantship are typically appointed at 20 hours per week (a 50% appointment) and sometimes at 10 (25%). Under [Graduate School rules](https://www.colorado.edu/graduateschool/funding/departmental-funding/graduate-student-appointment-information), a 50% appointment cannot require more than 20 hours a week. Undergraduate and MS research assistants usually work 5 to 10 hours per week during term. Postdocs usually hold full-time appointments. The lab does not ask members to exceed their appointment.
+
+Coursework, exam preparation, and self-directed dissertation research are part of your degree. The PI does not track or police those hours, but does pay attention to whether the overall load is sustainable. Sustained overwork is a sign that something is wrong. If work regularly takes up evenings and weekends outside a short push before a deadline, talk to the PI.
+
+### Vacation and rest
+
+PhD students and postdocs are expected to take at least three weeks a year fully away from work, in addition to university holidays. CU graduate appointments [do not include paid vacation leave](https://www.colorado.edu/graduateschool/funding/departmental-funding/graduate-student-appointment-information), so for PhD students this time normally falls in the breaks between semesters. Agree dates with the PI in advance. Postdoctoral associates accrue [vacation leave through CU](https://www.colorado.edu/postdoctoralaffairs/sites/default/files/attached-files/postdoc_benefits_eligibility_matrix_.pdf) and are expected to use it. The PI takes vacation too.
+
+### Illness and personal circumstances
+
+Nobody works while sick, and nobody is asked to justify a personal or family emergency. If a deadline needs to move, we move it, or we submit to a later one. Graduate appointees also have [sick leave, and may qualify for state family and medical leave](https://www.colorado.edu/graduateschool/funding/departmental-funding/graduate-student-appointment-information) and for [paid parental leave](https://www.colorado.edu/graduateschool/faculty-staff/policies-procedures/graduate-student-pregnancy-parenting-related-policy).
+
+### Mental health
+
+Graduate school is hard on mental health. [Counseling and Psychiatric Services](https://www.colorado.edu/counseling/) offers confidential care on campus, with phone support at any hour. You can talk to the PI about mental health, and doing so does not affect your standing. The PI is not a therapist and will not try to be one.
+
+### Accessibility
+
+We caption when possible, produce documents that work with screen readers, arrange physical space for access, and allow flexible attendance at meetings. Raise an accessibility need at any time. [Disability Services](https://www.colorado.edu/disabilityservices/) arranges formal accommodations.
+
+### Discrimination and harassment
+
+SEAL does not tolerate discrimination, harassment, or bullying by anyone, including the PI. You can report a concern to the PI, the department chair, or CU Boulder's [Office of Institutional Equity and Compliance](https://www.colorado.edu/oiec/reporting-resolutions) (OIEC). Retaliation against anyone who raises a concern in good faith is itself a serious violation.
+
+Faculty and others who supervise or advise students [must report](https://www.colorado.edu/oiec/reporting-resolutions/who-required-report) alleged sexual misconduct, discrimination, harassment, and related retaliation to OIEC. The PI therefore cannot keep such a report confidential. To talk confidentially first, contact the [Office of Victim Assistance](https://www.colorado.edu/ova) or the [Ombuds Office](https://www.colorado.edu/ombuds/).
+
+### Time zones and family
+
+We schedule meetings around caregiving responsibilities and, where possible, international collaborators' time zones. Standing meetings avoid school pickup hours where those conflict for members.
+
+---
+
+## 9. Compute, data, and tools
+
+### Compute
+
+Our default is Alpine, the cluster run by [CU Research Computing](https://curc.readthedocs.io/). An NSF ACCESS allocation, led by Penn State, supports our work on dialect-aware safety evaluation. Commercial cloud and paid model APIs are used only when a project needs them, and the PI approves a budget before the first run.
+
+Each proposal estimates the compute the project needs. Members start on Alpine's general access. If a project needs more, the PI applies for a [larger allocation](https://curc.readthedocs.io/en/latest/clusters/alpine/allocations.html). When members compete for the same resources, the project with the nearest submission deadline goes first, and the PI settles any conflict.
+
+Do not run computation on login nodes or hold interactive nodes you are not using. Send long jobs to batch queues. If you bring down a node, tell the group.
+
+### Data
+
+Every dataset has one copy of record. For data we may share, that copy is a repository in the lab's [Hugging Face organization](https://huggingface.co/sealresearchlab), kept private until release. Human-subjects data, community-owned data, and data under a license or agreement that restricts sharing never go there. The PI and the project lead choose university-approved storage for such data before anyone collects or downloads it. Section 12 has further rules.
+
+Copies on laptops are allowed for active work, except where an agreement or IRB protocol forbids them.
+
+### Code
+
+All lab code belongs in the lab's [GitHub organization](https://github.com/sealresearchlab). Every project, including exploratory work, has a repository from the first day. Projects that began elsewhere move there when it is practical. A repository that supports a paper has at least a README, an environment file, and a `reproduce.md`. We release code when a paper is accepted unless there is a specific reason not to, which is discussed with the PI.
+
+### Shared tools
+
+We use Overleaf for papers, GitHub for code, Hugging Face for datasets and models, Slack for chat, Google Drive for lab documents, a Zotero group library for references, and Weights & Biases for experiment tracking. Members can use any other tools they like for their own work, but anything other members rely on goes in the shared tools.
+
+### Backups
+
+GitHub, Overleaf, and Hugging Face keep version histories. Cluster scratch space is not a backup: Alpine [deletes scratch files after 90 days](https://curc.readthedocs.io/en/latest/compute/filesystems.html) and does not back them up. Copy results out of scratch when a stage of work finishes. Work that exists only on a laptop will eventually be lost.
+
+### Generative AI
+
+Members may use AI tools for code, literature search, analysis, and editing. You remain responsible for every line of code, claim, and citation, so check them yourself. You must be able to explain and defend the research question, the analysis, and the argument without the tool. Disclose AI use as the venue requires, and tell your co-authors. Never put confidential data, unpublished work by others, or papers under review into a tool that CU has not approved for that data, as [university policy](https://www.cu.edu/ope/aps/6012) requires. Work that studies AI models is covered by the project proposal.
+
+---
+
+## 10. External engagement
+
+### Conferences
+
+Once members have relevant work, they are expected to attend at least one major conference a year. The lab covers travel where funding permits (Section 13). Presenting on behalf of others, such as a poster or demo, counts. Junior members are matched with senior members for their first conference.
+
+### Talks
+
+Members give a practice talk in the lab before any external invited talk or conference presentation. For high-stakes talks, send slides to the PI at least 48 hours in advance.
+
+### Social media
+
+Lab members represent themselves, not the lab, on personal accounts. The PI manages the lab's own accounts, and members can suggest posts. You are welcome to share lab work. Do not announce results before they are public, and take care when representing collaborators' views.
+
+### Media requests
+
+Media requests about SEAL's work go to the PI first, who coordinates with CU communications. Members are free to talk to journalists about their own work, but should involve the PI in anything that includes policy claims or speaks for the lab.
+
+### Outside collaborations
+
+You are welcome to collaborate outside SEAL. Tell the PI; you do not need permission. Internships and consulting are allowed if you notify the PI and they do not conflict with your core research responsibilities. Some outside work also needs university or visa approval (Sections 14 and 15). An NDA signed for outside work does not extend to SEAL work.
+
+---
+
+## 11. Career development and mentorship
+
+### Individual development plan
+
+Each PhD student and postdoc keeps an individual development plan (IDP) and updates it every semester. It covers research, skill, and career goals, with a timeline and milestones. The PI discusses it with them in a dedicated meeting each semester, separate from research one-to-ones.
+
+### Career paths
+
+SEAL supports academic, industry research, engineering, policy, and non-traditional careers equally. The PI's advising does not favor one path over another. Members are connected to alumni, external mentors, and internships that suit the path they choose.
+
+### Internships
+
+PhD students are encouraged, but not required, to do at least one internship in industry or at a research lab. Discuss timing with the PI at least six months ahead.
+
+### Letters of recommendation
+
+The PI will write strong letters for any lab member who has worked with them for at least a semester. Give at least three weeks of notice, and more if you can.
+
+### External mentorship
+
+Every PhD student is encouraged to build a relationship with at least one mentor outside SEAL, whether in the department, at another institution, or in industry. The PI actively supports this.
+
+### Leaving the lab
+
+Before you leave, move your code and data to the lab's shared locations, write a short handover note, and agree with the PI what happens to unfinished papers. You keep authorship you have earned.
+
+---
+
+## 12. Data ethics and community engagement
+
+Much of SEAL's work involves languages, dialects, and communities that NLP research has underrepresented, misrepresented, or used without return. The norms in this section are requirements.
+
+### Community-sourced data
+
+Data collected from or about a linguistic community is treated as community-owned unless a clear license says otherwise. Before such a project begins, we identify who the community is, who speaks for it in this context, what benefit the community receives, if any, and how it is represented in our authorship and acknowledgments.
+
+### Consent and IRB review
+
+Research with human subjects, including the collection of community-sourced text, speech, or dialect data, goes through the [CU Boulder IRB](https://www.colorado.edu/researchinnovation/irb/getting-started). The IRB decides whether a study is exempt, and [work cannot begin until it has done so](https://www.colorado.edu/researchinnovation/node/8496/human-research-irb/exempt-research). If you are unsure whether annotation or rating counts as human-subjects research, use the worksheet on that page or ask the IRB office before you start. Making annotators co-authors does not answer that question.
+
+We design consent for participants who may not know the norms of AI research. We explain it in plain language, and participants can withdraw at any time.
+
+### Data release
+
+We do not release data that could identify individuals, or expose a community's internal language practices to misuse such as surveillance or mockery, without explicit community input into the release plan. When in doubt, we do not release the data, or we release it with meaningful access controls.
+
+### Describing languages and dialects
+
+We do not describe dialects or low-resource languages in deficit terms such as "broken," "non-standard," or "informal." We use the community's preferred terms where possible and cite the linguistic literature accurately.
+
+### Adversarial work
+
+Our safety and red-teaming work generates or elicits harmful content in many dialects and languages. We keep harmful outputs only as long as the analysis needs them. We keep datasets released for a community's benefit separate from datasets used only to evaluate harm. Publications that describe attacks also discuss mitigations and responsible disclosure timelines. Reading harmful content can be distressing, so any member can ask to pause, rotate off, or decline this work without giving a reason.
+
+### Data under agreement
+
+Data received under a data use agreement, including from the Speech Accessibility Project, is used strictly within its terms. Ask the PI about scope before you download or process it. Only the university's [Office of Contracts and Grants](https://www.colorado.edu/ocg/manage-awards/types-agreements/data-transfer-and-use-agreements-dtuaduas) can sign these agreements for CU Boulder, so neither members nor the PI sign one for the lab.
+
+---
+
+## 13. Funding and lab finances
+
+### PhD students
+
+Admitted PhD students in Information Science are [guaranteed five years of funding](https://www.colorado.edu/cmdi/phd-information-science) through teaching or research assistantships, with a tuition waiver and a stipend. In a given semester you may hold a teaching assistantship (TA), a research assistantship (RA), or a fellowship. The PI tells you which one to expect, and what pays for it, before each semester starts, and at least a semester ahead where possible. The exact terms are in your appointment letter.
+
+### TA and RA work
+
+A TA appointment pays for teaching, and an RA appointment pays for work on a funded project, which may or may not be part of your dissertation. Neither changes your standing in the lab. If a teaching load is displacing your research, raise it in the monthly administrative check.
+
+### MS and undergraduate researchers
+
+MS and undergraduate research positions are not guaranteed funding. Paid positions depend on grants, and some students receive support through a department TA or RA position or take part for credit. The PI tells you before you start whether a position is paid, for credit, or voluntary.
+
+### Fellowships
+
+You are encouraged to apply for external fellowships, and the PI will work on the application with you. A fellowship is not a condition of joining the lab.
+
+### Travel and purchases
+
+Get the PI's approval before you book travel or buy anything for the lab. Travel for a member presenting accepted work comes first. The Graduate School also offers [travel grants](https://www.colorado.edu/graduateschool/funding/awards-grants/graduate-school-student-travel-grant), which open for only a few days in May, August, and December, so plan ahead. If paying up front and waiting for reimbursement would be difficult, tell the PI early so that we can look for another way to pay.
+
+### Changes in funding
+
+If a grant ends or a funding source changes, the PI tells everyone affected as soon as it is known and works out the next step with them.
+
+---
+
+## 14. Intellectual property and startups
+
+### Who owns what
+
+CU's [intellectual property policy](https://www.colorado.edu/compliance/intellectual-property-policy-discoveries-and-patents-their-protection-and-commercialization-ip) covers faculty, staff, and student employees, including research assistants, and anyone who makes substantial use of university resources. In general, the university owns discoveries, including software, made as part of that work or with those resources. This is a summary. The policy itself decides any particular case.
+
+### Before you publish or release
+
+Open release is our default. If you think a result, dataset, or tool could have commercial value, tell the PI before you publish, post, or present it, because public disclosure can limit protection. The team then decides with [Venture Partners at CU Boulder](https://www.colorado.edu/venturepartners/university-innovators/intellectual-property-management/innovation-disclosure) whether to file a disclosure. We do not hold back a student's paper or thesis for commercial reasons without the student's agreement.
+
+### Startups
+
+Members may start companies. Tell the PI early, keep company work separate from lab time, data, and equipment, and contact Venture Partners before you build on lab work. The PI follows the same rule: if the PI has an interest in a company, the PI discloses it, and no member is asked to work for that company as part of their lab role.
+
+---
+
+## 15. International members
+
+SEAL welcomes members from every country, and the lab plans milestones and funding around your status. Tell the PI early about any concern over your visa or funding timeline. The PI cannot give immigration advice. [International Student and Scholar Services](https://www.colorado.edu/isss) (ISSS) can, and its answer comes first when it differs from this section.
+
+### Work hours
+
+International students can work [up to 20 hours a week on campus](https://www.colorado.edu/isss/students/current-students/f-1-student-overview/campus-employment) while school is in session, across all campus jobs combined. Working more than that during fall, winter, or spring break needs university approval. In summer, students may work full time. J-1 students report their employer and hours to ISSS before starting a campus job.
+
+### Internships and work off campus
+
+Off-campus work needs authorization before the first day. For most F-1 students this is [curricular practical training](https://www.colorado.edu/isss/students/current-students/f-1-student-overview/curricular-practical-training-cpt) during the degree or [optional practical training](https://www.colorado.edu/isss/students/current-students/f-1-student-overview/post-completion-optional-practical-training-opt) after it. Consulting, paid outside projects, and startup work can also count as employment. Check with ISSS before you agree to anything, including unpaid work.
+
+### Travel
+
+Talk to ISSS before you travel abroad, including to a conference. If you cannot travel, or a visa does not arrive in time, we look for a remote presentation or a co-author who can present. It does not count against you.
+
+---
+
+## 16. Templates and checklists
+
+Use the lists below as they are, or copy them into the lab workspace and adapt them.
+
+### Project proposal
+
+One to two pages: motivation, research question, why now, related work, method, expected artifacts, compute and data needs, IRB status, authors and expected order, milestones, risks, and stopping criteria.
+
+### Weekly one-to-one agenda
+
+Progress since last time, blockers, decisions needed from the PI, plan for the coming week, and anything else.
+
+### Semester plan
+
+One page: research goals, coursework and teaching, milestones and deadlines, career development, planned time away, and personal constraints you want the PI to know about.
+
+### Onboarding checklist
+
+- Week 1: handbook read, accounts and building access set up, meeting with the PI held, meetings with lab members scheduled.
+- Weeks 2 to 4: reading list finished, peer mentor assigned, weekly PI meetings under way.
+- Weeks 5 to 8: project proposed, first presentation given, cluster job run, code contribution merged, feedback given on one paper.
+- Weeks 9 to 12: first deliverable in progress, semester plan written, 90-day conversation held with the PI.
+
+### Individual development plan
+
+Where you want to be in five years, skills you have and skills you need, research goals for the year, milestones and dates, people who can help, and what you need from the PI.
+
+### Paper submission checklist
+
+- PI sign-off received.
+- Author list and order settled, and CRediT contributions written.
+- Every author has read the final version.
+- Reported numbers checked against the code that produced them.
+- References checked to exist and to support the claim.
+- Code and data plan agreed, and artifacts ready.
+- Ethics, limitations, and AI-use statements written as the venue requires.
+- Funding acknowledged, along with [Research Computing](https://curc.readthedocs.io/en/latest/getting_started/acknowledge_curc_resources.html) if its systems were used. Leave these out of an anonymous submission and add them to the final version.
+- Anonymity checked, including links and file metadata.
+
+### Data handling plan
+
+Source and license, community and contact, IRB status, sensitive content, where the copy of record lives, who has access, release plan, and deletion date.
+
+### Conference travel checklist
+
+- PI approval before booking, with an estimated cost.
+- University travel authorization in place.
+- Graduate School travel grant considered.
+- Visa and ISSS questions settled.
+- Receipts kept and the reimbursement filed soon after you return.
+
+### Media and talk requests
+
+Who is asking, the audience, the topic, the date, whether it will be recorded or quoted, and whether it speaks for the lab.
+
+### Peer mentor guide
+
+Meet weekly in the first month and every two weeks until day 90. Answer practical questions, introduce the new member to others, and explain how things are normally done here. Leave research direction to the PI. Keep what you hear private, unless someone may be at risk or you are required to report it.
 
 ---
 
 ## Change log
 
-- **v1.0** — [DATE] — Initial version. Author: Jason Lucas.
-
----
-
-## Notes on this draft (for the PI)
-
-A few things to look at as you go through:
-
-- **The [DECIDE] tags are the load-bearing ones.** These are choices you can't defer — Slack norms, meeting cadence, compute allocation, dispute-resolution person. Everything else is more editorial.
-- **Sections 3 (Authorship), 6 (Project Lifecycle), and 8 (Wellbeing)** are the sections where I'd expect the biggest downstream impact of getting the norms right. Prioritize those in your first pass.
-- **Section 12 (Data Ethics) is SEAL-specific and I've drafted it firmer than most handbook sections would.** Given the trajectory of your community-facing work, I think the extra firmness is a feature, but you may want to soften or reframe.
-- **What's missing that you may want.** A section on lab finances (student funding transparency, TA vs RA norms), a section on IP and startups (if any lab work has commercialization potential), a section on international students and immigration (given your recruiting pipeline).
-- **Signing off.** Consider having every new member read this handbook and sign off in a shared document during onboarding. The signoff is symbolic but powerful — it makes the norms mutually acknowledged rather than one-sided.
+- **v1.1**, December 2026: all open choices settled. Added sections on funding, intellectual property, and international members, and the templates in Section 16.
+- **v1.0**, October 2026: initial version. Author: Jason Lucas.

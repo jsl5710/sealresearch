@@ -17,10 +17,10 @@ const Handbook = () => {
       <RosetteDrawing />
       <div className="book">
         <nav className="toc" aria-label="Handbook contents">
-          <p>Draft v1, living document</p>
+          <p>Version 1.1, living document</p>
           <ol>{toc.map((t) => <li key={t}><a href={`#hb-${slug(t)}`}>{t.replace(/^\d+\.\s+/, '')}</a></li>)}</ol>
           <p className="linkrow">
-            <a href={file('handbook.md')} download="SEAL-Handbook-v1-draft.md">Download markdown</a>
+            <a href={file('handbook.md')} download="SEAL-Handbook.md">Download markdown</a>
             <Out href="https://github.com/jsl5710/sealresearch/blob/main/public/handbook.md">View on GitHub</Out>
           </p>
         </nav>
