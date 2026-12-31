@@ -51,7 +51,7 @@ const Place = ({ title }) => (
     <ul className="schools">
       <li><b>Past degrees</b><i aria-hidden="true" /><i aria-hidden="true" /></li>
     </ul>
-    <p className="pill">Research story to come</p>
+    <p className="pill">Story to come</p>
   </article>
 );
 
@@ -100,7 +100,7 @@ const People = () => {
         <h2 className="display small">Lab students</h2>
         <p className="big lede">PhD and master’s students who are admitted to CU Boulder and do their research in SEAL.</p>
         {lab.length + places.length > 0 && (
-          <div className="cards three">
+          <div className={`cards ${(lab.length + places.length) % 4 ? 'three' : 'four'}`}>
             {lab.map((s) => <Student key={s.id} s={s} />)}
             {places.map((t) => <Place key={t} title={t} />)}
           </div>

@@ -201,6 +201,8 @@
 .cards { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; margin-top: 28px; }
 .cards.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .cards.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.cards.four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.cards.four .soft { padding: clamp(18px, 1.8vw, 26px); }
 .soft, .opening { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: clamp(20px, 2.6vw, 34px); border-radius: 18px; background: var(--ice); }
 .soft h3, .opening h3 { font: 400 clamp(25px, 2.3vw, 32px)/1.12 var(--serif); letter-spacing: -.018em; }
 .soft > .pill { margin-top: auto; }
@@ -351,10 +353,12 @@
   .foot .map { grid-column: span 2; columns: 3 150px; }
   .foot address { grid-column: span 2; }
   .cards.three { grid-template-columns: minmax(0, 1fr); }
+  .cards.four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
   .mission, .intro, .project, .split, .reach, .pi, .before, .block, .book { grid-template-columns: minmax(0, 1fr); }
-  .themes, .cards.two { grid-template-columns: minmax(0, 1fr); }
+  .themes, .cards.two, .cards.four { grid-template-columns: minmax(0, 1fr); }
+  .place svg { max-width: 128px; }
   .posts > li, .entries > li, .entries.wide > li { grid-template-columns: minmax(0, 1fr); }
   .entries .meta { flex-direction: row; gap: 0 14px; }
   .toc { position: static; max-height: none; }
