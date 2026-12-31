@@ -391,7 +391,91 @@
   },
   {
     "name": "Shawn Mawdsley",
-    "group": "mentee"
+    "group": "mentee",
+    "role": "AI Researcher and Engineer",
+    "country": {
+      "name": "United States",
+      "lat": 39.8,
+      "lon": -98.6
+    },
+    "education": [
+      {
+        "degree": "M.S. in Cybersecurity Management",
+        "school": "University of Illinois Springfield",
+        "start": "2025",
+        "end": "2027"
+      },
+      {
+        "degree": "B.S. in Computer Science",
+        "school": "Linfield University",
+        "start": "2021",
+        "end": "2025"
+      }
+    ],
+    "quote": "Investigating failures in veracity detection across multilingual language models, with implications for cybersecurity, AI ethics, and AI safety.",
+    "links": {
+      "website": "https://shawnmawdsley.com",
+      "scholar": "https://scholar.google.com/citations?user=bq6AmZUAAAAJ"
+    },
+    "steps": [
+      {
+        "kind": "scholarship",
+        "label": "Scholarships",
+        "date": "2021",
+        "when": "2021 to 2025",
+        "title": "Three scholarships",
+        "items": [
+          {
+            "title": "Linfield Trustee Scholarship"
+          },
+          {
+            "title": "Linfield Competitive Scholarship in Political Science"
+          },
+          {
+            "title": "Tosoh Competitive Scholarship"
+          }
+        ]
+      },
+      {
+        "kind": "award",
+        "date": "2024",
+        "title": "Best Analysis",
+        "where": "Northwest DataFest"
+      },
+      {
+        "kind": "talk",
+        "label": "Poster",
+        "date": "2024-05",
+        "title": "The Writing Center Efficiency: An Analysis and Demographic Insight",
+        "where": "Linfield Symposium 2024",
+        "text": "With E. Fisette.",
+        "url": "https://digitalcommons.linfield.edu/symposium/2024/all/31/"
+      },
+      {
+        "kind": "talk",
+        "label": "Poster",
+        "date": "2025-05",
+        "title": "Defining Strong Cybersecurity Policy",
+        "where": "Linfield Symposium 2025",
+        "text": "With A. J. Crossler and C. Saenz.",
+        "url": "https://digitalcommons.linfield.edu/symposium/2025/all/8/"
+      },
+      {
+        "kind": "award",
+        "label": "Awards",
+        "date": "2025",
+        "when": "2025",
+        "title": "Two awards in Computer Science and Mathematics",
+        "items": [
+          {
+            "title": "Outstanding Senior"
+          },
+          {
+            "title": "Outstanding Service"
+          }
+        ]
+      }
+    ]
   },
   {
     "name": "Taleef Tamsal",

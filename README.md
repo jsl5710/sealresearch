@@ -40,7 +40,7 @@ Add one entry to `src/data/students.json`. The student gets a card on the People
   "country": { "name": "Country", "lat": 0, "lon": 0 },
   "quote": "One sentence in the student's own words.",
   "keywords": ["AI Safety", "Multilingual NLP"],
-  "links": { "website": "https://...", "linkedin": "https://...", "github": "https://..." },
+  "links": { "website": "https://...", "scholar": "https://...", "linkedin": "https://...", "github": "https://..." },
   "steps": [
     { "kind": "offer", "date": "2027-04", "title": "PhD in Information Science, CU Boulder" },
     { "kind": "scholarship", "date": "2027-08", "title": "Name of the scholarship", "where": "Who gives it", "url": "https://..." },

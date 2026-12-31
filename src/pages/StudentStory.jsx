@@ -111,6 +111,7 @@ const Path = ({ student }) => {
             <p>{student.next || 'The line goes on.'}</p>
             <p className="papers">
               {student.links?.website && <Out href={student.links.website}>{student.short || student.name.split(' ')[0]}’s website</Out>}
+              {student.links?.scholar && <Out href={student.links.scholar}>Google Scholar</Out>}
               {student.links?.linkedin && <Out href={student.links.linkedin}>LinkedIn</Out>}
               {student.links?.github && <Out href={student.links.github}>GitHub</Out>}
               {next && <a href={`#story/${next.id}`}>Next: {next.name}</a>}
