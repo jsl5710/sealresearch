@@ -12,8 +12,128 @@
     "group": "mentee"
   },
   {
-    "name": "Bénédicte Twite",
-    "group": "mentee"
+    "name": "Benedicte Twite Ndeze",
+    "group": "mentee",
+    "role": "Data Analyst, Equity BCDC, Kinshasa",
+    "photo": "people/benedicte-twite-ndeze.jpg",
+    "education": [
+      {
+        "degree": "BSc in Computer Science",
+        "school": "Mapon University, Kindu",
+        "start": "2020",
+        "end": "2025"
+      },
+      {
+        "degree": "State Diploma, Chemistry and Biology",
+        "school": "Mwanga High School, Goma",
+        "start": "2013",
+        "end": "2019"
+      }
+    ],
+    "quote": "I build machine-learning systems for health and test them the hard way: data held back until the end, confidence intervals, and a plain account of what they cannot do.",
+    "keywords": [
+      "Multilingual NLP",
+      "AI safety",
+      "Trustworthy AI",
+      "Algorithmic fairness"
+    ],
+    "links": {
+      "website": "https://benedictetwite.github.io/",
+      "linkedin": "https://www.linkedin.com/in/b%C3%A9n%C3%A9dicte-twite-84288331a/",
+      "github": "https://github.com/Benedictetwite"
+    },
+    "steps": [
+      {
+        "kind": "scholarship",
+        "date": "2021",
+        "when": "2021, 2022 and 2023",
+        "title": "Matata Ponyo academic excellence scholarship",
+        "where": "Mapon University"
+      },
+      {
+        "kind": "other",
+        "label": "Leadership",
+        "date": "2023",
+        "when": "2023 to 2024",
+        "title": "Vice coordinator of students",
+        "where": "Mapon University"
+      },
+      {
+        "kind": "workshop",
+        "label": "Community",
+        "date": "2024",
+        "when": "2024 to 2026",
+        "title": "Co-organiser, IndabaX DRC",
+        "text": "The DRC's machine-learning community meetings and conferences: programme, member communication and logistics."
+      },
+      {
+        "kind": "internship",
+        "date": "2024-05",
+        "when": "May to July 2024",
+        "title": "Software Engineer Intern",
+        "where": "Tenke Fungurume Mining"
+      },
+      {
+        "kind": "award",
+        "date": "2025",
+        "title": "Second prize, hackathon",
+        "where": "Africa Tech Invest Conference 2025"
+      },
+      {
+        "kind": "conference",
+        "label": "Conferences",
+        "date": "2025",
+        "when": "2025 to 2026",
+        "title": "Three conferences in the DRC",
+        "items": [
+          {
+            "title": "Deep Learning IndabaX DRC 2026",
+            "where": "Lubumbashi"
+          },
+          {
+            "title": "Deep Learning IndabaX DRC 2025",
+            "where": "Kinshasa"
+          },
+          {
+            "title": "DevFest, Google Developer Groups 2025",
+            "where": "Kinshasa"
+          }
+        ]
+      },
+      {
+        "kind": "award",
+        "date": "2026",
+        "title": "First prize, Hack4Trust hackathon",
+        "where": "Numex Africa 2026"
+      },
+      {
+        "kind": "talk",
+        "label": "Poster",
+        "date": "2026",
+        "title": "Tuberculosis screening from cough audio",
+        "where": "Deep Learning Indaba 2026, Lagos, Nigeria",
+        "url": "https://tb-cough-audio-screening-93muwjsonminsvmsojhvrv.streamlit.app/",
+        "link": "Try the demo"
+      },
+      {
+        "kind": "internship",
+        "label": "Work",
+        "date": "2026-02",
+        "when": "since February 2026",
+        "title": "Two roles in Kinshasa",
+        "items": [
+          {
+            "title": "Data Analyst",
+            "where": "Equity BCDC, Kinshasa, since April 2026"
+          },
+          {
+            "title": "Machine Learning Automation Engineer",
+            "where": "Neotex AI DRC, Kinshasa, February to April 2026"
+          }
+        ]
+      }
+    ],
+    "next": "Next: measuring how language models behave in low-resource African languages, and where they fail."
   },
   {
     "name": "Danish Javed",
@@ -45,7 +165,51 @@
   },
   {
     "name": "Nandan Singh",
-    "group": "mentee"
+    "group": "mentee",
+    "role": "System Engineer, Kiyo Information System (Japan)",
+    "photo": "people/nandan-singh.jpg",
+    "country": {
+      "name": "Nepal",
+      "lat": 28.2,
+      "lon": 84.0
+    },
+    "education": [
+      {
+        "degree": "B.E. in Computer Engineering",
+        "school": "IOE Thapathali Campus, Tribhuvan University",
+        "start": "2019",
+        "end": "2024"
+      }
+    ],
+    "quote": "I'm interested in safe, trustworthy and explainable AI that works for everyone, including speakers of low-resource languages like Nepali.",
+    "keywords": [
+      "AI Safety",
+      "Trustworthy AI",
+      "Explainable AI",
+      "Fact-Checking",
+      "Low-Resource NLP",
+      "Multilingual NLP"
+    ],
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/nandan-singh007",
+      "github": "https://github.com/Nandansingh007"
+    },
+    "steps": [
+      {
+        "kind": "internship",
+        "date": "2023-03",
+        "when": "March to May 2023",
+        "title": "Data Engineer (intern)",
+        "where": "GritFeat Solutions, Kathmandu"
+      },
+      {
+        "kind": "internship",
+        "date": "2023-06",
+        "when": "June to August 2023",
+        "title": "Data Engineer (intern)",
+        "where": "PMsquare, Kathmandu"
+      }
+    ]
   },
   {
     "name": "Nirajan Paudel",
