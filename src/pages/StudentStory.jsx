@@ -30,7 +30,7 @@ const year = (s) => (s.date || '').slice(0, 4);
 const names = (regions, w, small) => regions.map(({ step, x, room }, k) => {
   // Full names where they fit, then years, then only the first and last.
   const text = room > 150 && !small ? step.label : year(step) || (room > 60 || k === 0 ? step.label : '');
-  if (room < 40 && k > 0 && k < regions.length - 1) return null;
+  if (room < 60 && k > 0 && k < regions.length - 1) return null;
   if (!text) return null;
   const at = Math.min(w - text.length * 3.8, Math.max(text.length * 3.8, x));
   return <text key={k} x={n1(at)} y="14" textAnchor="middle">{text}</text>;
