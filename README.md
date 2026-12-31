@@ -55,7 +55,7 @@ Add one entry to `src/data/students.json`. The student gets a card on the People
 - **date:** `2027`, `2027-04` or `2027-04-15`. It also sets the order. `when` replaces the date shown, such as `"2025 to 2026"`.
 - **items:** a list of `{ "title", "where", "url" }` or `{ "paper": "id" }` puts several papers in one step.
 - **country:** `lat` and `lon` place it on the globe. Add a country only if the student asked for it.
-- This repository is public, and so is everything in the file, shown or not. Add a student only after they have agreed to every line, and take an entry out if they ask. Leave out immigration, health and money.
+- This repository is public, and so is everything in the file, shown or not. A name can go up on its own. Add anything more only after the student has agreed to every line, and take an entry out if they ask. Leave out immigration, health and money.
 
 ## Local dev
 
