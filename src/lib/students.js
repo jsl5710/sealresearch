@@ -4,7 +4,8 @@ import { fmtDate } from './site';
 
 /*
  * Students and their research stories. One entry in src/data/students.json is one
- * student: a card on the People page and, once it has steps, a page at #story/<id>.
+ * student: a card on the People page and, once it has steps or a quote, a page at
+ * #story/<id>.
  * README.md has a blank entry to copy.
  */
 /* The two groups on the People page: `group` in students.json, "mentee" if left out. */
@@ -49,9 +50,10 @@ const steps = (s) => {
   const list = (s.steps || []).filter((x) => x && (x.title || x.paper || x.items?.length)).map((x) => ({ ...paper(x), items: x.items?.map(paper) }));
   list.sort((a, b) => (a.date || '9999').localeCompare(b.date || '9999'));
   const past = education(s);
-  // Education opens the path, but does not make a story on its own.
-  if (list.length && past.length) list.unshift({ kind: 'education', items: [...past].reverse() });
-  if (list.length && s.country?.name) list.unshift({ kind: 'home', title: s.country.name, text: s.country.text, country: s.country });
+  // Education opens the path. On its own it makes a story only beside a sentence about the student's research.
+  const story = list.length > 0 || Boolean(s.quote);
+  if (story && past.length) list.unshift({ kind: 'education', items: [...past].reverse() });
+  if (story && s.country?.name) list.unshift({ kind: 'home', title: s.country.name, text: s.country.text, country: s.country });
   return list.map((x) => {
     const label = x.label || KINDS[x.kind] || KINDS.other;
     return { ...x, label, when: x.when ?? (x.date ? fmtDate(x.date) : '') };
