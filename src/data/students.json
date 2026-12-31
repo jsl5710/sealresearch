@@ -160,7 +160,38 @@
   },
   {
     "name": "Danish Javed",
-    "group": "mentee"
+    "group": "mentee",
+    "photo": "people/danish-javed.jpg",
+    "country": {
+      "name": "Pakistan",
+      "lat": 30.4,
+      "lon": 69.3
+    },
+    "education": [
+      {
+        "degree": "Bachelor of Science in Computer Science",
+        "school": "Lahore University of Management Sciences (LUMS)",
+        "start": "2024",
+        "end": "2028"
+      }
+    ],
+    "quote": "I'm interested in building LLMs and agents that people can trust, that respect their languages and cultures, and that do some social good in the world.",
+    "steps": [
+      {
+        "kind": "award",
+        "date": "2026-04",
+        "when": "Spring 2026",
+        "title": "Dean's Honour List",
+        "where": "Lahore University of Management Sciences (LUMS)"
+      },
+      {
+        "kind": "paper",
+        "date": "2027",
+        "title": "IRTIQA: Evolving in English, Evaluated in Urdu. Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?",
+        "where": "Findings of EACL 2027",
+        "url": "https://arxiv.org/abs/2611.34303"
+      }
+    ]
   },
   {
     "name": "Elvis Tata Tanghang",
@@ -256,7 +287,48 @@
   },
   {
     "name": "Nirajan Paudel",
-    "group": "mentee"
+    "group": "mentee",
+    "role": "M.S. student in Computer Science, University of Colorado Boulder",
+    "country": {
+      "name": "Nepal",
+      "lat": 28.2,
+      "lon": 84.0
+    },
+    "education": [
+      {
+        "degree": "M.S. in Computer Science",
+        "school": "University of Colorado Boulder",
+        "start": "2025",
+        "end": "2027",
+        "when": "2025 to 2027 (expected)"
+      },
+      {
+        "degree": "B.E. in Electronics, Communication and Information Engineering",
+        "school": "Pashchimanchal Campus, Institute of Engineering, Tribhuvan University",
+        "start": "2020",
+        "end": "2024"
+      }
+    ],
+    "quote": "I use mechanistic interpretability to find where safety breaks down inside language models in different languages because knowing whether a model misses the harm or sees it and answers anyway tells us how to make it safe for everyone, not only English speakers.",
+    "keywords": [
+      "Mechanistic Interpretability",
+      "AI Safety",
+      "Multilingual NLP",
+      "Low-Resource Languages"
+    ],
+    "links": {
+      "website": "https://paudelnirajan.github.io"
+    },
+    "steps": [
+      {
+        "kind": "paper",
+        "date": "2026-11",
+        "when": "accepted November 2026",
+        "title": "Speculative Decoding and the Curse of Multilinguality",
+        "where": "EACL 2027 main conference, Athens, March 9 to 14, 2027. Co-first author.",
+        "url": "https://arxiv.org/abs/2605.30580"
+      }
+    ]
   },
   {
     "name": "Patrice Sterling",
@@ -268,7 +340,50 @@
   },
   {
     "name": "Rabin Tiwari",
-    "group": "mentee"
+    "group": "mentee",
+    "role": "Senior AI Engineer, DolphinDive Technology",
+    "photo": "people/rabin-tiwari.jpg",
+    "country": {
+      "name": "Nepal",
+      "lat": 28.2,
+      "lon": 84.0
+    },
+    "education": [
+      {
+        "degree": "Bachelor of Science in Computer Science and Information Technology",
+        "school": "Amrit Science Campus, Tribhuvan University, Kathmandu, Nepal",
+        "start": "2018-11",
+        "end": "2022-09"
+      }
+    ],
+    "quote": "My research focuses on efficient and interpretable foundation models, particularly Large Language Models (LLMs) and Mixture-of-Experts (MoE) architectures, with an emphasis on efficient inference, model interpretability, and trustworthy AI.",
+    "links": {
+      "website": "https://rabintiwari45.github.io/Portfolio/"
+    },
+    "steps": [
+      {
+        "kind": "internship",
+        "date": "2021-08",
+        "when": "August to December 2021",
+        "title": "Machine learning internship",
+        "where": "Docsumo"
+      },
+      {
+        "kind": "internship",
+        "label": "Work",
+        "date": "2025-03",
+        "when": "since March 2025",
+        "title": "Senior AI Engineer",
+        "where": "DolphinDive Technology"
+      },
+      {
+        "kind": "paper",
+        "date": "2026-07",
+        "title": "Component Transfer Can Exceed Full Model Performance: Investigating Post-Trained Mixture-of-Experts",
+        "where": "Workshop on Generation, Evaluation, and Metrics (GEM), ACL 2026",
+        "url": "https://aclanthology.org/2026.gem-main.7/"
+      }
+    ]
   },
   {
     "name": "Ryan Smith",
