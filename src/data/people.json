@@ -112,6 +112,13 @@
       "photo": "people/placeholder.svg",
       "bio": "PhD applications for Fall 2027 are closed. They open again in the 2027 application cycle. We are interested in applicants working on multilingual NLP, AI safety, or algorithmic fairness.",
       "links": {}
+    },
+    {
+      "name": "Open master's positions",
+      "role": "Master's Student",
+      "photo": "people/placeholder.svg",
+      "bio": "Applications for the MS in Information Science are open. SEAL takes master's researchers on thesis-length and semester projects.",
+      "links": {}
     }
   ],
   "alumni": [],
@@ -158,9 +165,47 @@
     },
     {
       "name": "Ali Al-Lawati",
-      "role": "Frequent Co-Author",
+      "role": "Collaborator",
       "affiliation": "Penn State",
       "links": {}
+    },
+    {
+      "name": "Ilyas Al-Lawati",
+      "role": "Collaborator",
+      "affiliation": "",
+      "links": {}
+    },
+    {
+      "name": "Dr. Matt Murtagh-White",
+      "role": "Collaborator",
+      "affiliation": "Georgetown University, Center for Business & Public Policy",
+      "links": {
+        "website": "https://cbpp.georgetown.edu/people/matt-murtagh-white/"
+      }
+    },
+    {
+      "name": "Hillmer Chona",
+      "role": "Collaborator",
+      "affiliation": "Penn State",
+      "links": {
+        "website": "https://ist.psu.edu/directory/hac5324"
+      }
+    },
+    {
+      "name": "Dr. Brian C. Keegan",
+      "role": "Collaborator",
+      "affiliation": "CU Boulder, Department of Information Science",
+      "links": {
+        "website": "https://www.colorado.edu/cmdi/people/information-science/brian-c-keegan"
+      }
+    },
+    {
+      "name": "Dr. Kai R. Larsen",
+      "role": "Collaborator",
+      "affiliation": "CU Boulder, Leeds School of Business",
+      "links": {
+        "website": "https://www.colorado.edu/business/leeds-directory/faculty/kai-r-larsen"
+      }
     },
     {
       "name": "Dr. Suhang Wang",

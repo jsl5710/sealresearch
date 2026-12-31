@@ -309,5 +309,5 @@ const ripple = {
 };
 
 export const STEPS = {
-  home, offer: meet, start: meet, scholarship: lift, fellowship: lift, grant: lift, award: rosette, paper: page, preprint: page, conference: hall, workshop: hall, talk: hall, internship: away, degree: stairs, other: ripple,
+  home, education: stairs, offer: meet, start: meet, scholarship: lift, fellowship: lift, grant: lift, award: rosette, paper: page, preprint: page, conference: hall, workshop: hall, talk: hall, internship: away, degree: stairs, other: ripple,
 };

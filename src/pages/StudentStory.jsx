@@ -4,7 +4,7 @@ import { Out } from '../components/Bits';
 import { STEPS } from '../components/StepDrawings';
 import { calm, Landing, n1, Opening, Stretch } from '../components/StoryDrawings';
 import { asset } from '../lib/site';
-import { studentAt, withStories } from '../lib/students';
+import { GROUPS, studentAt, withStories } from '../lib/students';
 import { useLine } from '../lib/useLine';
 
 /* Each step stands in the opening drawing as a cluster of lines around a blue one. */
@@ -39,7 +39,7 @@ const names = (regions, w, small) => regions.map(({ step, x, room }, k) => {
 const Items = ({ list }) => (
   <ul className="items">
     {list.map((p) => (
-      <li key={p.title}>{p.url ? <Out href={p.url}>{p.title}</Out> : p.title}{p.where && <span>, {p.where}</span>}</li>
+      <li key={p.title}>{p.url ? <Out href={p.url}>{p.title}</Out> : p.title}{p.where && <span>, {p.where}</span>}{p.when && <span>, {p.when}</span>}</li>
     ))}
   </ul>
 );
@@ -80,7 +80,7 @@ const Path = ({ student }) => {
             {student.photo && <img src={asset(student.photo)} alt="" width="88" height="88" />}
             <div>
               <h1><span>{student.name}.</span> <span className="rest">{student.headline || 'Each cluster of lines is a step on the way.'}</span></h1>
-              {student.role && <p>{student.role}</p>}
+              <p>{GROUPS[student.group]}{student.role && `. ${student.role}`}</p>
             </div>
           </div>
           <Opening pin={pin} over={over} onOver={(i) => setOver(i)} place={place} names={names} />

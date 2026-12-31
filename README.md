@@ -26,12 +26,16 @@ src/data/
 
 ## Adding a student
 
-Add one entry to `src/data/students.json`. The student gets a card on the People page and, as soon as there is one step, a page of their own at `#story/first-last`. Steps are sorted by date and numbered for you. Anything you leave out does not show.
+Add one entry to `src/data/students.json`. The student gets a card on the People page, under **Lab students** or **Mentees**, and, as soon as there is one step, a page of their own at `#story/first-last`. Steps are sorted by date and numbered for you. Anything you leave out does not show.
 
 ```json
 {
   "name": "First Last",
+  "group": "mentee",
   "role": "PhD student, Information Science",
+  "education": [
+    { "degree": "MSc in Computer Science", "school": "University, Country", "start": "2024-08", "end": "2026-05" }
+  ],
   "photo": "people/first-last.jpg",
   "country": { "name": "Country", "lat": 0, "lon": 0 },
   "quote": "One sentence in the student's own words.",
@@ -45,6 +49,8 @@ Add one entry to `src/data/students.json`. The student gets a card on the People
 }
 ```
 
+- **group:** `student` for a PhD or master's student admitted to CU Boulder and SEAL, `mentee` for everyone else. When a mentee is admitted, change this one word.
+- **education:** newest first. It shows on the card and opens the story. Leave out `end` for a degree under way, or use `when` for other wording, such as `"expected 2027"`. A mentee with only a name shows as a line under the cards.
 - **kind:** `offer`, `start`, `scholarship`, `fellowship`, `grant`, `award`, `paper`, `preprint`, `conference`, `workshop`, `talk`, `internship`, `degree` or `other`. Each has its own drawing. `label` replaces the word shown.
 - **date:** `2027`, `2027-04` or `2027-04-15`. It also sets the order. `when` replaces the date shown, such as `"2025 to 2026"`.
 - **items:** a list of `{ "title", "where", "url" }` or `{ "paper": "id" }` puts several papers in one step.
