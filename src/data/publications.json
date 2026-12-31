@@ -193,7 +193,7 @@
       "integrity"
     ],
     "featured": true,
-    "url": "https://icml.cc/virtual/2026/poster/67071",
+    "url": "https://proceedings.mlr.press/v306/lucas26a.html",
     "abstract": "Multilingual language models exhibit a dual curse: harmful generation rises to 35% in low-resource languages while instruction-following collapses. Reward models achieve only 49–50% accuracy in low-resource languages, undermining post-deployment safety. We argue for socio-technical guardrails built in from pre-training."
   },
   {
