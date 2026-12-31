@@ -9,7 +9,26 @@
   },
   {
     "name": "Ayesha Sajid",
-    "group": "mentee"
+    "group": "mentee",
+    "photo": "people/ayesha-sajid.jpg",
+    "country": {
+      "name": "Pakistan",
+      "lat": 30.4,
+      "lon": 69.3
+    },
+    "education": [
+      {
+        "degree": "BS Computer Science",
+        "school": "Multan University of Science and Technology, Pakistan",
+        "start": "2023",
+        "end": "2027",
+        "when": "2023 to 2027 (expected)"
+      }
+    ],
+    "quote": "I am interested in AI safety, LLM reliability, and how AI-generated advice influences human decision-making across different languages.",
+    "links": {
+      "website": "https://1aisha10.github.io"
+    }
   },
   {
     "name": "Benedicte Twite Ndeze",
