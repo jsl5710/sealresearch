@@ -29,7 +29,7 @@ const Student = ({ s }) => {
           {s.education.map((e) => <li key={e.title + e.where}><b>{e.title}</b>{e.where && <span>{e.where}</span>}{e.when && <span>{e.when}</span>}</li>)}
         </ul>
       )}
-      {s.country?.name && <p>From {s.country.name}</p>}
+      {s.country?.name && <p>From {/^United /.test(s.country.name) ? 'the ' : ''}{s.country.name}</p>}
       {s.bio && <p>{s.bio}</p>}
       <Links links={s.links} />
       {story && <a className="pill" href={story}>Research story<span className="sr-only"> of {s.name}</span></a>}
