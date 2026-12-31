@@ -105,6 +105,7 @@
       "email": "jason.lucas@colorado.edu"
     }
   },
+  "places": ["First PhD student", "Second PhD student", "Third PhD student"],
   "students": [
     {
       "name": "Future PhD positions",

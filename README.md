@@ -50,6 +50,7 @@ Add one entry to `src/data/students.json`. The student gets a card on the People
 ```
 
 - **group:** `student` for a PhD or master's student admitted to CU Boulder and SEAL, `mentee` for everyone else. When a mentee is admitted, change this one word.
+- **places:** the empty cards under Lab students come from `places` in `src/data/people.json`. Take one out each time a student joins.
 - **education:** newest first. It shows on the card and opens the story. Leave out `end` for a degree under way, or use `when` for other wording, such as `"expected 2027"`. A mentee with only a name shows as a line under the cards.
 - **kind:** `offer`, `start`, `scholarship`, `fellowship`, `grant`, `award`, `paper`, `preprint`, `conference`, `workshop`, `talk`, `internship`, `degree` or `other`. Each has its own drawing. `label` replaces the word shown.
 - **date:** `2027`, `2027-04` or `2027-04-15`. It also sets the order. `when` replaces the date shown, such as `"2025 to 2026"`.

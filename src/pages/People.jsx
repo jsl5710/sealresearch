@@ -37,8 +37,26 @@ const Student = ({ s }) => {
   );
 };
 
+/* A card held for a student to come, laid out like a finished one. */
+const Place = ({ title }) => (
+  <article className="soft student place">
+    <svg viewBox="0 0 220 220" fill="none" stroke="#152272" strokeWidth="1.3" aria-hidden="true">
+      <circle cx="110" cy="84" r="33" />
+      <path d="M44 220c0-52 27-82 66-82s66 30 66 82" />
+      <path d="M62 220c0-40 19-64 48-64s48 24 48 64" />
+      <path d="M80 220c0-28 11-46 30-46s30 18 30 46" />
+    </svg>
+    <h3>{title}</h3>
+    <p className="dim">Name to come</p>
+    <ul className="schools">
+      <li><b>Past degrees</b><i aria-hidden="true" /><i aria-hidden="true" /></li>
+    </ul>
+    <p className="pill">Research story to come</p>
+  </article>
+);
+
 const People = () => {
-  const { pi, students, alumni, collaborators } = people;
+  const { pi, places = [], students, alumni, collaborators } = people;
   const lab = ALL_STUDENTS.filter((s) => s.group === 'student');
   const mentees = ALL_STUDENTS.filter((s) => s.group === 'mentee');
   // A mentee gets a card once there is something to put on it, and a line until then.
@@ -81,8 +99,13 @@ const People = () => {
       <section className="wrap">
         <h2 className="display small">Lab students</h2>
         <p className="big lede">PhD and master’s students who are admitted to CU Boulder and do their research in SEAL.</p>
-        <div className={lab.length ? 'cards three' : 'cards two'}>
-          {lab.map((s) => <Student key={s.id} s={s} />)}
+        {lab.length + places.length > 0 && (
+          <div className="cards three">
+            {lab.map((s) => <Student key={s.id} s={s} />)}
+            {places.map((t) => <Place key={t} title={t} />)}
+          </div>
+        )}
+        <div className="cards two">
           {students.map((s) => (
             <article key={s.name} className="soft">
               <h3>{s.name}</h3>
