@@ -5,7 +5,7 @@ import { Dawn, Out } from '../components/Bits';
 import { asset, file, fmtPeriod } from '../lib/site';
 import { ALL_STUDENTS } from '../lib/students';
 
-const LINK_NAMES = { website: 'Website', cv: 'CV (PDF)', scholar: 'Google Scholar', orcid: 'ORCID', alphaxiv: 'alphaXiv', github: 'GitHub', twitter: 'Twitter/X' };
+const LINK_NAMES = { website: 'Website', cv: 'CV (PDF)', scholar: 'Google Scholar', orcid: 'ORCID', alphaxiv: 'alphaXiv', github: 'GitHub', linkedin: 'LinkedIn', twitter: 'Twitter/X' };
 
 const Links = ({ links = {} }) => (
   <p className="linkrow">

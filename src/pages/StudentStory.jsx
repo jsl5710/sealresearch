@@ -98,7 +98,10 @@ const Path = ({ student }) => {
         {row(steps.slice(0, half), 0)}
         {student.quote && (
           <section className="step say">
-            <p className="words" data-track>“{student.quote}”</p>
+            <div className="words" data-track>
+              <p>“{student.quote}”</p>
+              {student.keywords?.length > 0 && <p className="note">{student.keywords.join(', ')}</p>}
+            </div>
             <Stretch kind="line" />
           </section>
         )}
@@ -108,6 +111,8 @@ const Path = ({ student }) => {
             <p>{student.next || 'The line goes on.'}</p>
             <p className="papers">
               {student.links?.website && <Out href={student.links.website}>{student.short || student.name.split(' ')[0]}’s website</Out>}
+              {student.links?.linkedin && <Out href={student.links.linkedin}>LinkedIn</Out>}
+              {student.links?.github && <Out href={student.links.github}>GitHub</Out>}
               {next && <a href={`#story/${next.id}`}>Next: {next.name}</a>}
               <a href="#people">Everyone in the lab</a>
               <a href="#join">Join the lab</a>
