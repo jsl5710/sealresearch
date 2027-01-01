@@ -60,7 +60,7 @@ const Colors = () => {
             <label key={id} className="palette">
               <input type="radio" name="look-palette" value={id} checked={s.palette === id} onChange={() => look().set({ palette: id })} />
               <span>{name}</span>
-              <i aria-hidden="true">{dots.map((c, i) => <b key={i} style={{ background: c }} />)}</i>
+              <i aria-hidden="true">{((id === 'seal' && s.dots) || dots).map((c, i) => <b key={i} style={{ background: c }} />)}</i>
             </label>
           ))}
         </fieldset>

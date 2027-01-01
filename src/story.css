@@ -24,7 +24,7 @@
 /* ------------------------------------------------------------- opening */
 .story .opening-pin { height: 230vh; height: 230svh; }
 .story .opening-view { position: sticky; top: 68px; display: grid; grid-template: auto minmax(0, 1fr) auto / minmax(0, 1fr); height: calc(100vh - 68px); height: calc(100svh - 68px); min-height: 420px; padding-bottom: 20px; }
-.story h1 { max-width: 25em; padding: 14px 0 26px; font: 600 clamp(25px, 2.7vw, 38px)/1.1 var(--sans); letter-spacing: -.032em; color: var(--black); }
+.story h1 { max-width: 25em; padding: 14px 0 26px; font: 600 calc(clamp(25px, 2.7vw, 38px) * var(--tt))/1.1 var(--sans); letter-spacing: -.032em; color: var(--black); }
 .story h1 .rest { color: var(--grey2); }
 .story .opening-drawing { position: relative; min-height: 0; }
 .story .opening-drawing svg { position: absolute; inset: 0; touch-action: pan-y; }
@@ -39,9 +39,9 @@
 .story svg .first { stroke-dasharray: 1 1.01; stroke-dashoffset: 1; }
 .story .opening-foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 32px; padding-top: 14px; opacity: calc(1 - var(--fold, 0) * 4); }
 .story .opening-foot > * { position: relative; background: var(--page); }
-.story .opening-foot button { flex: none; min-height: 44px; font: 600 clamp(25px, 2.7vw, 38px)/1.1 var(--sans); letter-spacing: -.032em; border-bottom: 2px solid var(--black); }
+.story .opening-foot button { flex: none; min-height: 44px; font: 600 calc(clamp(25px, 2.7vw, 38px) * var(--tt))/1.1 var(--sans); letter-spacing: -.032em; border-bottom: 2px solid var(--black); }
 .story .opening-foot button:hover { color: var(--blue); border-color: currentColor; }
-.story .opening-foot p { max-width: 25em; min-height: 3em; color: var(--grey1); font-size: 16px; line-height: 1.5; text-align: right; }
+.story .opening-foot p { max-width: 25em; min-height: 3em; color: var(--grey1); font-size: calc(16px * var(--t)); line-height: 1.5; text-align: right; }
 .story .opening-foot b { color: var(--black); }
 
 /* ------------------------------------------------------------ sections */
@@ -51,16 +51,16 @@
 .story .step > .words { grid-area: 1 / 1 / 2 / 2; z-index: 1; align-self: start; max-width: 31em; padding: 40px clamp(20px, 4vw, 64px) 0 0; opacity: clamp(.08, var(--p) * 3, 1); }
 .story .step > .words:focus-within { opacity: 1; }
 .story .step.left > .words { grid-column: 2 / 3; padding: 40px 0 0 clamp(28px, 5vw, 80px); }
-.story h2 { font: 600 17px/1.4 var(--sans); color: var(--black); }
+.story h2 { font: 600 calc(17px * var(--t))/1.4 var(--sans); color: var(--black); }
 .story h2 span { margin-right: 6px; color: var(--grey2); font-weight: 400; font-variant-numeric: tabular-nums; }
-.story .words > p { margin-top: 14px; font: 400 clamp(21px, 1.75vw, 25px)/1.38 var(--serif); letter-spacing: -.008em; color: var(--black); }
-.story .words > .note, .story .words > .papers { font: 400 16px/1.5 var(--sans); letter-spacing: 0; color: var(--grey1); }
+.story .words > p { margin-top: 14px; font: 400 calc(clamp(21px, 1.75vw, 25px) * var(--t))/1.38 var(--serif); letter-spacing: -.008em; color: var(--black); }
+.story .words > .note, .story .words > .papers { font: 400 calc(16px * var(--t))/1.5 var(--sans); letter-spacing: 0; color: var(--grey1); }
 .story .papers { display: flex; flex-wrap: wrap; gap: 0 22px; }
 .story .papers a { padding-block: 9px; color: var(--black); }
 .story .say { padding-block: 0; }
 .story .say > .words { align-self: center; padding-block: 0; }
-.story p.words, .story .say .words > p:first-child { margin: 0; font: 600 clamp(27px, 3vw, 44px)/1.1 var(--sans); letter-spacing: -.034em; color: var(--black); }
-.story .step.legend > .reading { max-width: 38em; min-height: 5em; padding: 6px 0 0 24px; font: 400 16px/1.5 var(--sans); letter-spacing: 0; color: var(--grey1); }
+.story p.words, .story .say .words > p:first-child { margin: 0; font: 600 calc(clamp(27px, 3vw, 44px) * var(--tt))/1.1 var(--sans); letter-spacing: -.034em; color: var(--black); }
+.story .step.legend > .reading { max-width: 38em; min-height: 5em; padding: 6px 0 0 24px; font: 400 calc(16px * var(--t))/1.5 var(--sans); letter-spacing: 0; color: var(--grey1); }
 .story .reading b { color: var(--black); margin-right: 8px; }
 
 .story svg .grain { stroke-width: 6; stroke-linecap: round; }
@@ -101,11 +101,11 @@
 
 /* ------------------------------------------- student pages (#story/name) */
 .path .who { display: flex; align-items: flex-start; gap: 0 22px; padding: 14px 0 22px; }
-.path .who img { flex: none; width: 88px; height: 88px; border-radius: 14px; object-fit: cover; }
+.path .who img { flex: none; width: 88px; height: 88px; border-radius: calc(14px * var(--r)); object-fit: cover; }
 .path .who h1 { padding: 0; }
-.path .who p { margin-top: 6px; color: var(--grey1); font-size: 16px; }
-.path .words > .what { font: 600 clamp(24px, 2.1vw, 31px)/1.16 var(--sans); letter-spacing: -.026em; overflow-wrap: break-word; }
-.path .items { margin-top: 14px; font: 400 clamp(18px, 1.4vw, 20px)/1.4 var(--serif); color: var(--black); }
+.path .who p { margin-top: 6px; color: var(--grey1); font-size: calc(16px * var(--t)); }
+.path .words > .what { font: 600 calc(clamp(24px, 2.1vw, 31px) * var(--tt))/1.16 var(--sans); letter-spacing: -.026em; overflow-wrap: break-word; }
+.path .items { margin-top: 14px; font: 400 calc(clamp(18px, 1.4vw, 20px) * var(--t))/1.4 var(--serif); color: var(--black); }
 .path .items li { padding: 10px 0; border-top: 1px solid var(--hair2); }
 .path .items span { color: var(--grey1); }
 .path .opening-foot b { font-weight: 600; }

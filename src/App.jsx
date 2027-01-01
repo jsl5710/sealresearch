@@ -19,7 +19,9 @@ import Conferences from './pages/Conferences';
 import Handbook from './pages/Handbook';
 import Story from './pages/Story';
 import StudentStory from './pages/StudentStory';
+import OwnPage from './pages/OwnPage';
 import { studentAt } from './lib/students';
+import { pageAt, useLive } from './lib/live';
 
 /*
  * Two looks, one site.
@@ -40,13 +42,17 @@ const PAGES = {
   story: [Story, 'plain', 'Research Story'],
   path: [StudentStory, 'plain', 'Research Story'],
   budget: [BudgetSection, 'plain', 'Budget'],
+  own: [OwnPage, 'plain', 'Not found'],
 };
 const SITE = 'SEAL: Secure and Ethical AI Lab';
 
 function Site() {
-  const { page, anchor, who } = useRoute();
-  const [Page, look, title] = PAGES[page];
-  const name = (who && studentAt(who)?.name) || title;
+  const { page, anchor, who, slug } = useRoute();
+  const live = useLive();
+  const own = page === 'own' ? pageAt(live, slug) : null;
+  const [Page, base, title] = PAGES[page];
+  const look = own && own.style !== 'plain' ? 'color' : base;
+  const name = (who && studentAt(who)?.name) || own?.title || title;
   const main = useRef(null);
   const first = useRef(true);
 
@@ -59,13 +65,13 @@ function Site() {
     // Tell screen readers the page changed, but leave the first load alone.
     if (!first.current && !target) main.current?.focus({ preventScroll: true });
     first.current = false;
-  }, [page, anchor, who]);
+  }, [page, anchor, who, slug]);
 
   return (
     <div className={`site ${look}`}>
       <a className="skip" href="#content" onClick={(e) => { e.preventDefault(); main.current?.focus(); }}>Skip to content</a>
-      <Navbar page={page === 'path' ? 'people' : page} plain={look === 'plain'} />
-      <main id="content" ref={main} tabIndex={-1} key={who ? `${page}/${who}` : page}><Page who={who} /></main>
+      <Navbar page={page === 'path' ? 'people' : slug ? `p/${slug}` : page} plain={look === 'plain'} />
+      <main id="content" ref={main} tabIndex={-1} key={`${page}/${who || slug || ''}`}><Page who={who} slug={slug} /></main>
       <Footer plain={look === 'plain'} />
       <AdminKeystrokeListener />
       <AdminLoginModal />

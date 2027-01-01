@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import lab from '../data/lab.json';
 import { asset } from '../lib/site';
+import { useLive } from '../lib/live';
 import { useTheme } from '../theme/ThemeContext';
 import Colors from './Colors';
 
@@ -16,7 +17,8 @@ const Navbar = ({ page, plain }) => {
   const { isAdmin } = useTheme();
   const [open, setOpen] = useState(false);
   const nav = useRef(null);
-  const more = isAdmin ? [...MORE, ['Budget (admin)', 'budget']] : MORE;
+  const own = useLive().pages.filter((p) => p.menu).map((p) => [p.title, `p/${p.slug}`]);
+  const more = [...MORE, ...own, ...(isAdmin ? [['Budget (admin)', 'budget']] : [])];
 
   useEffect(() => {
     if (!open) return undefined;

@@ -24,7 +24,9 @@ const inline = (s) => {
   out = out.replace(/\[CU-SPECIFIC:\s*([^\]]+)\]/g, (_, c) =>
     `<span class="hb-tag hb-tag-seal">CU-SPECIFIC: ${c}</span>`);
   // Markdown links [text](url) — run after the tag replacements so DECIDE etc. aren't consumed
-  out = out.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" class="hb-link">$1</a>');
+  // Only web, mail and same-site addresses become links; anything else stays as words.
+  out = out.replace(/\[([^\]]+)\]\(([^)\s"']+)\)/g, (all, words, to) =>
+    (/^(https?:\/\/|mailto:|#)/i.test(to) ? `<a href="${to}" class="hb-link">${words}</a>` : all));
   // Inline code `x`
   out = out.replace(/`([^`]+)`/g, '<code class="hb-code">$1</code>');
   // Bold **x**

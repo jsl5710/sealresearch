@@ -13,6 +13,7 @@ export const parse = (hash) => {
   const id = decodeURIComponent(String(hash || '').replace(/^#/, ''));
   if (PAGES.includes(id)) return { page: id, anchor: '' };
   if (id.startsWith('story/')) return { page: 'path', anchor: '', who: id.slice(6) };
+  if (id.startsWith('p/')) return { page: 'own', anchor: '', slug: id.slice(2) };
   if (id.startsWith('hb-')) return { page: 'handbook', anchor: id };
   return { page: 'home', anchor: HOME_ANCHORS.includes(id) ? id : '' };
 };

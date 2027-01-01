@@ -83,3 +83,13 @@
 :root:not([data-palette="seal"][data-look="day"])[data-look] .foot.plain { background: var(--page); }
 :root[data-palette="contrast"] :is(.theme header, .reach, .opening, .soft, .project, .mentor, .tags li, .nav:not(.plain) .bar, .menu, .colors-panel) { box-shadow: inset 0 0 0 1px var(--line-); }
 :root[data-palette="contrast"] .seal-body { --seal-line: 3.2; }
+
+/* The admin page can switch the site's small movements off. */
+[data-still] .site *, [data-still] .site ::before, [data-still] .site ::after { animation: none !important; transition: none !important; }
+
+/* Pages made on the admin page. */
+.own-page { max-width: 1280px; margin-inline: auto; }
+.color .own-page { padding-block: clamp(56px, 8vw, 110px); }
+.plain .own-page { margin-top: clamp(30px, 4vw, 56px); padding-top: 26px; border-top: 1px solid var(--black); max-width: none; }
+.own-page .prose { font-size: calc(18px * var(--t)); }
+.only-you { position: fixed; z-index: 55; left: 16px; bottom: 16px; max-width: calc(100% - 32px); padding: 9px 16px; border-radius: var(--pill); background: var(--ink); color: var(--snow); font-size: 15px; box-shadow: 0 10px 30px -12px #0009; }

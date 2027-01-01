@@ -59,6 +59,20 @@ Add one entry to `src/data/students.json`. The student gets a card on the People
 - **country:** `lat` and `lon` place it on the globe. Add a country only if the student asked for it.
 - This repository is public, and so is everything in the file, shown or not. A name can go up on its own. Add anything more only after the student has agreed to every line, and take an entry out if they ask. Leave out immigration, health and money.
 
+## Admin page
+
+`/admin` is where the lab's director makes pages, keeps each one private or public, and changes the site's look, without a code change. It works on Netlify only; the GitHub Pages copy simply has no such pages.
+
+- **Sign-in:** Netlify's own (`@netlify/access`). Only members of the Netlify team can sign in, and the first one to do so becomes the site's owner. Everyone else gets nothing.
+- **Storage:** Netlify Blobs, store `seal-admin`, one document. **Private pages are never in this repository.** Keep it that way: everything here is public, its history included.
+- **`netlify/functions/site.mjs`** (`/api/site`): what everybody may see, the published look and public pages.
+- **`netlify/functions/admin-api.mjs`** (`/api/admin/*`): reads and writes for the signed-in owner.
+- **`netlify/functions/admin.mjs`** (`/admin`, `/admin/p/page-address`): the sign-in and the page itself, from `netlify/lib/admin-page.mjs` and `public/admin-app/`.
+- **Look:** `public/admin-app/kit.js` turns eight colors into the full list in `src/looks.css`; `public/look.js` puts them on the page. With nothing published, the site is exactly as its stylesheet says.
+- **Way back:** branch `before-admin` is the site as it was before this.
+
+The Budget page is separate and keeps its own sign-in for now.
+
 ## Local dev
 
 ```bash

@@ -8,9 +8,20 @@
   command = "npm run build"
   publish = "dist"
 
+# The admin page (/admin), its data (/api/admin) and what it publishes (/api/site).
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
 [build.environment]
   NODE_VERSION = "22"
   VITE_BASE = "/"
+
+# The admin page's own files hold no private data. Keep them out of search.
+[[headers]]
+  for = "/admin-app/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"
 
 # SPA fallback: the app is client-routed, so unknown paths must return
 # index.html rather than a 404. Keep this last among redirects.
@@ -23,11 +34,12 @@
   for = "/*"
   [headers.values]
     X-Content-Type-Options = "nosniff"
-    X-Frame-Options = "DENY"
+    # The admin page shows the site in a frame, so the site itself may frame it.
+    X-Frame-Options = "SAMEORIGIN"
     Referrer-Policy = "strict-origin-when-cross-origin"
     # The admin panel talks to api.github.com; Google Fonts supplies the
     # typefaces. Images are all self-hosted, so img-src stays same-origin.
-    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.github.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+    Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.github.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
 
 # Long-cache the fingerprinted assets; never the HTML entry point.
 [[headers]]

@@ -12,6 +12,8 @@
   "author": "Jason Lucas",
   "license": "MIT",
   "dependencies": {
+    "@netlify/access": "^0.1.1",
+    "@netlify/blobs": "^11.1.15",
     "@radix-ui/react-dialog": "^1.1.23",
     "react": "^19.2.4",
     "react-dom": "^19.2.4"
