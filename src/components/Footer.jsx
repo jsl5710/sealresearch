@@ -5,7 +5,7 @@ import { AdminLoginLink } from './AdminLogin';
 import { Out } from './Bits';
 
 const LINKS = [
-  ['Mission', 'mission'], ['Research', 'research'], ['Projects', 'projects'], ['People', 'people'],
+  ['Mission', 'mission'], ['Domains', 'domains'], ['Research', 'research'], ['Projects', 'projects'], ['People', 'people'],
   ['Publications', 'publications'], ['News', 'news'], ['Courses', 'courses'], ['Grants', 'grants'],
   ['Conferences', 'conferences'], ['Join Us', 'join'], ['Handbook', 'handbook'], ['Research Story', 'story'], ['Contact', 'contact'],
 ];

@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./site.css";
+@import "./looks.css";
 
 /*
  * The public pages are styled in site.css. What is left here serves the admin

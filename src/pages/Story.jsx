@@ -56,7 +56,7 @@ const Story = () => {
             <button type="button" onClick={() => start.current.scrollIntoView({ behavior: calm() ? 'auto' : 'smooth' })}>Follow the line</button>
             <p>{language
               ? <><b>{language.name}</b>{language.name.startsWith('Language') ? '' : language.high ? ', high-resource' : ', low-resource'}</>
-              : `The languages of our BLUFF benchmark. ${high} are high-resource, in blue. ${count - high} are low-resource.`}</p>
+              : `The languages of our BLUFF benchmark. ${high} are high-resource, in color. ${count - high} are low-resource.`}</p>
           </div>
         </div>
       </header>
@@ -87,7 +87,7 @@ const Story = () => {
           <Stretch kind="short" />
         </section>
 
-        <Section n={4} title="Under pressure" kind="wall" read={`Share that passed: ${story.disguises.map((m) => `${m.name} ${Math.round(m.rate * 100)}%`).join(', ')}.`} note="25 lines for each disguise. The blue ones are the share that passed the detectors, averaged over 11 languages.">
+        <Section n={4} title="Under pressure" kind="wall" read={`Share that passed: ${story.disguises.map((m) => `${m.name} ${Math.round(m.rate * 100)}%`).join(', ')}.`} note="25 lines for each disguise. The colored ones are the share that passed the detectors, averaged over 11 languages.">
           <p>Some writers want to avoid detection. We tested ten ways to disguise machine-written text. All ten worked at least some of the time, and replacing letters with look-alikes worked best. Detectors trained on disguised text were harder to fool.</p>
           <Papers list={[['authorship-obfuscation-emnlp24', 'Authorship Obfuscation']]} />
         </Section>

@@ -7,7 +7,7 @@ import { useEffect, useState } from 'react';
  * needs server-side routing on either host.
  */
 const PAGES = ['people', 'join', 'news', 'publications', 'courses', 'grants', 'conferences', 'handbook', 'story', 'budget'];
-const HOME_ANCHORS = ['mission', 'research', 'projects', 'contact'];
+const HOME_ANCHORS = ['mission', 'domains', 'research', 'projects', 'contact'];
 
 export const parse = (hash) => {
   const id = decodeURIComponent(String(hash || '').replace(/^#/, ''));

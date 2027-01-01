@@ -2,12 +2,13 @@ import React, { useEffect, useRef, useState } from 'react';
 import lab from '../data/lab.json';
 import { asset } from '../lib/site';
 import { useTheme } from '../theme/ThemeContext';
+import Colors from './Colors';
 
 const PRIMARY = [
   ['Research', 'research'], ['People', 'people'], ['Publications', 'publications'], ['News', 'news'], ['Join Us', 'join'],
 ];
 const MORE = [
-  ['Mission', 'mission'], ['Projects', 'projects'], ['Courses', 'courses'], ['Grants', 'grants'],
+  ['Mission', 'mission'], ['Domains', 'domains'], ['Projects', 'projects'], ['Courses', 'courses'], ['Grants', 'grants'],
   ['Conferences', 'conferences'], ['Handbook', 'handbook'], ['Research Story', 'story'],
 ];
 
@@ -20,7 +21,7 @@ const Navbar = ({ page, plain }) => {
   useEffect(() => {
     if (!open) return undefined;
     const key = (e) => { if (e.key === 'Escape') { setOpen(false); nav.current?.querySelector('.menu-button')?.focus(); } };
-    const away = (e) => { if (!nav.current?.contains(e.target)) setOpen(false); };
+    const away = (e) => { if (!nav.current?.contains(e.target) || e.target.closest?.('.colors')) setOpen(false); };
     document.addEventListener('keydown', key);
     document.addEventListener('pointerdown', away);
     document.addEventListener('focusin', away);
@@ -50,7 +51,10 @@ const Navbar = ({ page, plain }) => {
             <svg viewBox="0 0 12 8" width="11" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.6" /></svg>
           </button>
         </div>
-        <a className="contact" href="#contact" onClick={() => setOpen(false)}>Contact</a>
+        <div className="tools">
+          <Colors />
+          <a className="contact" href="#contact" onClick={() => setOpen(false)}>Contact</a>
+        </div>
       </div>
       <div className="menu" id="site-menu" hidden={!open}>
         {PRIMARY.map((l) => link(l, 'narrow'))}

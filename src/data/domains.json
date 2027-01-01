@@ -1,0 +1,53 @@
+[
+  {
+    "id": "language",
+    "name": "Human Language Technology",
+    "text": "Benchmarks and methods for text and speech, with most of the attention on languages and dialects that current systems handle badly.",
+    "work": [
+      ["BLUFF, a benchmark of false and synthetic content across 58 low-resource languages", "KDD 2026", "https://arxiv.org/abs/2603.00634"],
+      ["MULTITuDE, multilingual machine-generated text detection", "EMNLP 2023", "https://aclanthology.org/2023.emnlp-main.616/"],
+      ["Chain-of-Interactions, for summarizing task-oriented dialogue", "Findings of EMNLP 2025", "https://aclanthology.org/2025.findings-emnlp.191/"]
+    ]
+  },
+  {
+    "id": "safety",
+    "name": "AI Safety and Cybersecurity Informatics",
+    "text": "How AI systems are attacked, misused, or made to fail, and which defenses still work when the language changes.",
+    "work": [
+      ["Breaking the Dual Curse of Multilingual AI, on guardrails built in from the start", "ICML 2026", "https://proceedings.mlr.press/v306/lucas26a.html"],
+      ["Fighting Fire with Fire, on LLMs that write and detect disinformation", "EMNLP 2023", "https://aclanthology.org/2023.emnlp-main.883/"],
+      ["Hacking LLMs, a course on attacking and defending AI systems", "Spring 2027", "#courses"]
+    ]
+  },
+  {
+    "id": "social",
+    "name": "Social Informatics and Sociolinguistics",
+    "text": "How language, dialect, and place shape what AI does to people, and who is left out of its design.",
+    "work": [
+      ["DIA-HARM, harmful content detection across 50 English dialects", "ACL 2026, Social Impact Paper Award", "https://arxiv.org/abs/2604.05318"],
+      ["The Long-Tail Impact of Generative AI on Disinformation", "IEEE Intelligent Systems, 2024", "https://doi.ieeecomputersociety.org/10.1109/MIS.2024.3439109"],
+      ["Left Out Twice, on the digital language divide and children's participation", "NordiCHI 2026 workshop", "#publications"]
+    ]
+  },
+  {
+    "id": "fairness",
+    "name": "Fairness and Ethics",
+    "text": "Who an AI system helps, who it harms, and how to measure and teach the difference.",
+    "work": [
+      ["Generative AI Disproportionately Harms Long-Tail Users", "IEEE Computer, 2024", "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10718648"],
+      ["Fair Machine Learning, a course for undergraduate and graduate students", "INFO 4615 / 5615", "#courses"],
+      ["Restrict, Require, Coach, a Socratic AI critique coach for that course", "CU System AI Sprint Grant, 2026", "#grants"]
+    ]
+  },
+  {
+    "id": "health",
+    "name": "Health Informatics",
+    "text": "People act on what an AI system tells them about their health, so we ask when it should show doubt, whether its explanations help, and whether it works in the languages people use.",
+    "work": [
+      ["Health coaching agents that estimate their own uncertainty, with people kept in charge", "Johns Hopkins University, JSALT 2026", "https://www.clsp.jhu.edu/uncertainty-aware-health-coaching-for-sustainable-habit-building-with-human-oversight/"],
+      ["When AI Explains Itself, on whether LLM explanations help or mislead people making decisions", "Active project", "#projects"],
+      ["Medical Images to Clinical Reports, a workshop on vision-language AI for healthcare", "IndabaX DRC 2026", "https://www.jasonslucas.com/event/talk-indabax-drc-2026/"],
+      ["Detecting false COVID-19 claims in the Caribbean, in three languages", "ACL 2022 workshop", "https://aclanthology.org/2022.constraint-1.11/"]
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+/*
+ * Looks. public/look.js puts data-look (day, night) and data-palette on <html>.
+ * The SEAL palette by day is site.css as it stands, so nothing here touches it.
+ * Every other look is a list of values, and one set of rules paints the site
+ * from them. SEAL by night keeps the lab's earlier colors: navy, cyan, gold.
+ *
+ * To add a palette: copy a pair of lists (day, night), add its id to PALETTES in
+ * public/look.js and its name to src/components/Colors.jsx.
+ */
+:root[data-palette="seal"][data-look="night"] {
+  --bg-: #0b1929; --ink-: #f8f5f0; --soft-: #a3b1c4; --accent-: #22d3ee; --on-: #0b1929; --hover-: #67e8f9; --chip-: #1b2e42; --panel-: #132436; --pink-: #f8f5f0; --psoft-: #b6c3d3; --award-: #f5c147; --line-: #2c3e52; --sky1-: #0b1929; --sky2-: #12324a; --glow1-: #f5c147; --g1-: 40%; --glow2-: #22d3ee; --g2-: 52%; --sink-: #f8f5f0; --c1-: #12304a; --c1b-: #1a7f9c; --i1-: #f8f5f0; --c2-: #1f2937; --c2b-: #35596b; --i2-: #f8f5f0; --c3-: #f5c147; --c3b-: #ffe08f; --i3-: #0b1929; --c4-: #67e8f9; --c4b-: #d3f8fe; --i4-: #0b1929; --card-: #14364d; --foot-: #0f2134;
+}
+:root[data-palette="flatirons"][data-look="day"] {
+  --bg-: #fbf7f1; --ink-: #2b1d17; --soft-: #6b564c; --accent-: #8a3a1f; --on-: #ffffff; --hover-: #a4461f; --chip-: #f1e2d3; --panel-: #24483c; --pink-: #fbf7f1; --psoft-: #cfdccb; --award-: #8a3a1f; --line-: #dccabb; --sky1-: #7a321c; --sky2-: #96462a; --glow1-: #f6cf92; --g1-: 100%; --glow2-: #ee9d63; --g2-: 92%; --sink-: #ffffff; --c1-: #24483c; --c1b-: #3d6a58; --i1-: #ffffff; --c2-: #7d351f; --c2b-: #a14a2a; --i2-: #ffffff; --c3-: #f0c48c; --c3b-: #f9dfb8; --i3-: #2b1d17; --c4-: #cfdccb; --c4b-: #e7eee2; --i4-: #2b1d17; --card-: #f3dfc9; --foot-: #efe0d0;
+}
+:root[data-palette="flatirons"][data-look="night"] {
+  --bg-: #1c1412; --ink-: #f8efe6; --soft-: #c2ab9c; --accent-: #f0a061; --on-: #1c1412; --hover-: #ffc592; --chip-: #33241e; --panel-: #2a1e19; --pink-: #f8efe6; --psoft-: #cbb6a8; --award-: #ffc592; --line-: #463229; --sky1-: #1c1412; --sky2-: #4a2417; --glow1-: #f6cf92; --g1-: 40%; --glow2-: #d9683a; --g2-: 58%; --sink-: #f8efe6; --c1-: #24483c; --c1b-: #37604f; --i1-: #f8efe6; --c2-: #5f2b19; --c2b-: #84402a; --i2-: #f8efe6; --c3-: #f0a061; --c3b-: #ffcf9f; --i3-: #1c1412; --c4-: #bcd0b8; --c4b-: #dbe8d8; --i4-: #1c1412; --card-: #3a261d; --foot-: #241915;
+}
+:root[data-palette="columbine"][data-look="day"] {
+  --bg-: #faf8fc; --ink-: #231a3a; --soft-: #5d5474; --accent-: #553a9c; --on-: #ffffff; --hover-: #6a4bb8; --chip-: #ebe4f7; --panel-: #33235f; --pink-: #faf8fc; --psoft-: #cfc4ea; --award-: #7a4a00; --line-: #d9d0e8; --sky1-: #3a2a78; --sky2-: #5a45a5; --glow1-: #f6e3a0; --g1-: 100%; --glow2-: #c9a9ea; --g2-: 92%; --sink-: #ffffff; --c1-: #3a2a78; --c1b-: #5f4bb0; --i1-: #ffffff; --c2-: #5b3f9f; --c2b-: #7557bd; --i2-: #ffffff; --c3-: #f3dc8a; --c3b-: #fbefc3; --i3-: #231a3a; --c4-: #dcd0f2; --c4b-: #efe8fa; --i4-: #231a3a; --card-: #e9def7; --foot-: #e9e2f5;
+}
+:root[data-palette="columbine"][data-look="night"] {
+  --bg-: #171129; --ink-: #f5f1fb; --soft-: #b9aed2; --accent-: #c3a6ff; --on-: #171129; --hover-: #dcccff; --chip-: #2b2145; --panel-: #211938; --pink-: #f5f1fb; --psoft-: #c4badb; --award-: #f3dc8a; --line-: #40345f; --sky1-: #171129; --sky2-: #2f2163; --glow1-: #f3dc8a; --g1-: 36%; --glow2-: #8a68dd; --g2-: 62%; --sink-: #f5f1fb; --c1-: #3a2a78; --c1b-: #5a47a8; --i1-: #f5f1fb; --c2-: #2b2145; --c2b-: #4b3a78; --i2-: #f5f1fb; --c3-: #f3dc8a; --c3b-: #fbefc3; --i3-: #171129; --c4-: #c3a6ff; --c4b-: #e2d5ff; --i4-: #171129; --card-: #2c2150; --foot-: #1d1533;
+}
+:root[data-palette="contrast"][data-look="day"] {
+  --bg-: #ffffff; --ink-: #000000; --soft-: #333333; --accent-: #000000; --on-: #ffffff; --hover-: #0033a0; --chip-: #eeeeee; --panel-: #000000; --pink-: #ffffff; --psoft-: #e6e6e6; --award-: #000000; --line-: #767676; --sky1-: #000000; --sky2-: #000000; --glow1-: #000000; --g1-: 0%; --glow2-: #000000; --g2-: 0%; --sink-: #ffffff; --c1-: #000000; --c1b-: #000000; --i1-: #ffffff; --c2-: #000000; --c2b-: #000000; --i2-: #ffffff; --c3-: #eeeeee; --c3b-: #eeeeee; --i3-: #000000; --c4-: #eeeeee; --c4b-: #eeeeee; --i4-: #000000; --card-: #ffffff; --foot-: #ffffff;
+}
+:root[data-palette="contrast"][data-look="night"] {
+  --bg-: #000000; --ink-: #ffffff; --soft-: #dedede; --accent-: #ffffff; --on-: #000000; --hover-: #ffe600; --chip-: #262626; --panel-: #000000; --pink-: #ffffff; --psoft-: #dedede; --award-: #ffe600; --line-: #8a8a8a; --sky1-: #000000; --sky2-: #000000; --glow1-: #000000; --g1-: 0%; --glow2-: #000000; --g2-: 0%; --sink-: #ffffff; --c1-: #262626; --c1b-: #262626; --i1-: #ffffff; --c2-: #262626; --c2b-: #262626; --i2-: #ffffff; --c3-: #ffffff; --c3b-: #ffffff; --i3-: #000000; --c4-: #ffffff; --c4b-: #ffffff; --i4-: #000000; --card-: #000000; --foot-: #000000;
+}
+
+:root:not([data-palette="seal"][data-look="day"])[data-look] {
+  --navy: var(--accent-); --ink: var(--ink-); --soft: var(--soft-); --blue: var(--hover-); --sea: var(--sky1-);
+  --ice: var(--chip-); --snow: var(--bg-); --gold: var(--award-); --line: var(--line-);
+  --page: var(--bg-); --black: var(--ink-);
+  --grey1: var(--soft-); --grey2: var(--soft-); --grey3: var(--soft-); --grey4: var(--soft-); --grey5: var(--soft-); --grey6: var(--soft-);
+  --hair1: var(--line-); --hair2: var(--line-); --hair3: var(--line-);
+  --hair4: color-mix(in srgb, var(--soft-) 55%, var(--bg-)); --hair5: color-mix(in srgb, var(--soft-) 55%, var(--bg-));
+  /* the admin screens */
+  --color-ink: var(--bg-); --color-slate: var(--chip-); --color-paper: var(--ink-); --color-mist: var(--soft-);
+  --color-signal: var(--hover-); --color-signal-soft: var(--hover-); --color-ember: var(--award-);
+}
+:root[data-look="night"] body { color-scheme: dark; }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .glass, :root:not([data-palette="seal"][data-look="day"])[data-look] .glass-strong { background: var(--panel-); color: var(--pink-); border-color: var(--line-); }
+:root[data-look="day"]:not([data-palette="seal"]) :is(.glass, .glass-strong) { background: var(--bg-); color: var(--ink-); }
+
+:root:not([data-palette="seal"][data-look="day"])[data-look] .site b { color: var(--award-); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .site :is(.schools b, .opening-foot b, .reading b) { color: inherit; }
+:root:not([data-palette="seal"][data-look="day"])[data-look] :is(.pill, .hero .pill, .mentor .pill) { background: var(--accent-); color: var(--on-); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] :is(.pill, .hero .pill, .mentor .pill):hover { background: var(--hover-); color: var(--on-); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .pill.line { background: none; color: var(--ink-); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] :is(.pill.line, .nav:not(.plain) .contact):hover { background: var(--accent-); color: var(--on-); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .hero .pill { background: var(--hp-, var(--accent-)); color: var(--hpi-, var(--on-)); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .hero .pill.ghost { background: color-mix(in srgb, var(--sky1-) 72%, transparent); color: var(--sink-); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--sink-) 65%, transparent); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .hero .pill.ghost:hover { background: var(--sky1-); color: var(--sink-); }
+:root[data-look="day"]:not([data-palette="seal"]) :is(.hero, .mentor) .pill:not(.ghost) { background: var(--bg-); color: var(--ink-); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .place .pill, :root:not([data-palette="seal"][data-look="day"])[data-look] .place .pill:hover { background: none; color: var(--soft-); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .place svg { stroke: var(--accent-); }
+
+:root[data-look="night"] .nav:not(.plain) :is(.bar, .menu, .colors-panel) { background: var(--panel-); box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent-) 20%, transparent), 0 14px 34px -18px #000; }
+:root[data-look="night"] .nav.plain, :root[data-palette="contrast"] .nav.plain { border-bottom: 1px solid var(--line-); }
+
+:root:not([data-palette="seal"][data-look="day"])[data-look] .dawn { color: var(--sink-); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] :is(.dawn, .dawn.left, .dawn.warm)::before { background:
+  radial-gradient(40% 30% at 72% 106%, color-mix(in srgb, var(--glow1-) var(--g1-), transparent), color-mix(in srgb, var(--glow1-) calc(var(--g1-) * .3), transparent) 55%, transparent 100%),
+  radial-gradient(84% 58% at 52% 110%, color-mix(in srgb, var(--glow2-) var(--g2-), transparent), color-mix(in srgb, var(--glow2-) calc(var(--g2-) * .46), transparent) 45%, color-mix(in srgb, var(--glow2-) calc(var(--g2-) * .13), transparent) 74%, transparent 100%),
+  linear-gradient(180deg, var(--sky1-), var(--sky2-)); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .t1 header { color: var(--i1-); background: radial-gradient(80% 110% at 100% 0, var(--c1b-), transparent), var(--c1-); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .t2 header { color: var(--i2-); background: radial-gradient(90% 110% at 0 0, var(--c2b-), transparent), var(--c2-); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .t3 header { color: var(--i3-); background: radial-gradient(90% 110% at 0 0, var(--c3b-), transparent 80%), var(--c3-); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .t4 header { color: var(--i4-); background: radial-gradient(90% 110% at 100% 0, var(--c4b-), transparent 80%), var(--c4-); }
+:root[data-look="night"] .tags li { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent-) 28%, transparent); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .project { background: var(--panel-); color: var(--pink-); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent-) 22%, transparent); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .project :is(.big + p, dt) { color: var(--psoft-); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .site .project a:hover { color: var(--pink-); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .reach { background: linear-gradient(160deg, var(--chip-), var(--card-)); }
+:root[data-look="night"] .mapimg img { filter: brightness(.78) saturate(.7); }
+:root[data-look="night"] .mapimg span { background: color-mix(in srgb, var(--bg-) 88%, transparent); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .opening:not(.later) { background: linear-gradient(170deg, var(--card-), var(--chip-)); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .opening .dim { color: var(--soft-); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .mentor { color: var(--sink-); background: radial-gradient(50% 50% at 100% 112%, color-mix(in srgb, var(--glow2-) var(--g2-), transparent), transparent), linear-gradient(200deg, var(--sky1-), var(--sky2-)); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .foot { background: linear-gradient(180deg, var(--foot-), color-mix(in srgb, var(--foot-) 70%, var(--bg-))); }
+:root:not([data-palette="seal"][data-look="day"])[data-look] .foot.plain { background: var(--page); }
+:root[data-palette="contrast"] :is(.theme header, .reach, .opening, .soft, .project, .mentor, .tags li, .nav:not(.plain) .bar, .menu, .colors-panel) { box-shadow: inset 0 0 0 1px var(--line-); }
+:root[data-palette="contrast"] .seal-body { --seal-line: 3.2; }

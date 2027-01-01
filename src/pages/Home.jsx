@@ -6,6 +6,7 @@ import publications from '../data/publications.json';
 import grantsData from '../data/grants.json';
 import news from '../data/news.json';
 import Seal from '../components/Seal';
+import Domains from '../components/Domains';
 import { Out } from '../components/Bits';
 import { asset, fmtDate, themeOf, themeShort } from '../lib/site';
 
@@ -64,6 +65,8 @@ const Home = () => {
           {STATS.map(([k, v]) => <div key={v}><dd>{k}</dd><dt>{v}</dt></div>)}
         </dl>
       </section>
+
+      <Domains />
 
       <section className="wrap" id="research">
         <div className="intro">

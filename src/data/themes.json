@@ -36,7 +36,7 @@
     "eyebrow": "AI built with people",
     "summary": "Designing AI systems, interfaces, and evaluations that center human judgment, context, and lived experience.",
     "description": "We build human-in-the-loop systems, participatory evaluation methodologies, and interactive tools that respect user agency. This includes conversational AI, RAG-based assistants, and agentic workflows designed with, and evaluated by, the communities they serve.",
-    "keywords": ["Human-AI Interaction", "Participatory ML", "Agentic AI", "RAG Systems"],
+    "keywords": ["Human-AI Interaction", "Health AI", "Participatory ML", "Agentic AI", "RAG Systems"],
     "accent": "ember"
   }
 ]

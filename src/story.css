@@ -4,45 +4,45 @@
  */
 .story { --p: 1; padding: 0 var(--gut) clamp(40px, 6vw, 90px); }
 .story svg { display: block; max-width: none; overflow: visible; }
-.story svg path, .story svg ellipse { fill: none; stroke: #000; stroke-width: 1; }
-.story .lander ellipse { fill: #000; stroke: none; }
-.story svg text { font: 400 15px var(--sans); fill: #55555a; }
-.story svg .strong { fill: #000; font-weight: 600; }
-.story svg .soft { fill: #55555a; font-weight: 400; }
+.story svg path, .story svg ellipse { fill: none; stroke: var(--black); stroke-width: 1; }
+.story .lander ellipse { fill: var(--black); stroke: none; }
+.story svg text { font: 400 15px var(--sans); fill: var(--grey1); }
+.story svg .strong { fill: var(--black); font-weight: 600; }
+.story svg .soft { fill: var(--grey1); font-weight: 400; }
 .story svg .blue { stroke: var(--blue); }
 .story svg text.blue { stroke: none; fill: var(--blue); font-weight: 600; }
-.story svg .dot { fill: #000; stroke: none; }
+.story svg .dot { fill: var(--black); stroke: none; }
 .story svg .dot.blue { fill: var(--blue); }
-.story svg .dot.hollow { fill: #fff; stroke: #000; }
+.story svg .dot.hollow { fill: var(--page); stroke: var(--black); }
 .story svg .hit { fill: transparent; }
 
 /* What lies past the reader's place on the line is held back. */
 .story svg .draw { stroke-dasharray: 1 1.01; stroke-dashoffset: calc((1 - clamp(0, (var(--p) - var(--a)) / var(--b), 1)) * 1px); }
 .story svg .show { opacity: clamp(0, (var(--p) - var(--a)) / var(--b), 1); }
-.story .tip { fill: #000; opacity: 0; }
+.story .tip { fill: var(--black); opacity: 0; }
 
 /* ------------------------------------------------------------- opening */
 .story .opening-pin { height: 230vh; height: 230svh; }
 .story .opening-view { position: sticky; top: 68px; display: grid; grid-template: auto minmax(0, 1fr) auto / minmax(0, 1fr); height: calc(100vh - 68px); height: calc(100svh - 68px); min-height: 420px; padding-bottom: 20px; }
-.story h1 { max-width: 25em; padding: 14px 0 26px; font: 600 clamp(25px, 2.7vw, 38px)/1.1 var(--sans); letter-spacing: -.032em; color: #000; }
-.story h1 .rest { color: #6c6c70; }
+.story h1 { max-width: 25em; padding: 14px 0 26px; font: 600 clamp(25px, 2.7vw, 38px)/1.1 var(--sans); letter-spacing: -.032em; color: var(--black); }
+.story h1 .rest { color: var(--grey2); }
 .story .opening-drawing { position: relative; min-height: 0; }
 .story .opening-drawing svg { position: absolute; inset: 0; touch-action: pan-y; }
 .story svg .voice { stroke-width: .8; }
-.story svg .voice-dot { fill: #000; }
+.story svg .voice-dot { fill: var(--black); }
 .story svg .voice.high { stroke: var(--blue); }
 .story svg .voice-dot.high { fill: var(--blue); }
 .story svg .voice.off { stroke-opacity: .22; }
 .story svg .voice.on { stroke-width: 2.4; }
 .story svg .voice-dot.on { r: 5px; }
-.story svg .ring { stroke: #000; stroke-width: .8; }
+.story svg .ring { stroke: var(--black); stroke-width: .8; }
 .story svg .first { stroke-dasharray: 1 1.01; stroke-dashoffset: 1; }
 .story .opening-foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 32px; padding-top: 14px; opacity: calc(1 - var(--fold, 0) * 4); }
-.story .opening-foot > * { position: relative; background: #fff; }
-.story .opening-foot button { flex: none; min-height: 44px; font: 600 clamp(25px, 2.7vw, 38px)/1.1 var(--sans); letter-spacing: -.032em; border-bottom: 2px solid #000; }
+.story .opening-foot > * { position: relative; background: var(--page); }
+.story .opening-foot button { flex: none; min-height: 44px; font: 600 clamp(25px, 2.7vw, 38px)/1.1 var(--sans); letter-spacing: -.032em; border-bottom: 2px solid var(--black); }
 .story .opening-foot button:hover { color: var(--blue); border-color: currentColor; }
-.story .opening-foot p { max-width: 25em; min-height: 3em; color: #55555a; font-size: 16px; line-height: 1.5; text-align: right; }
-.story .opening-foot b { color: #000; }
+.story .opening-foot p { max-width: 25em; min-height: 3em; color: var(--grey1); font-size: 16px; line-height: 1.5; text-align: right; }
+.story .opening-foot b { color: var(--black); }
 
 /* ------------------------------------------------------------ sections */
 .story .line-page { container-type: inline-size; }
@@ -51,38 +51,38 @@
 .story .step > .words { grid-area: 1 / 1 / 2 / 2; z-index: 1; align-self: start; max-width: 31em; padding: 40px clamp(20px, 4vw, 64px) 0 0; opacity: clamp(.08, var(--p) * 3, 1); }
 .story .step > .words:focus-within { opacity: 1; }
 .story .step.left > .words { grid-column: 2 / 3; padding: 40px 0 0 clamp(28px, 5vw, 80px); }
-.story h2 { font: 600 17px/1.4 var(--sans); color: #000; }
-.story h2 span { margin-right: 6px; color: #6c6c70; font-weight: 400; font-variant-numeric: tabular-nums; }
-.story .words > p { margin-top: 14px; font: 400 clamp(21px, 1.75vw, 25px)/1.38 var(--serif); letter-spacing: -.008em; color: #000; }
-.story .words > .note, .story .words > .papers { font: 400 16px/1.5 var(--sans); letter-spacing: 0; color: #55555a; }
+.story h2 { font: 600 17px/1.4 var(--sans); color: var(--black); }
+.story h2 span { margin-right: 6px; color: var(--grey2); font-weight: 400; font-variant-numeric: tabular-nums; }
+.story .words > p { margin-top: 14px; font: 400 clamp(21px, 1.75vw, 25px)/1.38 var(--serif); letter-spacing: -.008em; color: var(--black); }
+.story .words > .note, .story .words > .papers { font: 400 16px/1.5 var(--sans); letter-spacing: 0; color: var(--grey1); }
 .story .papers { display: flex; flex-wrap: wrap; gap: 0 22px; }
-.story .papers a { padding-block: 9px; color: #000; }
+.story .papers a { padding-block: 9px; color: var(--black); }
 .story .say { padding-block: 0; }
 .story .say > .words { align-self: center; padding-block: 0; }
-.story p.words, .story .say .words > p:first-child { margin: 0; font: 600 clamp(27px, 3vw, 44px)/1.1 var(--sans); letter-spacing: -.034em; color: #000; }
-.story .step.legend > .reading { max-width: 38em; min-height: 5em; padding: 6px 0 0 24px; font: 400 16px/1.5 var(--sans); letter-spacing: 0; color: #55555a; }
-.story .reading b { color: #000; margin-right: 8px; }
+.story p.words, .story .say .words > p:first-child { margin: 0; font: 600 clamp(27px, 3vw, 44px)/1.1 var(--sans); letter-spacing: -.034em; color: var(--black); }
+.story .step.legend > .reading { max-width: 38em; min-height: 5em; padding: 6px 0 0 24px; font: 400 16px/1.5 var(--sans); letter-spacing: 0; color: var(--grey1); }
+.story .reading b { color: var(--black); margin-right: 8px; }
 
 .story svg .grain { stroke-width: 6; stroke-linecap: round; }
-.story svg .hair { stroke-width: .6; stroke: #a5a5ac; }
+.story svg .hair { stroke-width: .6; stroke: var(--hair4); }
 .story svg .hair.blue { stroke: var(--blue); stroke-width: .95; }
 .story svg .draw.blue { stroke-width: 1.4; }
 .story svg .hair.draw.blue { stroke-width: .95; }
 .story svg .draw.on { stroke: var(--blue); stroke-width: 2.6; }
 .story svg .guard { stroke: var(--blue); stroke-width: 2; }
-.story svg .shape { stroke: #000; stroke-width: 1.4; fill: #fff; }
+.story svg .shape { stroke: var(--black); stroke-width: 1.4; fill: var(--page); }
 .story svg .open { stroke-dasharray: 3 5; }
 .story .landing { position: relative; }
-.story .landing .lander { position: absolute; max-width: none; color: #000; opacity: clamp(0, (var(--p) - .3) * 6, 1); }
+.story .landing .lander { position: absolute; max-width: none; color: var(--black); opacity: clamp(0, (var(--p) - .3) * 6, 1); }
 .story .lander path { stroke: currentColor; stroke-width: inherit; }
-.story .lander .seal-body > path { stroke: none; fill: #fff; }
+.story .lander .seal-body > path { stroke: none; fill: var(--page); }
 
 /* Below this width the drawings go under the text and the line runs down the left. */
 @container (max-width: 859.98px) {
   .story .step { grid-template-columns: minmax(0, 1fr); }
   .story .step > .stretch { grid-area: auto; }
   .story .step > .words, .story .step.left > .words { position: relative; grid-area: auto; max-width: none; padding: 26px 0 26px 28px; opacity: 1; }
-  .story .step > .words::before { content: ""; position: absolute; left: 3.5px; top: 0; bottom: 0; width: 1px; background: #000; transform-origin: top; transform: scaleY(var(--p)); }
+  .story .step > .words::before { content: ""; position: absolute; left: 3.5px; top: 0; bottom: 0; width: 1px; background: var(--black); transform-origin: top; transform: scaleY(var(--p)); }
   .story .step.say > .stretch, .story .step.legend > .stretch { display: none; }
   .story .step.say > .words { padding-block: 60px; }
   .story .step.legend > .reading { padding: 0 0 56px 28px; }
@@ -103,21 +103,21 @@
 .path .who { display: flex; align-items: flex-start; gap: 0 22px; padding: 14px 0 22px; }
 .path .who img { flex: none; width: 88px; height: 88px; border-radius: 14px; object-fit: cover; }
 .path .who h1 { padding: 0; }
-.path .who p { margin-top: 6px; color: #55555a; font-size: 16px; }
+.path .who p { margin-top: 6px; color: var(--grey1); font-size: 16px; }
 .path .words > .what { font: 600 clamp(24px, 2.1vw, 31px)/1.16 var(--sans); letter-spacing: -.026em; overflow-wrap: break-word; }
-.path .items { margin-top: 14px; font: 400 clamp(18px, 1.4vw, 20px)/1.4 var(--serif); color: #000; }
-.path .items li { padding: 10px 0; border-top: 1px solid #d9d9de; }
-.path .items span { color: #55555a; }
+.path .items { margin-top: 14px; font: 400 clamp(18px, 1.4vw, 20px)/1.4 var(--serif); color: var(--black); }
+.path .items li { padding: 10px 0; border-top: 1px solid var(--hair2); }
+.path .items span { color: var(--grey1); }
 .path .opening-foot b { font-weight: 600; }
-.path svg .halo { paint-order: stroke; stroke: #fff; stroke-width: 6px; stroke-linejoin: round; }
-.path svg text.blue.halo { stroke: #fff; }
-.path svg .sheet { fill: #fff; stroke: #000; }
+.path svg .halo { paint-order: stroke; stroke: var(--page); stroke-width: 6px; stroke-linejoin: round; }
+.path svg text.blue.halo { stroke: var(--page); }
+.path svg .sheet { fill: var(--page); stroke: var(--black); }
 .path svg .sheet.clear { stroke: none; }
 .path svg .title { stroke-width: 5; }
 /* When the words are taller than the drawing, the line carries on beside them. */
 .path .step > .stretch { display: flex; flex-direction: column; }
 .path .step > .stretch > svg { flex: none; }
-.path .step > .stretch::after { content: ""; flex: 1; width: 1px; margin-left: calc(50% - .5px); background: #000; }
+.path .step > .stretch::after { content: ""; flex: 1; width: 1px; margin-left: calc(50% - .5px); background: var(--black); }
 .missing { padding-block: clamp(60px, 12vw, 160px); }
 .missing p { margin-top: 16px; }
 @container (max-width: 859.98px) {
