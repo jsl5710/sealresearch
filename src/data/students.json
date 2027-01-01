@@ -1,7 +1,50 @@
 [
   {
-    "name": "Abu Tyeb Azad",
-    "group": "mentee"
+    "id": "abu-tyeb-azad",
+    "name": "Abu Tyeb Azad (Mausul)",
+    "group": "mentee",
+    "role": "Founding ML Engineer, Dime, New York",
+    "photo": "people/abu-tyeb-azad.jpg",
+    "country": {
+      "name": "Bangladesh",
+      "lat": 23.7,
+      "lon": 90.4
+    },
+    "education": [
+      {
+        "degree": "M.S. in Computer Science",
+        "school": "Wichita State University, USA",
+        "start": "2023",
+        "end": "2024"
+      },
+      {
+        "degree": "B.Sc. in Computer Science and Engineering",
+        "school": "University of Dhaka, Bangladesh",
+        "start": "2016",
+        "end": "2019"
+      }
+    ],
+    "quote": "I study the limitations of multilingual and multimodal language models in government and legal informatics, with an emphasis on long corpora comprehension. I am also interested in mechanistic interpretation and analysis of the safety and reliability of LLM-based agentic systems.",
+    "links": {
+      "website": "https://mausulazad.notion.site/abutyebazad",
+      "linkedin": "https://www.linkedin.com/in/abu-tyeb-azad"
+    },
+    "steps": [
+      {
+        "kind": "preprint",
+        "date": "2026-07",
+        "title": "Khondo: A Multimodal Benchmark for Document Packet Splitting of Bangla Forms",
+        "where": "Preprint, under review",
+        "url": "https://arxiv.org/abs/2607.21780"
+      },
+      {
+        "kind": "paper",
+        "date": "2026-09",
+        "title": "BaFCo: A Document Understanding Benchmark for Complex Bangla Form Comprehension",
+        "where": "ECCV 2026",
+        "url": "https://arxiv.org/abs/2607.05614"
+      }
+    ]
   },
   {
     "name": "Amrita Kushwaha",
@@ -289,6 +332,7 @@
     "name": "Nirajan Paudel",
     "group": "mentee",
     "role": "M.S. student in Computer Science, University of Colorado Boulder",
+    "photo": "people/nirajan-paudel.jpg",
     "country": {
       "name": "Nepal",
       "lat": 28.2,
