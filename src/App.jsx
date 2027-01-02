@@ -14,6 +14,7 @@ import Join from './pages/Join';
 import News from './pages/News';
 import Publications from './pages/Publications';
 import Courses from './pages/Courses';
+import Resources from './pages/Resources';
 import Grants from './pages/Grants';
 import Conferences from './pages/Conferences';
 import Handbook from './pages/Handbook';
@@ -36,6 +37,7 @@ const PAGES = {
   news: [News, 'plain', 'News'],
   publications: [Publications, 'plain', 'Publications'],
   courses: [Courses, 'plain', 'Courses'],
+  resources: [Resources, 'plain', 'Resources'],
   grants: [Grants, 'plain', 'Grants'],
   conferences: [Conferences, 'plain', 'Conferences'],
   handbook: [Handbook, 'plain', 'Handbook'],

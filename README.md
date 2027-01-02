@@ -22,6 +22,7 @@ src/data/
   publications.json  # papers (filterable by theme)
   news.json          # news timeline
   openings.json      # Join Us positions
+  books.json         # Resources page: books, in this order; covers in public/books/
 ```
 
 ## Adding a student

@@ -363,6 +363,10 @@
 .topics { columns: 2 280px; column-gap: 32px; }
 .topics li { padding: 10px 0; border-top: 1px solid var(--hair1); break-inside: avoid; }
 .plainlist li + li { margin-top: 12px; }
+/* Resources: a book's cover beside its entry */
+.entries.books > li { grid-template-columns: 150px minmax(0, 1fr); gap: clamp(16px, 2.6vw, 32px); padding: 28px 0; }
+.entries.books > li:first-child { padding-top: 6px; }
+.cover img { width: 100%; outline: 1px solid var(--hair2); }
 
 .book { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: 32px; margin-top: clamp(40px, 5vw, 72px); padding-top: 18px; border-top: 1px solid var(--black); }
 .toc { position: sticky; top: 88px; align-self: start; max-height: calc(100vh - 110px); overflow-y: auto; }
@@ -411,6 +415,7 @@
   .place svg { max-width: 128px; }
   .domains > li, .domains ul li, .posts > li, .entries > li, .entries.wide > li { grid-template-columns: minmax(0, 1fr); }
   .entries .meta { flex-direction: row; gap: 0 14px; }
+  .entries.books > li { grid-template-columns: 92px minmax(0, 1fr); }
   .toc { position: static; max-height: none; }
   .feet button { font-size: calc(13.5px * var(--t)); }
   .drawing text { font-size: 13px; }

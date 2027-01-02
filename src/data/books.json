@@ -1,0 +1,60 @@
+[
+  {
+    "title": "Understanding Deep Learning",
+    "authors": "Simon J. D. Prince",
+    "publisher": "The MIT Press",
+    "year": 2023,
+    "cover": "understanding-deep-learning.jpg",
+    "url": "https://udlbook.github.io/udlbook/",
+    "about": "A textbook on deep learning, from supervised learning and shallow networks to transformers, diffusion models and reinforcement learning, with a closing chapter on ethics. It assumes a basic background in applied mathematics.",
+    "links": [
+      {
+        "name": "Free PDF and Python notebooks",
+        "url": "https://udlbook.github.io/udlbook/"
+      },
+      {
+        "name": "Publisher",
+        "url": "https://mitpress.mit.edu/9780262048644/understanding-deep-learning/"
+      }
+    ]
+  },
+  {
+    "title": "Fairness and Machine Learning",
+    "subtitle": "Limitations and Opportunities",
+    "authors": "Solon Barocas, Moritz Hardt and Arvind Narayanan",
+    "publisher": "The MIT Press",
+    "year": 2023,
+    "cover": "fairness-and-machine-learning.jpg",
+    "url": "https://fairmlbook.org/",
+    "about": "A textbook on when automated decisions are legitimate, how fairness is defined and tested, and where those definitions fall short. It also covers causality, United States anti-discrimination law and datasets.",
+    "links": [
+      {
+        "name": "Read free online",
+        "url": "https://fairmlbook.org/"
+      },
+      {
+        "name": "Publisher",
+        "url": "https://mitpress.mit.edu/9780262048613/fairness-and-machine-learning/"
+      }
+    ]
+  },
+  {
+    "title": "Data Feminism",
+    "authors": "Catherine D'Ignazio and Lauren F. Klein",
+    "publisher": "The MIT Press",
+    "year": 2020,
+    "cover": "data-feminism.jpg",
+    "url": "https://data-feminism.mitpress.mit.edu/",
+    "about": "A book on data science and data ethics informed by intersectional feminism. Its seven principles begin with examining and challenging power, and end with making the labor behind data visible.",
+    "links": [
+      {
+        "name": "Read free online",
+        "url": "https://data-feminism.mitpress.mit.edu/"
+      },
+      {
+        "name": "Publisher",
+        "url": "https://mitpress.mit.edu/9780262547185/data-feminism/"
+      }
+    ]
+  }
+]

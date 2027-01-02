@@ -9,7 +9,7 @@ const PRIMARY = [
   ['Research', 'research'], ['People', 'people'], ['Publications', 'publications'], ['News', 'news'], ['Join Us', 'join'],
 ];
 const MORE = [
-  ['Mission', 'mission'], ['Domains', 'domains'], ['Projects', 'projects'], ['Courses', 'courses'], ['Grants', 'grants'],
+  ['Mission', 'mission'], ['Domains', 'domains'], ['Projects', 'projects'], ['Courses', 'courses'], ['Resources', 'resources'], ['Grants', 'grants'],
   ['Conferences', 'conferences'], ['Handbook', 'handbook'], ['Research Story', 'story'],
 ];
 

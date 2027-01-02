@@ -20,7 +20,7 @@ const SETS = [
 ];
 const COLORNAMES = { deep: 'Buttons, dark blocks', accent: 'Links', sky: 'Opening sky', glow: 'Low sun', gold: 'Sunlight', panel: 'Soft panels', paper: 'Page background', ink: 'Text' };
 const FONTNAMES = { newsreader: 'Newsreader (now)', source: 'Source Serif 4', instrument: 'Instrument Serif', hanken: 'Hanken Grotesk', sourcesans: 'Source Sans 3', plex: 'IBM Plex Sans', atkinson: 'Atkinson Hyperlegible, made for low vision' };
-const SITEPAGES = [['top', 'Home'], ['people', 'People'], ['join', 'Join Us'], ['news', 'News'], ['publications', 'Publications'], ['courses', 'Courses'], ['grants', 'Grants'], ['conferences', 'Conferences'], ['handbook', 'Handbook'], ['story', 'Research Story']];
+const SITEPAGES = [['top', 'Home'], ['people', 'People'], ['join', 'Join Us'], ['news', 'News'], ['publications', 'Publications'], ['courses', 'Courses'], ['resources', 'Resources'], ['grants', 'Grants'], ['conferences', 'Conferences'], ['handbook', 'Handbook'], ['story', 'Research Story']];
 
 /* ------------------------------------------------------------ state */
 const S = { tab: 'pages', open: null, pages: new Map(), draft: L.whole(), live: L.whole(), past: [], mode: 'day', as: 'you', wide: true, at: 'top', ready: false };
